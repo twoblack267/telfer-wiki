@@ -118,6 +118,7 @@ const pageList = failures.map((f) => `  - ${f.slug}: ${f.url}`).join('\n');
 const yaml = `id: ${cardId}
 title: "Live photo check FAILED — ${failures.length} page(s) missing photos: ${failures.map((f) => f.slug).join(', ')}"
 date: ${new Date().toISOString().slice(0, 10)}
+type: maintenance
 severity: high
 source: "Skippy — live-photo-sentinel (ego lite browser, qwen3.5-bender diagnosis)"
 status: Backlog
@@ -154,9 +155,10 @@ suggested_action: >
   5) Rebuild and confirm this check passes: node scripts/live-photo-sentinel.mjs
 
 # PAGES
-${pageList}
+pages:${pageList ? '\n' + pageList.replace(/^  - /gm, '    - ') : ' []'}
 
 # NOTES
+notes: >
   If this card appears when the whole site is down, it is a false alarm: the check
   exits 3 and files nothing for an outage. Photo faults exit 1 and file this card.
 `;
