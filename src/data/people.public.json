@@ -19174,10 +19174,10 @@
     "generation": 6,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": "soft-yes-provisional",
+    "evidence_level": "verified",
     "single_source": false,
-    "provisional_why": "Single witness only. This note rests on the printed page of the 2008 Supplement, which is a typed-up family-tree report, not a vital record, and it has NOT been corroborated by any independent source. A derived reading (OCR text layer, WeVisDoc, vision model, AI transcription) is a finder, never a witness — the same page read twice is one witness.",
-    "body_markdown": "# Keith Telfer (1911–1958)\n\n## Lifespan\n\n**Born:** 10 August 1911 — (place not printed in the tree)\n**Died:** 24 December 1958 — Melbourne, Victoria\n\n## Family\n\n- **Father:** [[Douglas Telfer (1887–1956)]]\n- **Spouse:** Elsie Hoskins\n- **Married:** 24 January 1936\n\n## Receipt (why this page may be admitted)\n\nThe printed page of *A Telfer Family Tree* (Supplement 2008) names this person directly at **p.275**:\n\n> 1. Keith TELFER, b. 10 Aug 1911, d. 24 Dec 1958 Melbourne, Vic\n\n## Sources\n\n1. **A Telfer Family Tree (Supplement 2008), p.275:** printed entry — *1. Keith TELFER, b. 10 Aug 1911, d. 24 Dec 1958 Melbourne, Vic*\n   Continuation lines: +Elsie HOSKINS, b. 8 Apr 1913, m. 24 Jan 1936, d. 16 May 2005 Melbourne, Vic\n\n---",
+    "provisional_why": null,
+    "body_markdown": "# Keith Telfer (1911–1958)\n\n## Lifespan\n\n**Born:** 10 August 1911 — (place not printed in the tree)\n**Died:** 24 December 1958 — Parkville, Melbourne, Victoria (registered 1959, reg. no. 3042/1959)\n**Cremated:** 29 December 1958 — Fawkner Memorial Park, Garden of Remembrance 3, Wall J, Niche 49\n\n## Family\n\n- **Father:** [[Douglas Telfer (1887–1956)]]\n- **Mother:** Lillian Daisy Dawson\n- **Spouse:** Elsie Hoskins\n- **Married:** 24 January 1936\n\n## Receipt (why this page may be admitted)\n\nThe death is now carried by two **civil** witnesses, read directly on 29 November 2026:\n\n**1. Victorian death registration — 3042/1959** (Victorian BDM historical index)\n\n> TELFER, Keith · Event: Death · Registration number 3042/1959 · Registration year 1959\n> Father: TELFER Douglas · Mother: Lillian Daisy DAWSON\n> Born: ST KILDA · Died: PARKVILLE · Age at death: 47\n\n**2. Greater Metropolitan Cemeteries Trust register — record 1662398** (Fawkner Memorial Park)\n\n> KEITH TELFER · Fawkner Memorial Park · Cremated\n> Garden Of Remembrance 3 Wall Niches, Section 1, Wall J, Niche 49\n> Date of service: 29 December 1958\n\n**How the two agree.** Age 47 at death, born 10 August 1911, puts the death between 10 August 1958 and 9 August 1959. A cremation service on **29 December 1958** places the death in **December 1958**. The registration was filed in **1959** — which is what the BDM index records, because that index gives the *registration* year, not the death year. The printed page of *A Telfer Family Tree* (Supplement 2008) p.275 agrees: **b. 10 Aug 1911, d. 24 Dec 1958 Melbourne**.\n\n## Sources\n\n1. **Victorian BDM historical index** — death registration 3042/1959, read 29 November 2026. Father Douglas Telfer; mother Lillian Daisy Dawson; born St Kilda; died Parkville; age 47; registration year 1959.\n2. **Greater Metropolitan Cemeteries Trust**, record 1662398 — Fawkner Memorial Park, cremation service 29 December 1958, Garden of Remembrance 3 Wall Niches, Section 1, Wall J, Niche 49. Read 29 November 2026.\n3. **A Telfer Family Tree (Supplement 2008), p.275:** printed entry — *1. Keith TELFER, b. 10 Aug 1911, d. 24 Dec 1958 Melbourne, Vic*\n   Continuation lines: +Elsie HOSKINS, b. 8 Apr 1913, m. 24 Jan 1936, d. 16 May 2005 Melbourne, Vic\n4. ***From the Borders to the Bush* (1989), p.255:** finder only — *\"There were three children — Keith, Effie and Bruce… Keith Telfer married Elsie Hoskins and they have one daughter, Elaine, who married Geoff Hare.\"* Used as a finder; that block misprints his brother Bruce's death as 1900, so its years are never copied blind.\n\n---",
     "maiden_name": null,
     "roles": [],
     "tags": [
@@ -19187,7 +19187,7 @@
     "parents": [
       "douglas-telfer-1887",
       {
-        "plain_name": "(not printed)"
+        "plain_name": "Lillian Daisy Dawson"
       }
     ],
     "children": [],
