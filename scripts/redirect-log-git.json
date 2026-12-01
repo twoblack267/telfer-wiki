@@ -175,11 +175,17 @@
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME — 'Frank Lindsay' where only the last word is the surname — so the page rendered under a false name. The vault record was split into first/middle/last correctly and the dates confirmed against their father's timeline (Robert Dunlop Lawrie), which also made them properly DECEASED rather than defaulting to living. The old URL must resolve to the corrected page."
   },
   {
+    "from": "frederick-parker",
+    "to": "frederick-parker-1848",
+    "matched_by": "declared-rename",
+    "display_name": "Frederick Parker"
+  },
+  {
     "from": "frederick-parker-1838",
-    "to": "frederick-parker",
+    "to": "frederick-parker-1848",
     "matched_by": "removed-declared",
-    "display_name": "frederick-parker",
-    "reason": "Stale slug from the pre-correction state. Frederick Parker's birth year was corrected 1838 -> 1848 (Corrections Log item 1; Genealogy SA Marriage Reg 89/759, groom age 23 in 1871). The vault file was renamed and the slug scheme later moved to a yearless 'frederick-parker'. The old 'frederick-parker-1838' URL must resolve to the corrected page."
+    "display_name": "frederick-parker-1848",
+    "reason": "Stale slug from the pre-correction state. Frederick Parker's birth year was corrected 1838 -> 1848 (Corrections Log item 1; Genealogy SA Marriage Reg 89/759, groom age 23 in 1871). The vault file was renamed and the live slug is now 'frederick-parker-1848'. The old 'frederick-parker-1838' URL must resolve to the corrected page."
   },
   {
     "from": "gavin-malcolm-fatchen",
@@ -362,6 +368,12 @@
     "matched_by": "removed-declared",
     "display_name": "lola-paterson",
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
+  },
+  {
+    "from": "margaret-parker",
+    "to": "margaret-parker-1857",
+    "matched_by": "display_name",
+    "display_name": "Margaret Parker"
   },
   {
     "from": "marion-vida",

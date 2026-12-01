@@ -1756,7 +1756,7 @@
       "generation": 6
     },
     {
-      "slug": "frederick-parker",
+      "slug": "frederick-parker-1848",
       "id": "Frederick Parker (1848)",
       "generation": 4
     },
@@ -1836,7 +1836,7 @@
       "generation": 5
     },
     {
-      "slug": "margaret-parker",
+      "slug": "margaret-parker-1857",
       "id": "Margaret Parker (1857)",
       "generation": 5
     },
@@ -3524,6 +3524,31 @@
       "slug": "james-shakespeare-mahar",
       "id": "James Shakespeare Mahar (1886)",
       "generation": 6
+    },
+    {
+      "slug": "annie-parker",
+      "id": "Annie Parker (1875)",
+      "generation": 5
+    },
+    {
+      "slug": "ethel-parker",
+      "id": "Ethel May Parker (1881)",
+      "generation": 5
+    },
+    {
+      "slug": "frederick-parker-1874",
+      "id": "Frederick George Parker (1874)",
+      "generation": 5
+    },
+    {
+      "slug": "joanna-parker",
+      "id": "Joanna Wittita Cordley Parker (1880)",
+      "generation": 5
+    },
+    {
+      "slug": "margaret-parker-1872",
+      "id": "Margaret Eliza Parker (1872)",
+      "generation": 5
     }
   ],
   "edges": {
@@ -5450,7 +5475,7 @@
       },
       {
         "from": "george-parker",
-        "to": "frederick-parker"
+        "to": "frederick-parker-1848"
       },
       {
         "from": "william-francis-telfer-1885",
@@ -5534,11 +5559,11 @@
       },
       {
         "from": "david-parker-1822",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "isabella-kelly-1825",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "david-parker-1822",
@@ -7287,6 +7312,46 @@
       {
         "from": "john-mahar",
         "to": "james-shakespeare-mahar"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "annie-parker"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "annie-parker"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "ethel-parker"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "ethel-parker"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "frederick-parker-1874"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "frederick-parker-1874"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "joanna-parker"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "joanna-parker"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "margaret-parker-1872"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "margaret-parker-1872"
       }
     ],
     "spouseOf": [
@@ -7631,7 +7696,7 @@
         "to": "sandra-philpott"
       },
       {
-        "from": "frederick-parker",
+        "from": "frederick-parker-1848",
         "to": "jean-telfer-1840"
       },
       {
@@ -9670,7 +9735,7 @@
       },
       {
         "from": "hugh-parker-1859",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "hugh-parker-1859",
@@ -9678,7 +9743,7 @@
       },
       {
         "from": "hugh-parker-1864",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "hugh-parker-1864",
@@ -10646,7 +10711,7 @@
       },
       {
         "from": "agnes-parker",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "agnes-parker",
@@ -10662,14 +10727,14 @@
       },
       {
         "from": "henry-parker",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "henry-parker",
         "to": "william-humphrey-parker-1850"
       },
       {
-        "from": "margaret-parker",
+        "from": "margaret-parker-1857",
         "to": "william-humphrey-parker-1850"
       },
       {
@@ -10686,7 +10751,7 @@
       },
       {
         "from": "elizabeth-parker",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "elizabeth-parker",
@@ -10718,7 +10783,7 @@
       },
       {
         "from": "david-parker",
-        "to": "margaret-parker"
+        "to": "margaret-parker-1857"
       },
       {
         "from": "david-parker",
@@ -12167,6 +12232,46 @@
       {
         "from": "james-shakespeare-mahar",
         "to": "mildred-mary-mahar"
+      },
+      {
+        "from": "annie-parker",
+        "to": "ethel-parker"
+      },
+      {
+        "from": "annie-parker",
+        "to": "frederick-parker-1874"
+      },
+      {
+        "from": "annie-parker",
+        "to": "joanna-parker"
+      },
+      {
+        "from": "annie-parker",
+        "to": "margaret-parker-1872"
+      },
+      {
+        "from": "ethel-parker",
+        "to": "frederick-parker-1874"
+      },
+      {
+        "from": "ethel-parker",
+        "to": "joanna-parker"
+      },
+      {
+        "from": "ethel-parker",
+        "to": "margaret-parker-1872"
+      },
+      {
+        "from": "frederick-parker-1874",
+        "to": "joanna-parker"
+      },
+      {
+        "from": "frederick-parker-1874",
+        "to": "margaret-parker-1872"
+      },
+      {
+        "from": "joanna-parker",
+        "to": "margaret-parker-1872"
       }
     ],
     "stepParentOf": [
