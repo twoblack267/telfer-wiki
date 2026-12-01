@@ -21,7 +21,12 @@ if [ ! -x "$STAMPER" ]; then
 fi
 
 # Person files staged in this commit.
-STAGED=$(git diff --cached --name-only --diff-filter=ACMR | grep '^Family History/People/.*\.md$')
+# -z is required: git quotes and octal-escapes non-ASCII paths, so the quoted form of
+# "Effie Telfer (1914\342\200\2231994).md" does not start with `Family History/People/`
+# and this grep matches nothing. Almost every profile has an en-dash in its years, so
+# without -z this gate would exit 0 below and silently skip the parse check entirely —
+# the exact failure it was built to prevent.
+STAGED=$(git diff --cached --name-only --diff-filter=ACMR -z | tr '\0' '\n' | grep '^Family History/People/.*\.md$')
 
 if [ -z "$STAGED" ]; then
   exit 0
