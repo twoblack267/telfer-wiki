@@ -38,7 +38,14 @@ if [ "$VAULT_TOP" != "$HOME/ObsidianVault" ]; then
 fi
 
 # Did this commit touch any person profile?
-CHANGED=$(git show --name-only --pretty=format: HEAD 2>/dev/null \
+# -z is mandatory: without it git QUOTES paths containing non-ASCII characters and
+# escapes them as octal ("Family History/People/Effie Telfer (1914\342\200\2231994).md"),
+# so an anchored ^Family History/People/ grep silently matches nothing and the hook
+# is a no-op for any profile with an en-dash, an accent, or a quote in its title.
+# Nearly every profile has an en-dash in the birth-death years. This bug made the
+# hook look installed while doing nothing at all.
+CHANGED=$(git show --name-only --pretty=format: -z HEAD 2>/dev/null \
+          | tr '\0' '\n' \
           | grep '^Family History/People/.*\.md$')
 
 [ -z "$CHANGED" ] && exit 0
