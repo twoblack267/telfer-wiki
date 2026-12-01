@@ -1,24 +1,13 @@
 {
-  "checkedAt": "2026-12-01T22:16:48.115Z",
+  "checkedAt": "2026-12-01T22:37:18.250Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
-    "before": 705,
+    "before": 710,
     "after": 710
   },
   "crownJewelsChecked": 6,
-  "renames": [
-    {
-      "from": "frederick-parker",
-      "to": "frederick-parker-1848",
-      "name": "Frederick Parker"
-    },
-    {
-      "from": "margaret-parker",
-      "to": "margaret-parker-1857",
-      "name": "Margaret Parker"
-    }
-  ],
+  "renames": [],
   "failures": [],
   "warnings": []
 }
