@@ -30,7 +30,7 @@ echo "==> Step 0/3: frontmatter parse gate (tw-2026-12-01-001)"
 # site read as "someone committed and walked away". Checking here turns that silent
 # abort into a refusal that says exactly which file, line and column is at fault,
 # and says it before any JSON is overwritten.
-python3 scripts/guard-frontmatter-parse.py || {
+python3 scripts/guard-frontmatter-parse.py --vault "${TELFER_VAULT_ROOT:-$HOME/ObsidianVault/Family History}/People" || {
   echo "" >&2
   echo "REGEN BLOCKED: at least one vault profile has unparseable frontmatter." >&2
   echo "Nothing was regenerated — the data files on disk are UNCHANGED and the" >&2
