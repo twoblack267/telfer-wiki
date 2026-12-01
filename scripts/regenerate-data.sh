@@ -23,6 +23,23 @@ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 KEEP_BAK=0
 [[ "${1:-}" == "--keep-bak" ]] && KEEP_BAK=1
 
+echo "==> Step 0/3: frontmatter parse gate (tw-2026-12-01-001)"
+# WHY THIS EXISTS: on 2026-12-01 an unquoted `provisional_why:` value containing a
+# colon made PyYAML refuse Effie Telfer's frontmatter. The regen died with exit 1
+# BEFORE writing anything — and because nothing names this failure class, the stale
+# site read as "someone committed and walked away". Checking here turns that silent
+# abort into a refusal that says exactly which file, line and column is at fault,
+# and says it before any JSON is overwritten.
+python3 scripts/guard-frontmatter-parse.py || {
+  echo "" >&2
+  echo "REGEN BLOCKED: at least one vault profile has unparseable frontmatter." >&2
+  echo "Nothing was regenerated — the data files on disk are UNCHANGED and the" >&2
+  echo "site will keep serving the previous facts until this is fixed." >&2
+  echo "This is the silent-stale-site failure class. Fix the file named above." >&2
+  exit 1
+}
+echo
+
 echo "==> Step 1/3: convert-markdown.mjs (dedupe + orphan purge)"
 node scripts/convert-markdown.mjs
 

@@ -1,0 +1,90 @@
+#!/bin/sh
+# ObsidianVault post-commit — regenerate the wiki data after a person edit.
+#
+# WHY: 2026-12-01. Three profiles were corrected in the vault at 15:54 and the
+# site served the old facts for eleven hours. The ticketing read it as laziness.
+# It was not — the regen had crashed on a YAML fault — but the shape of the hole
+# was real: editing the vault is only half the job, and re-running the pipeline
+# was a thing a human had to REMEMBER. Anything a human must remember will
+# eventually be forgotten by a human. So it happens here instead.
+#
+# CONTRACT (deliberately one-sided):
+#   • This hook NEVER fails the commit. The commit has already landed by the time
+#     post-commit runs; exiting non-zero cannot un-commit it and only produces a
+#     confusing error. Failures are reported LOUDLY and left visible on disk.
+#   • It only fires when the commit actually touched person profiles.
+#   • It only regenerates. It does NOT build the site and does NOT deploy — the
+#     regen is the step that keeps data in sync with the vault; `npm run build`
+#     and the push to main stay deliberate acts.
+#
+# A blocked regen (malformed frontmatter) is the case this must make loud, not
+# silent: the pre-commit gate should have stopped it ever reaching here, but if a
+# profile is broken some other way, this prints the reason and writes a marker
+# file so the next person to look knows the site is serving stale facts.
+
+WIKI="$HOME/telfer-wiki"
+MARKER="$HOME/.hermes/state/vault-regen-last-failure"
+STATE_DIR="$HOME/.hermes/state"
+
+# The regen reads the vault at a FIXED path ($HOME/ObsidianVault). If this hook is
+# running in some other working tree — a clone, a sandbox, a test fixture — then
+# regenerating would print "OK" while rebuilding from a vault that has nothing to
+# do with the commit that just landed. That is a false success, the same species of
+# lie as the stale menu this hook exists to prevent. Refuse instead.
+VAULT_TOP=$(git rev-parse --show-toplevel 2>/dev/null)
+if [ "$VAULT_TOP" != "$HOME/ObsidianVault" ]; then
+  echo "post-commit: not the live vault ($VAULT_TOP) — skipping regen." >&2
+  exit 0
+fi
+
+# Did this commit touch any person profile?
+CHANGED=$(git show --name-only --pretty=format: HEAD 2>/dev/null \
+          | grep '^Family History/People/.*\.md$')
+
+[ -z "$CHANGED" ] && exit 0
+
+if [ ! -x "$WIKI/scripts/regenerate-data.sh" ]; then
+  echo "" >&2
+  echo "post-commit WARNING: regenerate-data.sh not found at $WIKI." >&2
+  echo "  The vault is committed BUT the site data is now STALE." >&2
+  exit 0
+fi
+
+echo "post-commit: vault edit detected — regenerating wiki data…"
+
+LOG=$(mktemp)
+if ( cd "$WIKI" && ./scripts/regenerate-data.sh ) > "$LOG" 2>&1; then
+  N=$(printf '%s\n' "$CHANGED" | wc -l | tr -d ' ')
+  echo "post-commit: regen OK ($N profile(s) changed). Site data is in sync with the vault."
+  echo "post-commit: run 'npm run build' in $WIKI when you want the built site updated."
+  rm -f "$MARKER" 2>/dev/null
+  rm -f "$LOG"
+  exit 0
+fi
+
+# ---- Failure path: say it loudly, leave evidence, and never fake success. ----
+mkdir -p "$STATE_DIR" 2>/dev/null
+{
+  echo "when:       $(date '+%Y-%m-%d %H:%M:%S %z')"
+  echo "vault HEAD: $(git rev-parse --short HEAD 2>/dev/null)"
+  echo "commit:     $(git log -1 --pretty=format:'%s' 2>/dev/null)"
+  echo "profiles:"
+  printf '%s\n' "$CHANGED" | sed 's/^/  - /'
+  echo "---- regenerate-data.sh output (tail) ----"
+  tail -40 "$LOG"
+} > "$MARKER" 2>/dev/null
+
+echo "" >&2
+echo "╔══════════════════════════════════════════════════════════════════╗" >&2
+echo "║  post-commit: REGEN FAILED — the site is now serving STALE data  ║" >&2
+echo "╚══════════════════════════════════════════════════════════════════╝" >&2
+echo "" >&2
+tail -25 "$LOG" >&2
+echo "" >&2
+echo "  Your commit landed. The DATA DID NOT REGENERATE." >&2
+echo "  Details written to: $MARKER" >&2
+echo "  Fix the cause above and run:  cd $WIKI && ./scripts/regenerate-data.sh" >&2
+rm -f "$LOG"
+# Exit 0 on purpose: the commit is already made; a non-zero exit here would only
+# produce a misleading 'commit failed' message on top of a commit that succeeded.
+exit 0

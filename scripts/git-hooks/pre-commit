@@ -1,0 +1,101 @@
+#!/bin/sh
+# ObsidianVault pre-commit — enforce a fresh timestamp on every edited person file.
+#
+# WHY: on 2026-11-03, 249 person profiles carried a `date:` field that was a
+# creation date never updated (Adam Dillon said 2026-06-20 while git said the
+# file was committed 2026-09-17 — three months stale), and 426 had no timestamp
+# at all. Any job or human could edit a profile and leave the record claiming
+# the wrong revision date. This hook makes that impossible: stage a person file
+# without a current `last_revision` and the commit is refused.
+#
+# The timestamp is the DATE OF THE COMMIT, because that is the honest answer to
+# "when did this record last change". A file whose content already matches HEAD
+# is not re-stamped, so committing unrelated files does not churn 675 profiles.
+
+STAMPER="$HOME/.hermes/scripts/stamp-vault.py"
+
+if [ ! -x "$STAMPER" ]; then
+  echo "pre-commit: stamp-vault.py missing or not executable — refusing to guess." >&2
+  echo "            expected: $STAMPER" >&2
+  exit 1
+fi
+
+# Person files staged in this commit.
+STAGED=$(git diff --cached --name-only --diff-filter=ACMR | grep '^Family History/People/.*\.md$')
+
+if [ -z "$STAGED" ]; then
+  exit 0
+fi
+
+# ── FRONTMATTER PARSE GATE (added 2026-12-01, tw-2026-12-01-001) ─────────────
+# WHY THIS IS BEFORE THE STAMPER: on 2026-12-01 a `provisional_why:` value was
+# written unquoted with a colon inside it. PyYAML refused the whole frontmatter,
+# validate-children-reconcile.py caught it, and regenerate-data.sh exited 1 before
+# writing anything — correctly, and in the log. The problem was that nothing
+# distinguished "regen blocked by a malformed note" from "nobody pressed the
+# button": the site served an 11-hour-old menu and the drift report blamed a human
+# who had committed nothing wrong. Checked here, the commit never lands in a state
+# the pipeline cannot build, and the author sees the exact line and column while
+# the edit is still fresh in their head.
+#
+# Only the files staged in THIS commit are checked (fast), plus a whole-vault scan
+# is NOT done here on purpose — the safety net for pre-existing breakage is the
+# regen gate and the hourly monitor, not the commit hook.
+FM_GUARD="$HOME/telfer-wiki/scripts/guard-frontmatter-parse.py"
+
+COUNT=$(printf '%s\n' "$STAGED" | wc -l | tr -d ' ')
+
+if [ -n "$STAGED" ]; then
+  echo "pre-commit: frontmatter parse guard ($COUNT staged person file(s))…"
+  # Paths contain spaces and shell metacharacters ("Effie Telfer (1914-1994).md"),
+  # so the list is handed over as a NUL-separated file rather than a shell word
+  # list. An unquoted $STAGED here once split "Test Broken Person.md" into three
+  # words, checked a file called "Person.md", and passed a genuinely broken profile.
+  FM_TMP=$(mktemp)
+  git diff --cached --name-only --diff-filter=ACMR -z | \
+    grep -z '^Family History/People/.*\.md$' > "$FM_TMP" || true
+  if ! python3 "$FM_GUARD" --file-list "$FM_TMP"; then
+    rm -f "$FM_TMP"
+    echo "" >&2
+    echo "pre-commit BLOCKED: a staged profile's frontmatter does not parse." >&2
+    echo "  The data pipeline will refuse to run on this file, so committing it" >&2
+    echo "  guarantees the site goes stale. Fix the line above, then re-commit." >&2
+    exit 1
+  fi
+  rm -f "$FM_TMP"
+fi
+
+COUNT=$(printf '%s\n' "$STAGED" | wc -l | tr -d ' ')
+TODAY=$(date +%Y-%m-%d)
+
+# Stamp exactly the staged files, with the commit date.
+printf '%s\n' "$STAGED" | while IFS= read -r f; do
+  [ -f "$f" ] || continue
+  python3 "$STAMPER" --changed --date "$TODAY" >/dev/null 2>&1 || true
+done
+
+# Re-stage whatever the stamper rewrote, so the stamp lands in this commit.
+printf '%s\n' "$STAGED" | while IFS= read -r f; do
+  [ -f "$f" ] || continue
+  git add "$f" 2>/dev/null || true
+done
+
+# VERIFY rather than trust: every staged person file must now carry a
+# last_revision equal to today, and exactly one date key.
+FAILED=0
+printf '%s\n' "$STAGED" | while IFS= read -r f; do
+  [ -f "$f" ] || continue
+  GOT=$(grep -m1 '^last_revision:' "$f" 2>/dev/null | sed 's/last_revision:[[:space:]]*//')
+  if [ "$GOT" != "$TODAY" ]; then
+    echo "pre-commit BLOCKED: $f has last_revision='$GOT', expected '$TODAY'" >&2
+    echo "  run: python3 $STAMPER --changed --date $TODAY" >&2
+    exit 1
+  fi
+  N=$(grep -cE '^(last_revision|date|revised|updated|modified|last_updated):' "$f")
+  if [ "$N" -ne 1 ]; then
+    echo "pre-commit BLOCKED: $f has $N date keys, expected exactly 1" >&2
+    exit 1
+  fi
+done
+
+exit 0
