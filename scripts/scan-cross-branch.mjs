@@ -31,12 +31,40 @@
  *     main validator (checks #4/#6) — not this scanner.
  *
  * Usage:  node scripts/scan-cross-branch.mjs
- * Exit code: 0 = clean, 1 = contamination found.
+ * Exit code: 0 = clean, 1 = contamination found, 2 = would not judge (write-race).
+ *
+ * WRITE-RACE GUARD (2026-12-02, card tw-2026-12-01-002)
+ * ----------------------------------------------------
+ * This scanner reads src/data/people.json, which a regen job rewrites in place.
+ * On 2026-12-01 ~20:46 a cron tick read a TORN snapshot mid-regen and asserted a
+ * hard structural CONTRADICTION (exit 1) about a file that was milliseconds from
+ * being correct — "branch contamination" reported against data still being born.
+ * verify-relationships.mjs already refuses to judge such a file; this scanner did
+ * not. So it now does exactly the same thing: sample the file twice, settle, and
+ * if size or mtime moved, exit 2 ("could not run") — NEVER 1. Exit 1 is a claim
+ * about the data and must never be made about a file still being written.
  */
 
 import fs from 'fs';
 
-const people = JSON.parse(fs.readFileSync('./src/data/people.json', 'utf-8'));
+const PEOPLE = './src/data/people.json';
+const RACE_WINDOW_MS = 1500;
+
+function assertStable(path) {
+  const a = fs.statSync(path);
+  const wait = Date.now() + RACE_WINDOW_MS;
+  while (Date.now() < wait) { /* settle */ }
+  const b = fs.statSync(path);
+  if (a.mtimeMs !== b.mtimeMs || a.size !== b.size) {
+    console.log(`⚠ ${path} moved during the read window (size ${a.size}→${b.size}) — a regen is in flight. Refusing to judge.`);
+    process.exit(2);
+  }
+  return b;
+}
+
+assertStable(PEOPLE);
+
+const people = JSON.parse(fs.readFileSync(PEOPLE, 'utf-8'));
 const bySlug = new Map(people.map(p => [p.slug, p]));
 
 let flags = 0;
