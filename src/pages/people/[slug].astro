@@ -1531,6 +1531,32 @@ const sameAsLinks = lookupByPersonSlug(sameas, person.slug, allSlugs, {
   strict: import.meta.env?.DEV,
 }) || [];
 
+// ── ISO-8601 date coercion for Schema.org (added 2026-12-03) ──────────────
+// Schema.org Date values must be ISO-8601. The data stores human display
+// strings ("28 July 1974", or a bare "1870"). Emitting those raw made every
+// Date property invalid to search engines and AI crawlers — 197 birth and 78
+// death values across the site (measured from people.public.json).
+// Rule: convert a full D Month YYYY to YYYY-MM-DD; a bare year stays YYYY,
+// which IS a valid ISO gYear. Anything unparseable is OMITTED rather than
+// emitted as a display string — omit rather than lie.
+const MONTHS = { january:1, february:2, march:3, april:4, may:5, june:6, july:7,
+  august:8, september:9, october:10, november:11, december:12 };
+const toSchemaDate = (v) => {
+  const s = String(v ?? "").trim();
+  if (!s) return null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;          // already ISO
+  if (/^\d{4}$/.test(s)) return s;                        // gYear is valid
+  const m = s.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})$/);  // "28 July 1974"
+  if (m) {
+    const mo = MONTHS[m[2].toLowerCase()];
+    if (mo) return `${m[3]}-${String(mo).padStart(2, "0")}-${String(+m[1]).padStart(2, "0")}`;
+  }
+  return null;                                             // unknown shape: omit
+};
+const schemasBirth = toSchemaDate(person.birth_date)
+  || toSchemaDate(person.birth_year_display);
+const schemasDeath = toSchemaDate(person.death_year_display);
+
 // Enrich with given/family names, gender, spouse links when the data is available.
 const spouseSchema = (person.spouses || [])
   .map((s) => telferPeople.find((p) => p.id === s))
@@ -1551,9 +1577,8 @@ const personSchema = {
   ...(imageSchema ? { image: imageSchema } : {}),
   // Schema.org Date values must be valid ISO-8601; a "?" placeholder (unknown year)
   // is NOT a valid Date and fails validators, so the field is omitted entirely.
-  ...(person.birth_date ? { birthDate: person.birth_date }
-     : person.birth_year_display && person.birth_year_display !== "?" ? { birthDate: person.birth_year_display } : {}),
-  ...(person.death_year_display && person.death_year_display !== "?" && !person.is_living ? { deathDate: person.death_year_display } : {}),
+  ...(schemasBirth ? { birthDate: schemasBirth } : {}),
+  ...(schemasDeath && !person.is_living ? { deathDate: schemasDeath } : {}),
   // Public-tree matches (wikiTree / FamilySearch / FindAGrave / WikiData) anchor this
   // person as the SAME entity Google/AI already knows — the key genealogy entity boost.
   ...(sameAsLinks.length ? { sameAs: sameAsLinks } : {}),

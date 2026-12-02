@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T04:16:42+10:00",
+  "generated_at": "2026-12-03T09:23:39+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 730,
+  "count": 732,
   "kinds": {
-    "real": 712,
+    "real": 714,
     "redirect": 18,
     "empty": 0
   },
@@ -859,8 +859,8 @@
       "kind": "real"
     },
     "Elizabeth Float Smith (1825\u20131914).md": {
-      "sha256": "ed841f69ace70c705c138845519cf37466792d2073e6ea9298789eb8fa625ab1",
-      "sha256_whole": "666e22c5099cfb193e352257c52b3a3dc99cea2d795f114ac44ccf7bc24896e9",
+      "sha256": "e7352fd100ab0766672a7989d099c2ee1dd4737ce26dc94aed0b83a8024d47f6",
+      "sha256_whole": "335f074f27826d28477688a172172ebd7bbab0a9126a83ea17e0b585c0820af0",
       "kind": "real"
     },
     "Elizabeth Hannah (1836\u20131916).md": {
@@ -996,6 +996,11 @@
     "Emeline Couzens (1857\u20131949).md": {
       "sha256": "fda921b7232d449e604bda62dbe6e33c4cd55f1614a42b98e2d6d1b3af7ed627",
       "sha256_whole": "f2e34de681984c4fb3246eeb171c1f94848d8f79fdb3f37d60f6624fa9bd1712",
+      "kind": "real"
+    },
+    "Emily Alice Michell (b. c.1910s).md": {
+      "sha256": "df54b1325e87d739624d186a2c9e06cfac35d83223e5bff20925f3307366de24",
+      "sha256_whole": "e86730f2cb0e0d9df870bc8c7adf6cf5bb64fe60cc63ba4de74be96a0d58c1dc",
       "kind": "real"
     },
     "Emily Amelia Telfer (1913\u20132000).md": {
@@ -1931,6 +1936,11 @@
     "John Mahar (d. 1938).md": {
       "sha256": "9e7b1cc172d093fa06dd9247dbfbf443bb0a557eb1292ad018460d9901023fff",
       "sha256_whole": "91be39ebd656b1b48bd5162ae076c6d4053a5be4c327934bedc9061b1ce9d78f",
+      "kind": "real"
+    },
+    "John Michell (c.1870s\u201319??).md": {
+      "sha256": "54bf0ba1a297da2ca3ae8aca7a144f940750a27c54efef982108e026636d0e6e",
+      "sha256_whole": "6112fbcaaecd77031016547948d9685258b61aa06a2b8e9e0c39544b7987f2f0",
       "kind": "real"
     },
     "John Murray (1779\u20131849).md": {

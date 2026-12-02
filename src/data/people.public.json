@@ -2725,10 +2725,10 @@
     "generation": 4,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "soft-yes-provisional",
     "single_source": false,
-    "provisional_why": null,
-    "body_markdown": "# Elizabeth Float Smith (1825–1914)\n\n**Role:** Second wife of Joseph Farrow (1814–1899), married 1870\n\n| Relation | Name |\n|---|---|\n| Husband | [[Joseph Farrow (1814–1899)]] — married 1870 |\n| Former husband | John Philip Smith (died 24 April 1864 at Armagh, South Australia, aged 50) |\n| Father | Thomas Noakes Floate (—1841), buried West Terrace Cemetery, Adelaide |\n| Mother | Martha Chittenden (1790–1858); m. Thomas Noakes Floate 1810, then William Stephen Press 1843 |\n| Daughter | Martha Smith (1853–1854) — died in infancy |\n\n**Names in order:** born **Elizabeth Float** (maiden name, spelled **Floate** in the parish records of her parents) → **Elizabeth Smith** (m. John Philip Smith) → **Elizabeth Smith Farrow** (m. Joseph Farrow, 1870). \"Float Smith Farrow\" is a stack of three surnames, not a middle name.\n\n## Evidence\n\n- **Find a Grave**, memorial 215730514, page for Elizabeth *Float* Smith Farrow (1825–1914), citing Cheltenham Pioneer Cemetery — confirms the second marriage to Joseph Farrow, the former husband's death (24 Apr 1864, Armagh SA, aged 50), her parents and her daughter Martha Smith (1853–1854). Accessed 5 Nov 2026.\n- **Find a Grave**, memorial 158873843 — Thomas Noakes Floate, d. 12 Jul 1841, West Terrace Cemetery, Adelaide; child listed: Elizabeth *Float* Smith Farrow. Accessed 5 Nov 2026.\n- **Find a Grave**, memorial 161807486 — Martha *Chittenden* Press, 1790–1858; spouses Thomas Noakes Floate (m. 1810) and William Stephen Press (m. 1843). Accessed 5 Nov 2026.\n- Named as spouse in [[Joseph Farrow (1814–1899)]], which cites Find a Grave memorial 184343867.\n\n**Status: one documentary source (Find a Grave headstone record), plus the marriage recorded on her husband's note.**\n\n**Resolved 5 Nov 2026 — \"Float\" is her maiden name.** Her Find a Grave memorial (215730514) links her to her parents, **Thomas Noakes Floate** (d. 12 Jul 1841, West Terrace Cemetery, Adelaide) and **Martha Chittenden** (1790–1858, who married Thomas in 1810 and William Stephen Press in 1843). Find a Grave italicises maiden names, and it renders hers as *Float* — a phonetic spelling of the Cornish/Devon surname **Floate**. Her children by John Philip Smith include **Martha Smith (1853–1854)**, who died in infancy.\n\n(Superseded note removed 5 Nov 2026: an earlier line here speculated about a link to [[Joseph Francis Farrow]] — that is Joseph Francis Farrow, a *grandson* by Charles Farrow senior's first wife, not a child of this marriage. No relationship between them is recorded and none is asserted.)\n\n**Still open (research):** the Floate spelling as a printed register — SA BDM birth/marriage entries for Elizabeth Float/Floate, and any Victorian death registration confirming her parents' names. Until then the maiden-name spelling rests on the Find a Grave family links.\n\n**Status note:** her family page is now **Floate**, not Farrow — she married into the Farrows, she was not born one.\n\n**Shrink declared (5 Nov 2026):** one edge was removed — the pipeline's `siblings: [joseph-farrow]` link on this note and its mirror on Joseph Francis Farrow. That is one suspect relationship counted twice, not two losses: Joseph Francis is her **grandson** by Charles Farrow senior's first wife, so a sibling link between them was wrong in both directions. Her spouse, former spouse and both parents are intact and now sourced. The guard's three warnings (this pair, plus Charles Farrow Jr's `(unknown)` child placeholder) are all accounted for — nothing real was dropped.\n\n**Open lead — Elizabeth \"Lizzie\" Farrow:** Joseph Francis's sibling list also carries a bare `Elizabeth Telfer Farrow`, and the pipeline has since resolved it to [[Elizabeth Farrow]]. No parentage, dates or marriage are recorded for her anywhere in the vault or the book. She may be one of the nine children of Charles Farrow and Elizabeth Hannah Telfer, but **nothing here proves it and no link is asserted.** Named as a research lead only.",
+    "provisional_why": "Two independent groups confirm the parents' marriage, but the child Martha and the 1839 voyage rest on one archival family; not enough for verified, too much for unverified.",
+    "body_markdown": "# Elizabeth Float Smith (1825–1914)\n\n**Role:** Second wife of Joseph Farrow (1814–1899), married 1870\n\n| Relation | Name |\n|---|---|\n| Husband | [[Joseph Farrow (1814–1899)]] — married 1870 |\n| Former husband | John Philip Smith (died 24 April 1864 at Armagh, South Australia, aged 50) |\n| Father | Thomas Noakes Floate (—1841), buried West Terrace Cemetery, Adelaide |\n| Mother | Martha Chittenden (1790–1858); m. Thomas Noakes Floate 1810, then William Stephen Press 1843 |\n| Daughter | Martha Smith (1853–1854) — died in infancy |\n\n**Names in order:** born **Elizabeth Float** (maiden name, spelled **Floate** in the parish records of her parents) → **Elizabeth Smith** (m. John Philip Smith) → **Elizabeth Smith Farrow** (m. Joseph Farrow, 1870). \"Float Smith Farrow\" is a stack of three surnames, not a middle name.\n\n## Evidence\n\n- **Find a Grave**, memorial 215730514, page for Elizabeth *Float* Smith Farrow (1825–1914), citing Cheltenham Pioneer Cemetery — confirms the second marriage to Joseph Farrow, the former husband's death (24 Apr 1864, Armagh SA, aged 50), her parents and her daughter Martha Smith (1853–1854). Accessed 5 Nov 2026.\n- **Find a Grave**, memorial 158873843 — Thomas Noakes Floate, d. 12 Jul 1841, West Terrace Cemetery, Adelaide; child listed: Elizabeth *Float* Smith Farrow. Accessed 5 Nov 2026.\n- **Find a Grave**, memorial 161807486 — Martha *Chittenden* Press, 1790–1858; spouses Thomas Noakes Floate (m. 1810) and William Stephen Press (m. 1843). Accessed 5 Nov 2026.\n- Named as spouse in [[Joseph Farrow (1814–1899)]], which cites Find a Grave memorial 184343867.\n\n**SOURCE STATUS: TWO INDEPENDENT GROUPS — SOFT YES** — parents' marriage is confirmed by the Kent Archives parish register (P384/1/A/2 entry 193), independently of the Find a Grave memorial group. The child and the voyage rest on a single archival family, so treat those as a lead, not settled fact.\n\n**Resolved 5 Nov 2026 — \"Float\" is her maiden name.** Her Find a Grave memorial (215730514) links her to her parents, **Thomas Noakes Floate** (d. 12 Jul 1841, West Terrace Cemetery, Adelaide) and **Martha Chittenden** (1790–1858, who married Thomas in 1810 and William Stephen Press in 1843). Find a Grave italicises maiden names, and it renders hers as *Float* — a phonetic spelling of the Cornish/Devon surname **Floate**. Her only recorded child by John Philip Smith is **Martha Smith (1853–1854)**, who died in infancy.\n\n(Superseded note removed 5 Nov 2026: an earlier line here speculated about a link to [[Joseph Francis Farrow]] — that is Joseph Francis Farrow, a *grandson* by Charles Farrow senior's first wife, not a child of this marriage. No relationship between them is recorded and none is asserted.)\n\n**Still open (research):** the Floate spelling as a printed register — SA BDM birth/marriage entries for Elizabeth Float/Floate, and any Victorian death registration confirming her parents' names. Until then the maiden-name spelling rests on the Find a Grave family links.\n\n**Status note:** her family page is now **Floate**, not Farrow — she married into the Farrows, she was not born one.\n\n**Shrink declared (5 Nov 2026):** one edge was removed — the pipeline's `siblings: [joseph-farrow]` link on this note and its mirror on Joseph Francis Farrow. That is one suspect relationship counted twice, not two losses: Joseph Francis is her **grandson** by Charles Farrow senior's first wife, so a sibling link between them was wrong in both directions. Her spouse, former spouse and both parents are intact and now sourced. The guard's three warnings (this pair, plus Charles Farrow Jr's `(unknown)` child placeholder) are all accounted for — nothing real was dropped.\n\n**Open lead — Elizabeth \"Lizzie\" Farrow:** Joseph Francis's sibling list also carries a bare `Elizabeth Telfer Farrow`, and the pipeline has since resolved it to [[Elizabeth Farrow]]. No parentage, dates or marriage are recorded for her anywhere in the vault or the book. She may be one of the nine children of Charles Farrow and Elizabeth Hannah Telfer, but **nothing here proves it and no link is asserted.** Named as a research lead only.",
     "maiden_name": null,
     "roles": [
       "Second wife of Joseph Farrow (1814–1899), married 1870"
@@ -2746,7 +2746,11 @@
         "plain_name": "Martha Chittenden (1790–1858)"
       }
     ],
-    "children": [],
+    "children": [
+      {
+        "plain_name": "Martha Smith (1853–1854)"
+      }
+    ],
     "spouses": [
       "joseph-farrow-1814"
     ],
@@ -37089,6 +37093,53 @@
     "person_photo": null
   },
   {
+    "id": "Emily Alice Michell",
+    "slug": "emily-michell",
+    "first_name": "Emily",
+    "middle_name": "Alice",
+    "last_name": "Michell",
+    "birth_year": null,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "?",
+    "death_year_display": "",
+    "display_name": "Emily Alice Michell",
+    "title": "Emily Alice Michell (b. c.1910s)",
+    "lifespan": "?",
+    "generation": 99,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Emily Alice Michell (b. c.1910s)\n\n> Living or possibly living — details limited to the printed record (name, dates, places, immediate family).\n\n**Sources: SINGLE WITNESS — one civil registration.** The only record located for her is her marriage\ncertificate. Her birth year, birthplace and death are all **unknown**; \"c.1910s\" is an assumption from\nthe 1938 marriage date and is **not evidence**.\n\n**Role:** Daughter of John Michell; wife of Gordon Francis Telfer\n**Married:** 30 July 1938 — District of Port Adelaide, South Australia\n**Father:** [[John Michell (c.1870s–19??)|John Michell]]\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Father | [[John Michell (c.1870s–19??)|John Michell]] |\n| Husband | Gordon Francis Telfer (no profile yet) |\n**Husband:** Gordon Francis Telfer (no profile yet), son of [[Francis Adam Telfer (1875–1955)]] and Clara Ann Millicent Dunn)",
+    "maiden_name": null,
+    "roles": [
+      "Daughter of John Michell; wife of Gordon Francis Telfer"
+    ],
+    "tags": [
+      "family",
+      "non-telfer",
+      "married-in",
+      "person"
+    ],
+    "parents": [
+      "john-michell"
+    ],
+    "children": [],
+    "spouses": [
+      {
+        "plain_name": "Gordon Francis Telfer (no profile)"
+      }
+    ],
+    "siblings": [],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
     "id": "Emily Ellen Thorpe",
     "slug": "emily-ellen-thorpe",
     "first_name": "Emily",
@@ -37340,6 +37391,49 @@
       "james-shakespeare-mahar",
       "horace-lewis-mahar",
       "mildred-mary-mahar"
+    ],
+    "spouses": [],
+    "siblings": [],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "John Michell",
+    "slug": "john-michell",
+    "first_name": "John",
+    "middle_name": null,
+    "last_name": "Michell",
+    "birth_year": null,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "?",
+    "death_year_display": "?",
+    "display_name": "John Michell",
+    "title": "John Michell (c.1870s–19??)",
+    "lifespan": "? – ?",
+    "generation": 99,
+    "is_living": false,
+    "is_deceased": true,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# John Michell (c.1870s–19??)\n\n**Sources: SINGLE WITNESS — one civil registration.** Everything on this page comes from the marriage\ncertificate of his daughter. No birth, death, marriage or burial record for John himself has been found,\nand the SA indexes have not yielded a matching death. **Treat all dates here as unknown**, not as estimates.\n\n**Role:** Father of the bride on the marriage register of his daughter Emily Alice Michell\n**Daughter:** [[Emily Alice Michell (b. c.1910s)]] — married Gordon Francis Telfer (no profile yet) on 30 July 1938\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Daughter | [[Emily Alice Michell (b. c.1910s)|Emily Alice Michell]] |\n| Son-in-law | Gordon Francis Telfer (no profile yet) |\n\n## The evidence\n\nOne primary document names him, and only one:\n\n| Field | Value | Source |\n|---|---|---|\n|**Name** | John MICHELL | SA marriage reg. **391/3184** |\n|**Role** | Father of the bride | same |\n|**Daughter** | [[Emily Alice Michell (b. c.1910s)|Emily Alice Michell]] | same |\n|**Son-in-law** | Gordon Francis Telfer (son of Francis Adam Telfer) | same |\n|**Place** | District of Port Adelaide, South Australia | same |\n|**Date** | 30 July 1938 | same |\n\nThe source is a **civil registration** — the strongest class of record — but it proves only one fact:\nthat on 30 July 1938 a man named John Michell was recorded as Emily Alice Michell's father.\nIt says nothing about when he was born, where, whom he married, when or where he died, or his\noccupation.\n\n## What is NOT known\n\nWritten down deliberately, so nobody later mistakes silence for a negative finding:\n\n- **Birth** — unknown. No SA birth registration has been located. \"c.1870s\" is a working assumption from\n  his daughter's likely birth decade, **not evidence**.\n- **Death** — unknown. SA death index sweeps for MICHELL have not been matched to him.\n- **Marriage** — unknown. Emily's mother is not named on the marriage certificate.\n- **Origin** — unknown. Michell is a Cornish surname; whether he was Cornish-born, English-born or\n  South Australian-born is not established.\n\n## Next steps\n\n1. **Emily Alice Michell's birth registration** would name both parents, including her mother, and give\n   John's occupation and age. This is the single highest-value record available.\n2. A **Michell death index sweep** across the SA indexes, filtered on Port Adelaide and the 1938–1960\n   window, once a birth year is known.\n3. **Trove** funeral/death notices for \"Michell\" in the Port Adelaide district after 1938.\n\n*Page created 3 December 2026 from board card tk-verify-john-michell-20261203. No fact on this page is\nestablished beyond the single register entry above.*",
+    "maiden_name": null,
+    "roles": [
+      "Father of the bride on the marriage register of his daughter Emily Alice Michell"
+    ],
+    "tags": [
+      "family",
+      "non-telfer",
+      "married-in",
+      "person"
+    ],
+    "parents": [],
+    "children": [
+      "emily-michell"
     ],
     "spouses": [],
     "siblings": [],

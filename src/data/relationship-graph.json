@@ -3559,6 +3559,16 @@
       "slug": "william-dunn",
       "id": "William George Dunn (d.1966)",
       "generation": 99
+    },
+    {
+      "slug": "emily-michell",
+      "id": "Emily Alice Michell",
+      "generation": 99
+    },
+    {
+      "slug": "john-michell",
+      "id": "John Michell",
+      "generation": 99
     }
   ],
   "edges": {
@@ -7374,6 +7384,10 @@
       {
         "from": "martha-henstridge-1854",
         "to": "alma-telfer"
+      },
+      {
+        "from": "john-michell",
+        "to": "emily-michell"
       }
     ],
     "spouseOf": [
