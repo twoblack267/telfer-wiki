@@ -3549,6 +3549,11 @@
       "slug": "margaret-parker-1872",
       "id": "Margaret Eliza Parker (1872)",
       "generation": 5
+    },
+    {
+      "slug": "alma-telfer",
+      "id": "Alma Tressie Telfer (1893)",
+      "generation": 5
     }
   ],
   "edges": {
@@ -7352,6 +7357,14 @@
       {
         "from": "jean-telfer-1840",
         "to": "margaret-parker-1872"
+      },
+      {
+        "from": "john-telfer-1840",
+        "to": "alma-telfer"
+      },
+      {
+        "from": "martha-henstridge-1854",
+        "to": "alma-telfer"
       }
     ],
     "spouseOf": [
@@ -8080,6 +8093,10 @@
       {
         "from": "agnes-paynter-1895",
         "to": "thomas-paynter"
+      },
+      {
+        "from": "alan-telfer-1890",
+        "to": "alma-telfer"
       },
       {
         "from": "alan-telfer-1890",
@@ -12272,6 +12289,66 @@
       {
         "from": "joanna-parker",
         "to": "margaret-parker-1872"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "charles-telfer-1875"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "clara-blanche-telfer-1883"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "colin-telfer-1889"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "douglas-telfer-1887"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "elizabeth-telfer-1868"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "isabella-telfer-1880"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "james-telfer-1866"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "john-telfer-1882"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "maria-clara-telfer-1878"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "marian-cornish-1896"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "mark-telfer-1877"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "martha-cameron-1873"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "robert-telfer-1886"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "roland-telfer"
+      },
+      {
+        "from": "alma-telfer",
+        "to": "susan-telfer-1871"
       }
     ],
     "stepParentOf": [

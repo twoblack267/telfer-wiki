@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T03:01:06+10:00",
+  "generated_at": "2026-12-03T04:07:13+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 728,
+  "count": 729,
   "kinds": {
-    "real": 710,
+    "real": 711,
     "redirect": 18,
     "empty": 0
   },
@@ -94,8 +94,8 @@
       "kind": "real"
     },
     "Alan Dale Telfer (1890\u20131937).md": {
-      "sha256": "ab98b21c3b4928ea00fe804e9d084e01aac6e7764447f42d3aa5f9ec017a439f",
-      "sha256_whole": "ca877920667b5381ff94b243c9ee4bf5aeaf975350c5edebb3757f4193335bc8",
+      "sha256": "d1fb284558654ab376ad468c8d74398dbf1e09ea451719d89e5e38411121293a",
+      "sha256_whole": "51a4ba7378bd89265efb5b03a6eeaa8e428f92be54437f1e9b680e157ce8353e",
       "kind": "real"
     },
     "Alan Theodore Downs (1905\u20131959).md": {
@@ -196,6 +196,11 @@
     "Alma Maud Stribling (1891\u20131987).md": {
       "sha256": "e30a233b6a5cf14fad559e03be577cf332984f06f9ce174752d920669d94a675",
       "sha256_whole": "07b89b037603c2060a9f85cfe344e8698eb0f6e9fd4eb290754e89a0db74029e",
+      "kind": "real"
+    },
+    "Alma Tressie Telfer (1893\u20131976).md": {
+      "sha256": "a58c9146cb1c5d33140796daacd77cc4d44efa00b3e5d091631562f1abf60fc4",
+      "sha256_whole": "2fd7c5bf7af8507b70194a3810babced28cc67917056f9e7fd6d385f655add61",
       "kind": "real"
     },
     "Amanda Nicolle Lawrie.md": {
@@ -539,8 +544,8 @@
       "kind": "real"
     },
     "Charles Telfer (1875\u20131954).md": {
-      "sha256": "1d167d3d1a11b65538766201389323222f3fbec8fc5d11040276c88a13bd7431",
-      "sha256_whole": "d11a00af76c4bf0c53a74848b396d689b88d3fccf2435f78dcf30712ae64af54",
+      "sha256": "98e79f94a7b83899d9ac77ad92a872a1664e9c0360c8a02e8b624f59309c0e5e",
+      "sha256_whole": "20738150e13c5e38e605c1b87f1ea42fca88c05adfde8a16fa77f9026027318d",
       "kind": "real"
     },
     "Charlotte Eloise Hooper (b. 2004).md": {
@@ -569,8 +574,8 @@
       "kind": "real"
     },
     "Clara Blanche Telfer (1883\u20131974).md": {
-      "sha256": "eb77cb94cc82fd27370cceb99d402d4746b16f7ff24dae1fbe8ad684a088b902",
-      "sha256_whole": "cbd273016239eb9cd1948030856958471e4839d337200247b5696dd50208d853",
+      "sha256": "62ea78dca94072ecc33ac4d40902c66195f3c74d5b1cf86172b3b5a0c9ec56d3",
+      "sha256_whole": "e1997f182c0cf7b72f94f87b4b7de338c7e7ae7ba1f771d75e53325dfb32c4be",
       "kind": "real"
     },
     "Clarice May Fatchen.md": {
@@ -759,8 +764,8 @@
       "kind": "real"
     },
     "Douglas Telfer (1887\u20131956).md": {
-      "sha256": "29799356f2e329dbf48a6d7600dae060c36cbebc0f59e28c5881e7aa4c76077b",
-      "sha256_whole": "57f77423e2ac481c6fe8cbc893143a72c4dde0cc5d7f2dd22295f61d6c7955f3",
+      "sha256": "45b850fb552def7c2c82c075dd2366fe4505043d243d4f33de79d8ce63184ddd",
+      "sha256_whole": "d27d7876fc66111804a63d653805ee826b3d443bb070e7a471f9874c648fefea",
       "kind": "real"
     },
     "Edith Amelia Telfer (1908\u20131969).md": {
@@ -1524,8 +1529,8 @@
       "kind": "real"
     },
     "Isabella Lucieton Telfer (1880\u20131964).md": {
-      "sha256": "bbd7170fb21f1cc5e87a1ba6f1bc8a3acafa34ff0fad4e008d6e4bdedb10c93e",
-      "sha256_whole": "fb3dcc2b6dc4c72fc603c863b6a0ec64f8bf3fffa54e099d1b69d7413ca9f748",
+      "sha256": "0ee467b4d7a3ad43dff3506a5f10aa971fae0b482ca50eb5a1cd8b9c47e98209",
+      "sha256_whole": "1fcc9882f2b395d52471a349ed3e7b0d775178e0c483d13be046c5c0654dcde9",
       "kind": "real"
     },
     "Isabella Mabel Parker Carne (1895\u20131954).md": {
@@ -1949,8 +1954,8 @@
       "kind": "real"
     },
     "John Roland Telfer (1882\u20131975).md": {
-      "sha256": "6d470dccca5fdb3f1859e7e1d5daef33c627a9c4538d302bf317e3af7f1f4f5d",
-      "sha256_whole": "96279d86c684d9638abebb86bcbaa97c300499876ef4a1311df37fdbbbb190c5",
+      "sha256": "0562680b3d57c63c42b58603b3a8afeb7b49737e662ab1b6c3978784853ca677",
+      "sha256_whole": "74154959f8c351da16983db79d7182be62574856610adff59f121ff86363c04f",
       "kind": "real"
     },
     "John Ross Bassett (b. 1963).md": {
@@ -1975,7 +1980,7 @@
     },
     "John Telfer (1840\u20131913).md": {
       "sha256": "92a7f42c429308f1978af4620169f9ff0af1441c7c26129507226526d9b8a64b",
-      "sha256_whole": "9de8c44cb7bd5d4b633b93a8d3ac8c7ffb63166c3d082ca35de204e43014e4b7",
+      "sha256_whole": "e5b1ea16e60e449bff5683af5b4e01d1b66f904c207cee3e35695273e1873721",
       "kind": "real"
     },
     "John Telfer (1847\u20131929).md": {
@@ -2534,8 +2539,8 @@
       "kind": "real"
     },
     "Maria Clara Telfer (1878\u20131903).md": {
-      "sha256": "d327e9246a70289e4981c3988cb5549df29fd5be5fb4cd011f4dfea08feb1839",
-      "sha256_whole": "6920d531ea5b449540e2959943ebccd8fc21ef9c3e8a0c720c33b84963711693",
+      "sha256": "0d8ce66545e5498a5b7d10e41999fafb93a9c937145d789324268d2143bf48b4",
+      "sha256_whole": "5725297ac7a5681ef5dae82813c77efd509a66a4808a713ebdfb6b24d5128c83",
       "kind": "real"
     },
     "Marion Lawrie (1838\u20131920).md": {
@@ -2544,8 +2549,8 @@
       "kind": "real"
     },
     "Marion May Telfer Cornish (1901\u20131983).md": {
-      "sha256": "0b01a33f9c94a5b73d218c6d05aa025a8cbe707ef388cf647a29e75b16c9174f",
-      "sha256_whole": "c7d08e2d774aa885a3181e1e393ed31147c1dd6768e3a82667a3f02f69be70c1",
+      "sha256": "53b082393466d645f055d1f241164dfb5d8abaf94ccbd342d5d9f17ab6863a7e",
+      "sha256_whole": "d5dcad8fb75f34e3a7823a07947de7ba4291b24dd2cc68915a29d665472692cc",
       "kind": "real"
     },
     "Marion Vida Lawrie (1888\u20131955).md": {
@@ -2589,8 +2594,8 @@
       "kind": "real"
     },
     "Mark Telfer (1877\u20131946).md": {
-      "sha256": "8eaf800ce6c008b2b65bba82615e6c512ffee6ba41b105e82a97a66dc764b2e6",
-      "sha256_whole": "da674e14afb72c0752e270f304f9752bc4fe6db0edda207c2578950ac5bdc06f",
+      "sha256": "79714ad0097fcad3c71aef5451d99526257a61d0dfdde4a73d990b3d0e40a2be",
+      "sha256_whole": "a0a3025cd55e50475067c722b9d2e54064e11b977629b38b0647fe33f17aa79d",
       "kind": "real"
     },
     "Martha Allen (1840\u20131876).md": {
@@ -2604,8 +2609,8 @@
       "kind": "real"
     },
     "Martha Henstridge (~1854\u20131921).md": {
-      "sha256": "07ed0676c2a81a8f13d81bf34823e71b82269505c709076c4408e923f4727259",
-      "sha256_whole": "321819b8c8e7defa6103ca069e18c15c39ea7b5484e5277109ad5409d1fa3d04",
+      "sha256": "37299941b1a9b2e83a0edc0361ae40af11591f79776b7ddf7f79ef46e5738a46",
+      "sha256_whole": "bc34ef2db1875afbde76c35c7b110b9a300eaf288b6da871d2859bb9ea24fd3a",
       "kind": "real"
     },
     "Martha Pearce Telfer (1898\u20131978).md": {
@@ -3019,8 +3024,8 @@
       "kind": "real"
     },
     "Robert Freddy Telfer (1886\u20131949).md": {
-      "sha256": "35c496c807e6e2151adea028d3a99b3557758a628f55aab627b0aa31fb7f6432",
-      "sha256_whole": "082d63b439ebf3404255d0535e07d80e7192f9e698f40fe85fcc2b7d691d3fa1",
+      "sha256": "2b536ebdddfb77146c0f5655c81bdb59efd5d400012bdf715156e631a24a7160",
+      "sha256_whole": "959aa15a3d92a2f0a3840de7ed0deadc6499d3f44afb1722170ff360bd892a0e",
       "kind": "real"
     },
     "Robert John Godfrey.md": {
