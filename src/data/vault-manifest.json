@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T04:07:13+10:00",
+  "generated_at": "2026-12-03T04:16:42+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 729,
+  "count": 730,
   "kinds": {
-    "real": 711,
+    "real": 712,
     "redirect": 18,
     "empty": 0
   },
@@ -569,8 +569,8 @@
       "kind": "real"
     },
     "Clara Ann Millicent (Dunn) Telfer (1878\u20131966).md": {
-      "sha256": "6d34bf086b357c098dfa69ab46aa22b38121ebad63b6bec404cc03a32b8643b5",
-      "sha256_whole": "ab0f5a4d755388c9b833e427c0ac62371df82761a76ba90c166463d9f32a7e2a",
+      "sha256": "d94142ebccddfdfae485622f5acefc1fcb3f535aa9c3325307cdf581ef83328a",
+      "sha256_whole": "ce24a82e9c4cae6c7551a890009359583607e3d8ffa8dff2927ae1f96adbdf0c",
       "kind": "real"
     },
     "Clara Blanche Telfer (1883\u20131974).md": {
@@ -3566,6 +3566,11 @@
     "William Francis \"Frank\" Telfer (1885\u20131955).md": {
       "sha256": "62be74fbedd7408477ad70434233b06eb82e68684999d1d271c64247bd8cad5a",
       "sha256_whole": "20f771a530764282660971e021217df9c609a64a5420802e4b307c97880cd99e",
+      "kind": "real"
+    },
+    "William George Dunn.md": {
+      "sha256": "22efc50f9f284cd220293d14925d33d10955815c6fe195cca1c61ef344eb47d7",
+      "sha256_whole": "418b43407cc9e0a59f5a7a15bba44cac9a940e32cccce4247237541c7f689a5c",
       "kind": "real"
     },
     "William Henry Parker (1893\u20131968).md": {

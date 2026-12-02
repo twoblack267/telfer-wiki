@@ -3554,6 +3554,11 @@
       "slug": "alma-telfer",
       "id": "Alma Tressie Telfer (1893)",
       "generation": 5
+    },
+    {
+      "slug": "william-dunn",
+      "id": "William George Dunn (d.1966)",
+      "generation": 99
     }
   ],
   "edges": {
@@ -3769,6 +3774,10 @@
       {
         "from": "george-hucks-1875",
         "to": "charlotte-beven-1906"
+      },
+      {
+        "from": "william-dunn",
+        "to": "clara-ann-millicent-telfer-1878"
       },
       {
         "from": "john-telfer-1840",
