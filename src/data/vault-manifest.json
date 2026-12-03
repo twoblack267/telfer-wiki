@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T03:00:47+10:00",
+  "generated_at": "2026-12-04T04:01:13+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 732,
+  "count": 733,
   "kinds": {
-    "real": 714,
+    "real": 715,
     "redirect": 18,
     "empty": 0
   },
@@ -1784,8 +1784,8 @@
       "kind": "real"
     },
     "Jean Telfer (1840\u20131892).md": {
-      "sha256": "7a6dc6945673674eaca6149b51d3a6f2e61537628f564bc44d665671d70eecb0",
-      "sha256_whole": "5df1cb7ec13dfcf207a7b6bec7037662831d8f5dc26086e5158b3d3a42885e74",
+      "sha256": "373ccce254c2580855d6ad5f02308f4b172baaec6fa0e265fa1b42d5152d870b",
+      "sha256_whole": "0c379a3e27933f40edeecadecbbb095db3294ae6878981bf671124bd62c33826",
       "kind": "real"
     },
     "Jemima Williams Masters Grant (1850\u20131919).md": {
@@ -2616,6 +2616,11 @@
     "Martha Ann Masters Radford (1839\u20131912).md": {
       "sha256": "2aa101edcc10b5e2de671b6d19f02711a1fc44c1c0474792fdad86f7429e52bf",
       "sha256_whole": "fccd08e8699ed2fe098cba5deddbab47902aac6508fe6f1ce26181f8e94e8bd0",
+      "kind": "real"
+    },
+    "Martha Baizze Parker (1878\u20131907).md": {
+      "sha256": "f1407ca9882719f91c6700826c1adef865f3108747fc5fa6304248fc4f39cb29",
+      "sha256_whole": "27c133a56e1a823b2acb6b25142cfabe7b655f2469d5db2117f2f0451016f943",
       "kind": "real"
     },
     "Martha Henstridge (~1854\u20131921).md": {

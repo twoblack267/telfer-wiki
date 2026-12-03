@@ -3569,6 +3569,11 @@
       "slug": "john-michell",
       "id": "John Michell",
       "generation": 99
+    },
+    {
+      "slug": "martha-parker",
+      "id": "Martha Baizze Parker (1878)",
+      "generation": 5
     }
   ],
   "edges": {
@@ -7388,6 +7393,14 @@
       {
         "from": "john-michell",
         "to": "emily-michell"
+      },
+      {
+        "from": "frederick-parker-1848",
+        "to": "martha-parker"
+      },
+      {
+        "from": "jean-telfer-1840",
+        "to": "martha-parker"
       }
     ],
     "spouseOf": [
@@ -12290,6 +12303,10 @@
         "to": "margaret-parker-1872"
       },
       {
+        "from": "annie-parker",
+        "to": "martha-parker"
+      },
+      {
         "from": "ethel-parker",
         "to": "frederick-parker-1874"
       },
@@ -12302,6 +12319,10 @@
         "to": "margaret-parker-1872"
       },
       {
+        "from": "ethel-parker",
+        "to": "martha-parker"
+      },
+      {
         "from": "frederick-parker-1874",
         "to": "joanna-parker"
       },
@@ -12310,8 +12331,20 @@
         "to": "margaret-parker-1872"
       },
       {
+        "from": "frederick-parker-1874",
+        "to": "martha-parker"
+      },
+      {
         "from": "joanna-parker",
         "to": "margaret-parker-1872"
+      },
+      {
+        "from": "joanna-parker",
+        "to": "martha-parker"
+      },
+      {
+        "from": "margaret-parker-1872",
+        "to": "martha-parker"
       },
       {
         "from": "alma-telfer",
