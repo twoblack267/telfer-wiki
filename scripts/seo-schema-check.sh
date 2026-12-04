@@ -93,7 +93,7 @@ else
   PF=$(get PARSE_FAIL)
   case "$PF" in
     0) ok "every JSON-LD block parses as valid JSON" ;;
-    *) bad "malformed JSON-LD on homepage — ${PF#*[} (crawlers discard it silently)" ;;
+    *) bad "malformed JSON-LD on homepage — ${PF#[} (crawlers discard it silently)" ;;
   esac
 
   WSU=$(get WEBSITE_URL)
