@@ -107,15 +107,43 @@ function leadImage(slug: string) {
    The label deliberately does NOT say "alive" from a missing death year — a
    missing year is a gap in the record, not proof of life. */
 function lifeStatus(p: any): string {
+  return lifeStatusFor(p, null);
+}
+function lifeStatusFor(p: any, cardYear: unknown): string {
   const b = p.birth_year ? String(p.birth_year) : "";
   const d = p.death_year ? String(p.death_year) : "";
   const living = !!p.is_living;
   const dead = !!p.is_deceased || !!d;
-  /* Pre-1920 births with no death year are not "status unknown" — the record is
-     silent, but a 1785 birth is not a living person. Named plainly rather than
-     dressed up as a status: no death date in the record. */
-  const longAgo = b && parseInt(b, 10) < 1920;
+  /* A birth card is not a death card. Mark, 4 Dec 2026: "no one in this
+     entirety is living, absolutely everyone is dead dead dead" — every one of
+     the 369 birth cards belonging to a deceased person was printing "died"
+     underneath the name, because this function could only see the PERSON and
+     not which event the label was being attached to. A lifespan belongs to a
+     person; "died" belongs to an event. Pass the card's own year, and the
+     status is read from that year: back before the death year = at that point
+     they were alive; on or after it = died. */
+  const yearNum = parseYearValue(cardYear);
+  const birthNum = parseYearValue(p.birth_year);
+  const deathNum = parseYearValue(p.death_year);
+  if (yearNum !== null) {
+    if (deathNum !== null) {
+      /* Same-year birth and death: the page merges the two into one card, so
+         "born and died the same year" is the honest label for it. */
+      return birthNum !== null && birthNum === deathNum && yearNum === deathNum
+        ? "born and died the same year"
+        : yearNum >= deathNum
+          ? "died"
+          : "born";
+    }
+    if (dead) return "born"; // deceased per record, no death year known
+    if (living) return "living";
+    return b ? "no death date in the record" : "no dates recorded";
+  }
   if (b && d) {
+    /* Pre-1920 births with no death year are not "status unknown" — the record is
+       silent, but a 1785 birth is not a living person. Named plainly rather than
+       dressed up as a status: no death date in the record. */
+    const longAgo = b && parseInt(b, 10) < 1920;
     /* Mark, 27 Nov 2026: "we should have when they die a date only not when
        they were live as well." The range used to print on BOTH the birth card
        and the death card, so the same "1741-1819" appeared twice per person.
@@ -175,7 +203,7 @@ for (const p of telferPeople) {
         p.slug,
         isAmbiguousRow(p, p.birth_year) ? `is born (${lifespan(p)})` : "is born",
         "",
-        lifeStatus(p),
+        lifeStatusFor(p, p.birth_year),
       ),
     );
   }
@@ -217,7 +245,7 @@ for (const p of telferPeople) {
               ? `is born and dies the same year (${lifespan(p)})`
               : "is born and dies the same year",
             "",
-            lifeStatus(p),
+            lifeStatusFor(p, p.death_year),
           ),
         );
       }
@@ -233,7 +261,7 @@ for (const p of telferPeople) {
             ? (aged === "?" ? `dies (${lifespan(p)})` : `dies, aged ${aged} (${lifespan(p)})`)
             : aged === "?" ? "dies" : `dies, aged ${aged}`,
           "",
-          lifeStatus(p),
+          lifeStatusFor(p, p.death_year),
         ),
       );
     }
