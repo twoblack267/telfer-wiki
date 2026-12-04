@@ -77,9 +77,49 @@ const recentPeople = (recentData.people || [])
   })
   .filter(Boolean)
   .slice(0, 9);
+
+const homeSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Telfer Wiki",
+  alternateName: "Telfer Family Wiki",
+  url: "https://telferwiki.com/",
+  description:
+    "A digital family history archive tracing nine generations of Telfers from Scotland to South Australia.",
+  inLanguage: "en-AU",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: "https://telferwiki.com/search/?q={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  },
+};
+
+const homeCollectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Telfer Wiki — Family History Archive",
+  url: "https://telferwiki.com/",
+  about: {
+    "@type": "Thing",
+    name: "Telfer family history, Scotland to South Australia",
+  },
+  isPartOf: {
+    "@type": "WebSite",
+    name: "Telfer Wiki",
+    url: "https://telferwiki.com/",
+  },
+};
 ---
 
-<BaseLayout title="Home">
+<BaseLayout
+  title="Home"
+  canonicalPath="/"
+  ogType="website"
+  schema={[homeSchema, homeCollectionSchema]}
+>
   <div class="space-y-3 sm:space-y-4">
     <!-- Hero -->
     <section class="text-center py-4 sm:py-6 border-b-2 border-[var(--color-border)]">

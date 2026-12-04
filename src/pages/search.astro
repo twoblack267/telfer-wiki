@@ -252,6 +252,13 @@ const telferPeople = people.filter((p) => (p.branch === "telfer" || !p.branch) &
       render(rank(input.value.trim()));
     });
 
+    // Sitelinks SearchBox: Schema.org SearchAction points at /search/?q=
+    // so Google's search box lands here with a term already in the URL.
+    // Without this the query string is ignored and the reader sees the
+    // full list — a dead end that looks like a broken link.
+    const urlQuery = new URLSearchParams(window.location.search).get("q");
+    if (urlQuery) input.value = urlQuery;
+
     render(rank(input.value.trim()));
   });
 </script>
