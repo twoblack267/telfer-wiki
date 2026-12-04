@@ -75,6 +75,26 @@ else
   bad "sample person page not found: $PAGE"
 fi
 
+# ── 5b. Structured data at the ROOT of the site ──
+# Chained in 2026-12-04. Every other row of the SEO checklist had a script
+# guarding it; the schema row had only a human who remembered to look. It
+# was done once (homepage WebSite + SearchAction + CollectionPage) and
+# nothing would have told us if it quietly broke or the deploy went stale.
+# The gate lives in its own script so it can be run alone, but the SEO crew
+# calls it here so it cannot be forgotten. A failing gate = a failing run.
+say ""
+say "── 5b. Site-root structured data ──"
+GATE_OUT=$(./scripts/seo-schema-check.sh --no-live 2>&1)
+GATE_RC=$?
+printf '%s\n' "$GATE_OUT" | sed -E 's/^===.*===$//; /^$/d'
+if [ $GATE_RC -eq 0 ]; then
+  GP=$(printf '%s\n' "$GATE_OUT" | sed -n 's/^=== RESULT: \([0-9]*\) passed.*/\1/p')
+  ok "site-root schema gate: ${GP:-all} checks passed"
+else
+  bad "site-root schema gate FAILED — $(printf '%s\n' "$GATE_OUT" | sed -n 's/^ISSUES: //p')"
+fi
+say ""
+
 # ── 5. Sitemap person-page coverage (privacy-aware) ──
 # Count EXACT /people/<slug>/ person pages in the live sitemap and compare
 # against the actual public person count minus the deliberately NOINDEX'd
