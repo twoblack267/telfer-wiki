@@ -64,7 +64,12 @@ function findPerson(id: string | undefined, dataset = allPeople) {
   if (!id) return undefined;
   // Try exact matches first
   if (personById.has(id)) return personById.get(id);
+  // children/spouses[] are inconsistently stored: 425 entries are bare slugs ("simeon-david-
+  // telfer-1983") while the rest are display names ("Simeon (1982–?)"). A slug-only lookup here
+  // fixes the whole class — those children rendered as unlinked duplicates of people who DO
+  // have pages (fixed 2026-12-04).
   if (personBySlug.has(id)) return personBySlug.get(id);
+  if (personBySlug.has(id.toLowerCase())) return personBySlug.get(id.toLowerCase());
   
   // Check if input contains a birth year in parentheses
   const yearMatch = id.match(/\((\d{4})/);
@@ -387,9 +392,9 @@ function renderTree(person: TreeNode, depth = 0, options = {}) {
   // A missing death year prints "?" — never "living". See rules L306-L308.
   const lifespan = `${person.birth_year || "?"}–${person.death_year ?? "?"}`;
   const livingBadge = "";
-  const virtualBadge = person.virtual
-    ? ' <span class="badge badge-virtual text-xs" style="background: var(--color-warning); color: var(--color-surface);">virtual</span>'
-    : "";
+  // No badge: a bare name in the family record simply has no link (it reads as plain text
+  // rather than a button). A visible "virtual" token on 169 innocent names was noise (2026-12-04).
+  const virtualBadge = "";
   const spouses = person._resolvedSpouses && person._resolvedSpouses.length
     ? person._resolvedSpouses
     : (spouse ? [spouse] : []);
@@ -409,8 +414,15 @@ function renderTree(person: TreeNode, depth = 0, options = {}) {
   // why people who married into the family (Gwendoline, Jessie Kathleen) could be seen on
   // their husband's line but never reached or clicked (diagnosed 2026-09-24).
   const spouseBranches = spouses;
+  // Surname label only where it adds information: a spouse whose printed line does not already
+  // carry that surname. The old rule guessed an unlinked child's surname from the parent, which
+  // printed nonsense pairs like "Esther Parkins [Smith]" (fixed 2026-12-04).
+  const nameWords = person.display_name.toLowerCase().split(/\s+/);
   const surnameLabel =
-    person.last_name?.toLowerCase() !== "telfer"
+    person.last_name
+      && person.last_name.toLowerCase() !== "telfer"
+      && !nameWords.includes(person.last_name.toLowerCase())
+      && person.spouseOf
       ? ` <span class="text-xs text-[var(--color-muted)]">[${person.last_name}]</span>`
       : "";
   const isCurrent = currentId && person.id === currentId;
@@ -420,7 +432,7 @@ function renderTree(person: TreeNode, depth = 0, options = {}) {
   const openAttr = depth === 0 ? "open" : "";
 
   let html = `
-${indent}<details class="tree-node ${highlightClass}" ${openAttr} data-id="${person.id}">
+${indent}<details class="tree-node ${highlightClass}" ${openAttr} data-id="${person.virtual ? `v-${person.display_name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}` : person.id}">
 ${indent}  <summary class="cursor-pointer select-none flex items-center gap-2 px-2 py-1 rounded ${highlightClass}" tabindex="0">
 ${indent}    <span class="font-mono text-[var(--color-heading)] shrink-0">${"│  ".repeat(depth)}├─</span>
 ${indent}    <strong>${(() => {
@@ -682,10 +694,6 @@ const pageTitle = "Telfer Family Tree — All Generations";
         <div class="flex items-center gap-2">
           <span class="font-mono text-[var(--color-heading)]">├─</span>
           <span>Click to expand/collapse branch</span>
-        </div>
-        <div class="flex items-center gap-2">
-          <span class="text-xs text-[var(--color-muted)]">[Surname]</span>
-          <span>Married name (non-Telfer surname)</span>
         </div>
         <div class="flex items-center gap-2">
           <span>+ Name (years)</span>
