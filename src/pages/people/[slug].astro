@@ -1850,11 +1850,16 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
                   margin-left: 0;
                   margin-right: 0;
                   overflow-x: auto;
+                  /* Hint that there is more to the right. Without this the box
+                     just looks like a truncated image and nobody swipes. */
+                  background:
+                    linear-gradient(to right, transparent 85%, rgba(0,0,0,0.18)) right / 40px 100% no-repeat;
+                  padding-bottom: 0.5rem;
                 }
                 .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
                 .wiki-content figure:has(img[src*="obituary"]) img {
-                  /* Beat Tailwind's max-w-full with a direct child selector
-                     and !important — the utility otherwise wins the cascade. */
+                  /* Beat Tailwind's max-w-full with !important — the utility
+                     otherwise wins the cascade and pins it to the column. */
                   width: auto !important;
                   max-width: none !important;
                   height: auto;
