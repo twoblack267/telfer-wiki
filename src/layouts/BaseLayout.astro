@@ -1820,6 +1820,27 @@ function navIsActive(entry: { href: string; match: string }): boolean {
       max-width: min(96vw - 2rem, 1400px);
     }
   }
+
+  /* 2026-12-05, third pass — mobile. A phone has no pixels to spare: at 390px
+     the window chrome and the 8px body padding were eating ~50px of the 390
+     available, so the clipping lost 13% of its resolution to framing. On a
+     small screen the scan IS the page: go edge to edge. */
+  @media (max-width: 640px) {
+    #skippy-lightbox .lb-window {
+      width: 100vw;
+      max-width: 100vw;
+      margin: 0;
+      border-radius: 0;
+    }
+    #skippy-lightbox .lb-body {
+      padding: 0;
+    }
+    #skippy-lightbox .lb-body img,
+    #skippy-lightbox .lb-body img.is-document {
+      max-width: 100%;
+      border-radius: 0;
+    }
+  }
   #skippy-lightbox .lb-caption {
     margin: 0.5rem auto 0;
     max-width: 68ch;
