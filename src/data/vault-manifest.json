@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T07:03:35+10:00",
+  "generated_at": "2026-12-05T10:08:04+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 733,
+  "count": 734,
   "kinds": {
-    "real": 715,
+    "real": 716,
     "redirect": 18,
     "empty": 0
   },
@@ -884,8 +884,8 @@
       "kind": "real"
     },
     "Elizabeth Lawrie (1847\u20131907).md": {
-      "sha256": "42d687c643ff8602a3574c2ff7814b5d7de0e119f9e54acfd0264e37ddce0a7f",
-      "sha256_whole": "ca026638b7fa13a9a22279cc18f377ef1de3e9f1334e975bc2ac1380af1acc68",
+      "sha256": "fa3c71ac1876aecad4b752f950d2b0098966432dd24ed969be88b17482a588ca",
+      "sha256_whole": "8d9363b04388ea3398ac5da8248d04862a5419f07b2fe989fefc89357da3af51",
       "kind": "real"
     },
     "Elizabeth Lilian Telfer (1896\u20131967).md": {
@@ -998,9 +998,9 @@
       "sha256_whole": "f2e34de681984c4fb3246eeb171c1f94848d8f79fdb3f37d60f6624fa9bd1712",
       "kind": "real"
     },
-    "Emily Alice Michell (b. c.1910s).md": {
-      "sha256": "df54b1325e87d739624d186a2c9e06cfac35d83223e5bff20925f3307366de24",
-      "sha256_whole": "e86730f2cb0e0d9df870bc8c7adf6cf5bb64fe60cc63ba4de74be96a0d58c1dc",
+    "Emily Alice Michell (1914\u20132001).md": {
+      "sha256": "3e3e896217f78907af1ee41017179d4222263410b7b8beb7f3aafa6bb5255013",
+      "sha256_whole": "912aaa2d57f9c3677924e08d226061bce012c74901263afead5fe55ff58c1441",
       "kind": "real"
     },
     "Emily Amelia Telfer (1913\u20132000).md": {
@@ -1323,6 +1323,11 @@
       "sha256_whole": "2bc5e0091910b07f4fd47aebd9b6bdfe97fa64565027985c8eb0e308c0e07f02",
       "kind": "real"
     },
+    "Gordon Francis Telfer (1911\u20131965).md": {
+      "sha256": "26e0dab558d8e23ed251a5551f6b1311f6879135199ee99b3cd5ee905de60750",
+      "sha256_whole": "3f06edb25ce2e4f9618fc5b31f879be6d917462e339b564690723ed6b6ee5672",
+      "kind": "real"
+    },
     "Gordon Percival Dennis (1904\u20131986).md": {
       "sha256": "40aea222efd5143c81e39ba417633fb42cafa50dd9c09cfedf703505b15ebb72",
       "sha256_whole": "44baedcdfeceee04a31649dfdb344a23272c3a6a85ba9a67b8020eb22289ac7d",
@@ -1549,8 +1554,8 @@
       "kind": "real"
     },
     "Isobel Telfer (1798\u2013?).md": {
-      "sha256": "b41fa85986fb67a6af69d69f7547dd152792c39786707f94971e7ec055bf776a",
-      "sha256_whole": "1dfb3f29c8b98b4cdd54d84a173433a1c3ad2a3fccad70489a0ecc2514b7dc79",
+      "sha256": "462bbdbe477e67d4b3d2a63766ac7c0bebfbb469dba850c349e0b561f64e5a34",
+      "sha256_whole": "3c3ee5e675f861fd1fb3c2af93ca0c198c707538d9e643b21e432f247318fd09",
       "kind": "real"
     },
     "Ivan Donald (Don) Hooper (1932\u20131983).md": {
@@ -1909,8 +1914,8 @@
       "kind": "real"
     },
     "John Lawrie (1810\u20131888).md": {
-      "sha256": "a1c7e28298e44c6eb78cfcf1cebdd48751a6beac927314ab00447cdc9f2962be",
-      "sha256_whole": "179b13d66eabbd4a49f380715fe790e1ef7806580b8b2bde84024a1c7f76af46",
+      "sha256": "dd4440f21a8d21461b87a22ab6d6b68987d887b1724fd61a3370122c08da0d04",
+      "sha256_whole": "421b4f95a4e48f159d4d34c9c08262a0f12f25c912b60bf61d20e7add206512e",
       "kind": "real"
     },
     "John Lawrie (1840\u20131845).md": {
@@ -1938,9 +1943,9 @@
       "sha256_whole": "5b953f137c8d84587512afd44c4fc227756c376abc8e7c07d2de6b336c8fe626",
       "kind": "real"
     },
-    "John Michell (c.1870s\u201319??).md": {
-      "sha256": "54bf0ba1a297da2ca3ae8aca7a144f940750a27c54efef982108e026636d0e6e",
-      "sha256_whole": "6112fbcaaecd77031016547948d9685258b61aa06a2b8e9e0c39544b7987f2f0",
+    "John Michell (1876\u20131946).md": {
+      "sha256": "2cfe3ad9ad644a17a54ed44e473d2675ed7ba717790c40c8660b70255e103ae7",
+      "sha256_whole": "f814ffee213027a5169679288bfc89e5c545ffd971c26ae7d555a61c8edc8fb4",
       "kind": "real"
     },
     "John Murray (1779\u20131849).md": {
@@ -2354,8 +2359,8 @@
       "kind": "real"
     },
     "Lillian May Telfer (1873\u20131951).md": {
-      "sha256": "1fd67a5de52f3a0a93f67d5e049891455af816076ad0942bd0eb18a8322e29ab",
-      "sha256_whole": "df684661932e1006498e6cd5b74577aadfbc419462af03a3cbef83eeba3be3b2",
+      "sha256": "3cb513d0d1596e0665ec048175613bc78a6181f49b512c03309119460b7e947c",
+      "sha256_whole": "7c491c0302b55b5a30b8d7940b450aa9a51bf6a54c8bda996177e58adbb4de04",
       "kind": "real"
     },
     "Lincoln Joel Commane (b. 1979).md": {

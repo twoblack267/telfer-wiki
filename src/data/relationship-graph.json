@@ -3563,7 +3563,7 @@
     {
       "slug": "emily-michell",
       "id": "Emily Alice Michell",
-      "generation": 99
+      "generation": 6
     },
     {
       "slug": "john-michell",
@@ -3574,6 +3574,11 @@
       "slug": "martha-parker",
       "id": "Martha Baizze Parker (1878)",
       "generation": 5
+    },
+    {
+      "slug": "gordon-telfer",
+      "id": "Gordon Francis Telfer",
+      "generation": 6
     }
   ],
   "edges": {
@@ -7401,6 +7406,14 @@
       {
         "from": "jean-telfer-1840",
         "to": "martha-parker"
+      },
+      {
+        "from": "clara-ann-millicent-telfer-1878",
+        "to": "gordon-telfer"
+      },
+      {
+        "from": "francis-adam-telfer-1875",
+        "to": "gordon-telfer"
       }
     ],
     "spouseOf": [
@@ -7975,6 +7988,10 @@
       {
         "from": "ada-satchell",
         "to": "james-william-donovan"
+      },
+      {
+        "from": "emily-michell",
+        "to": "gordon-telfer"
       }
     ],
     "siblingOf": [

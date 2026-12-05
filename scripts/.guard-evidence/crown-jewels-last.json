@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-04T21:30:31.449Z",
+  "checkedAt": "2026-12-05T00:07:59.706Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
     "before": 715,
-    "after": 715
+    "after": 716
   },
   "crownJewelsChecked": 6,
   "renames": [],
