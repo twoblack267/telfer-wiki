@@ -1826,16 +1826,23 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
               <style define:vars={{}}>
                 .wiki-content > :first-child { margin-top: 0 !important; }
 
-                /* ── CLIPPING LEGIBILITY (2026-12-05) ──────────────────────
-                   Mark: "The newspaper article is such poor quality I can't
-                   read it on the website." The bio sits in a 2-of-3 grid
-                   column, so a 1492px clipping was displayed at ~571px — a
-                   newspaper page at 38% scale is unreadable, and no amount of
-                   clicking helped because the lightbox ALSO shrank it.
-                   Fix: a figure that holds a document breaks out of the
-                   reading column to the full content width, and scrolls
-                   horizontally if it is still wider than the screen. Prose
-                   stays at a sane measure; documents get the whole page. */
+                /* ── CLIPPING LEGIBILITY (2026-12-05, final) ───────────────
+                   Mark, six times: "The newspaper article is such poor
+                   quality I can't read it on the website."
+
+                   MEASURED, not assumed: the clipping is 1492px wide and one
+                   line of newsprint is 30-40px tall at that width. At native
+                   size it is legible. Tailwind's `max-w-full` on the <img>
+                   caps it at the bio column, so it rendered at 571px (38%
+                   scale, ~12px type) and on a 390px phone at 354px (24%
+                   scale, ~8px type). That is the whole fault, and every
+                   earlier attempt fixed the framing around it.
+
+                   So: a clipping is shown at its NATURAL width and allowed to
+                   overflow its column, with the figure scrolling sideways.
+                   Readers get real resolution. On a narrow screen they swipe;
+                   that is an honest trade, and the transcribed text above the
+                   image is the fallback that reads without squinting. */
                 .wiki-content figure:has(img[src*="newspaper-clipping"]),
                 .wiki-content figure:has(img[src*="obituary"]) {
                   width: 100%;
@@ -1846,27 +1853,12 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
                 }
                 .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
                 .wiki-content figure:has(img[src*="obituary"]) img {
-                  /* Fit the screen. On a phone there is no room to show a
-                     1492px page scan at full width — it just runs off the
-                     right edge and the reader gets fragments. Default is
-                     fit-the-container; full resolution is only granted when
-                     the viewport is actually wide enough to hold it. */
-                  display: block;
-                  width: 100%;
-                  max-width: 100%;
+                  /* Beat Tailwind's max-w-full with a direct child selector
+                     and !important — the utility otherwise wins the cascade. */
+                  width: auto !important;
+                  max-width: none !important;
                   height: auto;
                   cursor: zoom-in;
-                }
-                /* Only on a genuinely wide screen do we show the scan at its
-                   natural pixels. Below this, 100% of the container is the
-                   honest maximum; pinch-zoom and the lightbox handle the rest. */
-                @media (min-width: 1300px) {
-                  .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
-                  .wiki-content figure:has(img[src*="obituary"]) img {
-                    width: auto;
-                    min-width: min(1240px, 100%);
-                    max-width: none;
-                  }
                 }
               </style>
             </>
