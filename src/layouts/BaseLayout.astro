@@ -1866,9 +1866,16 @@ function navIsActive(entry: { href: string; match: string }): boolean {
     #skippy-lightbox .lb-body {
       padding: 0;
     }
-    #skippy-lightbox .lb-body img,
-    #skippy-lightbox .lb-body img.is-document {
+    #skippy-lightbox .lb-body img {
       max-width: 100%;
+      border-radius: 0;
+    }
+    /* A document is NOT fitted to the phone — see the fourth-pass rule above.
+       This selector deliberately excludes .is-document so it cannot re-impose
+       max-width:100% and undo it. */
+    #skippy-lightbox .lb-body img.is-document {
+      max-width: none;
+      width: auto;
       border-radius: 0;
     }
   }
