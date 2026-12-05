@@ -914,6 +914,13 @@ function navIsActive(entry: { href: string; match: string }): boolean {
       // height. Mark could not read a 1492x3200 clipping because the window
       // shrank it to 520x732. Classify on the natural size once decoded.
       img.classList.remove('is-document');
+      // A clipping is a document by NAME, whatever its aspect ratio. The ratio
+      // test alone was a trap: the wedding clipping is 1492x2102 = 1.409, which
+      // clears 1.4 by nine thousandths and fails the moment anything rounds.
+      // Name beats arithmetic.
+      var isDoc = /clipping|newspaper|obituar|trove|article/i.test(src) ||
+                  /clipping|newspaper|obituary|trove/i.test(alt || '');
+      if (isDoc) img.classList.add('is-document');
       if (img.naturalWidth && img.naturalHeight) {
         if (img.naturalHeight > img.naturalWidth * 1.4) img.classList.add('is-document');
       } else {
@@ -1813,6 +1820,30 @@ function navIsActive(entry: { href: string; match: string }): boolean {
     min-width: 0;
     object-fit: contain;
   }
+
+  /* 2026-12-05, fourth pass — THE SCAN ITSELF MUST FILL THE VIEWPORT WIDTH.
+     The third pass fitted it INSIDE the viewport, which on a phone is the same
+     as throwing pixels away: a 1492px scan shown at 390px is 26% scale, and
+     the reader gets a grey smear. A scanned document is not a photo to be
+     contained; it is a page to be READ, and the way to read it on a phone is
+     to see it at a size where the type is real, scrolling both ways.
+
+     So on a phone: the document image gets its natural width (max-width:none)
+     and .lb-body scrolls. One horizontal swipe follows one line of type.
+     Anything that is NOT a document (an ordinary photograph) still fits the
+     screen, because a photo losing its edges is a wrong picture, while a
+     document losing its edges is just the next column. */
+  @media (max-width: 640px) {
+    #skippy-lightbox .lb-body img.is-document {
+      max-width: none;
+      width: auto;
+    }
+    #skippy-lightbox .lb-body {
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+
   /* On a real computer there is room to show the scan at its own pixels, and
      that is where the type is actually legible without pinching. */
   @media (min-width: 1300px) {
