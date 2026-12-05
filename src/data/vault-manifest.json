@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T03:00:54+10:00",
+  "generated_at": "2026-12-06T03:57:00+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 734,
+  "count": 735,
   "kinds": {
-    "real": 716,
+    "real": 717,
     "redirect": 18,
     "empty": 0
   },
@@ -24,8 +24,8 @@
       "kind": "real"
     },
     "Ada Satchell (1873\u20131952).md": {
-      "sha256": "b7560dd086133e1f6c9c6c1e9d9ff00e1d79389be2fa5a832267ebed01a1f539",
-      "sha256_whole": "cf8ce792ba3d489c76d8f5db909e53cb8194d78430b50b4cba22291ce85a3189",
+      "sha256": "b6fa5113173070f85cc67cfdf7350a8514803f6ba0c17108d81518c314d0a6e9",
+      "sha256_whole": "54eff50447abe651bb56bb93475b57f85668cabb90314788708513568c072244",
       "kind": "real"
     },
     "Adam Dillon.md": {
@@ -1378,6 +1378,11 @@
       "sha256_whole": "6c4172b35d04cd6e7fc370fb3640daffb8d7df441fc06b47dac11c1a8135aa69",
       "kind": "real"
     },
+    "Hannah Jones (d. 1891).md": {
+      "sha256": "88cc12f02fdd553dc2d417fd70402a96af381807387d3f29bdaba17777507192",
+      "sha256_whole": "d6be87a11b0c88f58130f563bf6eed2ba75f1cf99010a1dc1cb7b0802e22d197",
+      "kind": "real"
+    },
     "Hannah Peacock (1862\u20131948).md": {
       "sha256": "68f5f1ef97f4cec4285dd8177dcc65c489aad0b5eba7c00c0f6c7aa0af6e9b8e",
       "sha256_whole": "6fef8a75781cb4e5b7dfde80c19221ec36b68ab6512f26e837a98c7a05501d3e",
@@ -1449,8 +1454,8 @@
       "kind": "real"
     },
     "Horace Lewis Mahar (1888).md": {
-      "sha256": "1f7ab1fd4ac73d798482e6ab163f9f1e896f9f9a228d4eca0999ef26caf5144e",
-      "sha256_whole": "350b0329b342866af5093597ebcc1b97ff805e627d621dd75ec0e7307ac31aa0",
+      "sha256": "bfb66dc45c5e6e7701b76a05871ef6bba6b116a2e418c71004cb0f1d7cfb52b1",
+      "sha256_whole": "17ff5027c526a75d50f17a5c6240cbd767c6606c8e3346cac3191d13f03aaa52",
       "kind": "real"
     },
     "Howard Jubilee Kennett.md": {
@@ -1629,8 +1634,8 @@
       "kind": "real"
     },
     "James Shakespeare Mahar (1886-1923).md": {
-      "sha256": "f246d0de4750049479d47717ee0ecb9413336e72b4e3c557005f8a696d532886",
-      "sha256_whole": "42bbd0751cfaa7501147cb6172bb9050e652678d834b277179cf7668b68622ca",
+      "sha256": "dbc46bdeaa85c7a91433ef390f8ea17e0b3d6c375fbeb3d9dcee3dd2400ad17c",
+      "sha256_whole": "dac427dd22b9a60abed68d61b7962c965bd425484171d9cebca2c009cdc405f3",
       "kind": "real"
     },
     "James Telfer (1761-1845).md": {

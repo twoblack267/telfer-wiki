@@ -3579,6 +3579,11 @@
       "slug": "gordon-telfer",
       "id": "Gordon Francis Telfer",
       "generation": 6
+    },
+    {
+      "slug": "hannah-jones",
+      "id": "Hannah Jones (d.1891)",
+      "generation": 99
     }
   ],
   "edges": {
@@ -7340,8 +7345,16 @@
         "to": "walter-vale"
       },
       {
+        "from": "hannah-jones",
+        "to": "horace-lewis-mahar"
+      },
+      {
         "from": "john-mahar",
         "to": "horace-lewis-mahar"
+      },
+      {
+        "from": "hannah-jones",
+        "to": "james-shakespeare-mahar"
       },
       {
         "from": "john-mahar",
@@ -7992,6 +8005,10 @@
       {
         "from": "emily-michell",
         "to": "gordon-telfer"
+      },
+      {
+        "from": "hannah-jones",
+        "to": "john-mahar"
       }
     ],
     "siblingOf": [
