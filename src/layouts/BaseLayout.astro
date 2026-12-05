@@ -1798,12 +1798,27 @@ function navIsActive(entry: { href: string; match: string }): boolean {
   }
   /* A document (much taller than wide) fills the window's width and scrolls
      vertically. `max-height:none` is the whole fix — without it the image is
-     squeezed to the viewport's height and becomes unreadable. */
+     squeezed to the viewport's height and becomes unreadable.
+
+     2026-12-05, second pass: on a 390px phone `min(1400px)` still let the image
+     overflow the screen, so the reader had to drag sideways to finish each
+     line. A document must never be WIDER than the window. It scrolls DOWN —
+     that is what reading a long scan means — so cap the width, not the height. */
   #skippy-lightbox .lb-body img.is-document {
     max-height: none;
+    min-height: 0;
     width: auto;
-    max-width: min(96vw - 2rem, 1400px);
+    height: auto;
+    max-width: 100%;
     min-width: 0;
+    object-fit: contain;
+  }
+  /* On a real computer there is room to show the scan at its own pixels, and
+     that is where the type is actually legible without pinching. */
+  @media (min-width: 1300px) {
+    #skippy-lightbox .lb-body img.is-document {
+      max-width: min(96vw - 2rem, 1400px);
+    }
   }
   #skippy-lightbox .lb-caption {
     margin: 0.5rem auto 0;

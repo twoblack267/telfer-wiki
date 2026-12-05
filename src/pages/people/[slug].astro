@@ -1846,18 +1846,26 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
                 }
                 .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
                 .wiki-content figure:has(img[src*="obituary"]) img {
-                  /* Full natural resolution on a wide screen; never scaled up
-                     past its own pixels (that would just be blur). */
-                  width: auto;
-                  max-width: none;
-                  min-width: min(100%, 1240px);
+                  /* Fit the screen. On a phone there is no room to show a
+                     1492px page scan at full width — it just runs off the
+                     right edge and the reader gets fragments. Default is
+                     fit-the-container; full resolution is only granted when
+                     the viewport is actually wide enough to hold it. */
+                  display: block;
+                  width: 100%;
+                  max-width: 100%;
                   height: auto;
                   cursor: zoom-in;
                 }
-                @media (max-width: 900px) {
+                /* Only on a genuinely wide screen do we show the scan at its
+                   natural pixels. Below this, 100% of the container is the
+                   honest maximum; pinch-zoom and the lightbox handle the rest. */
+                @media (min-width: 1300px) {
                   .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
                   .wiki-content figure:has(img[src*="obituary"]) img {
-                    min-width: 100%;
+                    width: auto;
+                    min-width: min(1240px, 100%);
+                    max-width: none;
                   }
                 }
               </style>
