@@ -909,6 +909,19 @@ function navIsActive(entry: { href: string; match: string }): boolean {
 
       img.src = src;
       img.alt = alt || '';
+      // A tall scan of a newspaper page is a DOCUMENT, not a photo: it must be
+      // shown at full width and scrolled, never squeezed to fit the viewport
+      // height. Mark could not read a 1492x3200 clipping because the window
+      // shrank it to 520x732. Classify on the natural size once decoded.
+      img.classList.remove('is-document');
+      if (img.naturalWidth && img.naturalHeight) {
+        if (img.naturalHeight > img.naturalWidth * 1.4) img.classList.add('is-document');
+      } else {
+        img.addEventListener('load', function onload() {
+          img.removeEventListener('load', onload);
+          if (img.naturalHeight > img.naturalWidth * 1.4) img.classList.add('is-document');
+        });
+      }
       box.querySelector('.lb-title').textContent = 'Image viewer';
       // Caption: prefer the figure's own figcaption (the human sentence); fall
       // back to alt only when there is no visible caption on the page.
@@ -1764,12 +1777,17 @@ function navIsActive(entry: { href: string; match: string }): boolean {
     display: block;
     margin: 0 auto;
     max-width: 100%;
+    /* A TALL DOCUMENT IS A DIFFERENT ANIMAL (2026-12-05). Mark could not read a
+       1492px newspaper clipping on the live page: the inline column shows it at
+       ~571px, he clicked to enlarge, and the window rendered it at 520x732 —
+       SMALLER than the page. Cause: the height cap below drove `width:auto`
+       and shrank a 1492x3200 document until it fit 92vh of height. Height is
+       the wrong axis for a scan of a page. So: the height cap only applies to
+       photos with a portrait-ish or landscape-ish shape; a document taller than
+       it is wide gets NO height cap and scrolls inside .lb-body instead, at its
+       full width. .lb-body already has `overflow:auto`, so panning works. */
     max-height: calc(92vh - 6rem);
-    /* Portrait photos are normally only ever WIDTH-capped, which left them at
-       their natural size inside a wide window and made the phone view show less
-       of the picture than the page did (Mark's test, 15 Nov 2026). Drive from
-       height too, so the largest axis that fits actually fills the view. */
-    min-height: min(calc(92vh - 6rem), 55vw);
+    min-height: 0;
     height: auto;
     width: auto;
     object-fit: contain;
@@ -1777,6 +1795,15 @@ function navIsActive(entry: { href: string; match: string }): boolean {
     background: var(--color-paper-dark);
     /* Dark theme dims images globally to 0.9 — not here, this IS the zoom. */
     opacity: 1 !important;
+  }
+  /* A document (much taller than wide) fills the window's width and scrolls
+     vertically. `max-height:none` is the whole fix — without it the image is
+     squeezed to the viewport's height and becomes unreadable. */
+  #skippy-lightbox .lb-body img.is-document {
+    max-height: none;
+    width: auto;
+    max-width: min(96vw - 2rem, 1400px);
+    min-width: 0;
   }
   #skippy-lightbox .lb-caption {
     margin: 0.5rem auto 0;

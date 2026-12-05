@@ -1825,6 +1825,41 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
               <div class="prose prose-sm max-w-none wiki-content" set:html={bodyHtmlClean}></div>
               <style define:vars={{}}>
                 .wiki-content > :first-child { margin-top: 0 !important; }
+
+                /* ── CLIPPING LEGIBILITY (2026-12-05) ──────────────────────
+                   Mark: "The newspaper article is such poor quality I can't
+                   read it on the website." The bio sits in a 2-of-3 grid
+                   column, so a 1492px clipping was displayed at ~571px — a
+                   newspaper page at 38% scale is unreadable, and no amount of
+                   clicking helped because the lightbox ALSO shrank it.
+                   Fix: a figure that holds a document breaks out of the
+                   reading column to the full content width, and scrolls
+                   horizontally if it is still wider than the screen. Prose
+                   stays at a sane measure; documents get the whole page. */
+                .wiki-content figure:has(img[src*="newspaper-clipping"]),
+                .wiki-content figure:has(img[src*="obituary"]) {
+                  width: 100%;
+                  max-width: none;
+                  margin-left: 0;
+                  margin-right: 0;
+                  overflow-x: auto;
+                }
+                .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
+                .wiki-content figure:has(img[src*="obituary"]) img {
+                  /* Full natural resolution on a wide screen; never scaled up
+                     past its own pixels (that would just be blur). */
+                  width: auto;
+                  max-width: none;
+                  min-width: min(100%, 1240px);
+                  height: auto;
+                  cursor: zoom-in;
+                }
+                @media (max-width: 900px) {
+                  .wiki-content figure:has(img[src*="newspaper-clipping"]) img,
+                  .wiki-content figure:has(img[src*="obituary"]) img {
+                    min-width: 100%;
+                  }
+                }
               </style>
             </>
           )}
