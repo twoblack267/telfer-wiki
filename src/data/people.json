@@ -6685,7 +6685,13 @@
       {
         "type": "Spouse",
         "names": [
-          "George Langford (1856–1928); previously John Ash Osborn (m. 1866)"
+          "George Langford (1856–1928)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "John Ash Osborn (m. 1866)"
         ]
       },
       {
@@ -6712,7 +6718,8 @@
     ],
     "children": [],
     "spouses": [
-      "George Langford (1856–1928); previously John Ash Osborn (m. 1866)"
+      "George Langford (1856–1928)",
+      "John Ash Osborn (m. 1866)"
     ],
     "siblings": [
       "dinah-flavel-paynter-1869",
