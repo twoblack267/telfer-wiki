@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T03:51:49+10:00",
+  "generated_at": "2026-12-07T06:33:17+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 735,
+  "count": 737,
   "kinds": {
-    "real": 717,
+    "real": 719,
     "redirect": 18,
     "empty": 0
   },
@@ -934,8 +934,8 @@
       "kind": "real"
     },
     "Elizabeth Telfer Farrow Holloway (1861\u20131946).md": {
-      "sha256": "c61befe74d5c7b30d9843a035ecaa082a3ae0c7056d5ecbd2d91270294dfb186",
-      "sha256_whole": "bb93fa08ecee7223dc5670cd301d1b2c909a20a98999ab30812559e01c97940c",
+      "sha256": "4ff3bcaba379e3fbefee11eba59ec8a8a6b7d8c49d01703bd1c857c957f64385",
+      "sha256_whole": "cfeaf49dd44d713bcd6fd80f25918a544475b6805f63745a70b26655ed6f13f2",
       "kind": "real"
     },
     "Elizabeth Telfer Farrow.md": {
@@ -1274,8 +1274,8 @@
       "kind": "real"
     },
     "George Hope Holloway (1899\u20131919).md": {
-      "sha256": "93a74c5e563ef554caf3f683056d3c43136a09922bd71d9ebd78327fe7512913",
-      "sha256_whole": "a28de46f4f9b0ae6ffcad408e08bf3654ccc5c2ba843c6930f49df25b584cbd5",
+      "sha256": "0c1f1b6ddfa2fb05e3f51bbb2a2fd1cd34cc8d777742af962449556936a7d21c",
+      "sha256_whole": "60c8c3b571c7a78aeda37dbbd100f3e6bfaef3943f51f9839f0bd1c734a5830f",
       "kind": "real"
     },
     "George Leslie Roy Hucks (b. 1926).md": {
@@ -1444,8 +1444,8 @@
       "kind": "real"
     },
     "Herbert Clifford Holloway (1887\u20131918).md": {
-      "sha256": "4fb1b26be3b2924b6553b97287d07f1aa7494d016ee24f770d3a09e6c1c035ed",
-      "sha256_whole": "70d8dcb5b2baf71ae415072b4a15f5b666f4734647cf0cc2c6fc13c98e805b24",
+      "sha256": "9c6d9e5e2267d34eb1fd233df7f8bb1438e726c7f4f649a3ebb7a17a73dacdab",
+      "sha256_whole": "589d68750f528d96b87683afb20209f653dbba185ad56728f81b738192ef0bca",
       "kind": "real"
     },
     "Herbert Dougal Telfer (1881\u20131976).md": {
@@ -1456,6 +1456,11 @@
     "Horace Lewis Mahar (1888).md": {
       "sha256": "bfb66dc45c5e6e7701b76a05871ef6bba6b116a2e418c71004cb0f1d7cfb52b1",
       "sha256_whole": "17ff5027c526a75d50f17a5c6240cbd767c6606c8e3346cac3191d13f03aaa52",
+      "kind": "real"
+    },
+    "Howard Holloway (1885\u20131959).md": {
+      "sha256": "38030da33797ecb35af655849b1836038871004becf97efe0ece7ac8cb16b172",
+      "sha256_whole": "3bf2958ddd53f2abcb1cd5c39576b6218062eef6270c046ea58244671c4833d8",
       "kind": "real"
     },
     "Howard Jubilee Kennett.md": {
@@ -2738,6 +2743,11 @@
       "sha256_whole": "c271368b6dc430caab09a579cd5ebb8740c271f23cd5389c98d36295184cb762",
       "kind": "real"
     },
+    "Maud Jean Holloway (1891\u2013 ).md": {
+      "sha256": "9cf4945d532a252a2c9852f8b8bd49b2e03186c223d0508c606c3fb77ed67596",
+      "sha256_whole": "56017310eafe2d3e2be9d3f5d58889cedd0d525bbd4bbe4a879c1bce919acef7",
+      "kind": "real"
+    },
     "May Foy.md": {
       "sha256": "b59be60fa875b8d188ca30700e6ea2bad952430a34e9108293b24224ce612710",
       "sha256_whole": "8e64ca912ae914b1b7fa912febf2a13325e11d7360ae285bca111fa044b43ab2",
@@ -3459,8 +3469,8 @@
       "kind": "real"
     },
     "Thomas Holloway (1856\u20131922).md": {
-      "sha256": "c9fa3de64ea9be5b9ef216c4ed7d94fe8e0341ece35cfdbbeed0f50177b92cac",
-      "sha256_whole": "8ca20886ee672fa861d2e9f9d119f765a1c8b2a823606323bace63fea10bf2cf",
+      "sha256": "b3c9b61aed7e168b9ad35fc551a5c6a1432625c65bd47e14174a32c448e0ee29",
+      "sha256_whole": "5a24fa0e332d098631256824c151359b272b16e0f315eccaebabcbbaaa682eaa",
       "kind": "real"
     },
     "Thomas Paynter (1859\u20131946).md": {

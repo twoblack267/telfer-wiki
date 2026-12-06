@@ -1693,7 +1693,7 @@
     {
       "slug": "thomas-holloway",
       "id": "Thomas Holloway (1856)",
-      "generation": 5
+      "generation": 6
     },
     {
       "slug": "james-telfer-living",
@@ -3584,6 +3584,16 @@
       "slug": "hannah-jones",
       "id": "Hannah Jones (d.1891)",
       "generation": 99
+    },
+    {
+      "slug": "howard-holloway",
+      "id": "Howard Holloway (1885)",
+      "generation": 6
+    },
+    {
+      "slug": "maud-jean-holloway",
+      "id": "Maud Jean Holloway (1891)",
+      "generation": 6
     }
   ],
   "edges": {
@@ -4267,6 +4277,10 @@
       {
         "from": "john-dillon-1827",
         "to": "henry-hatch-dillon-1866"
+      },
+      {
+        "from": "elizabeth-telfer-farrow-holloway-1861",
+        "to": "herbert-clifford-holloway-1887"
       },
       {
         "from": "thomas-holloway",
@@ -7427,6 +7441,22 @@
       {
         "from": "francis-adam-telfer-1875",
         "to": "gordon-telfer"
+      },
+      {
+        "from": "elizabeth-telfer-farrow-holloway-1861",
+        "to": "howard-holloway"
+      },
+      {
+        "from": "thomas-holloway",
+        "to": "howard-holloway"
+      },
+      {
+        "from": "elizabeth-telfer-farrow-holloway-1861",
+        "to": "maud-jean-holloway"
+      },
+      {
+        "from": "thomas-holloway",
+        "to": "maud-jean-holloway"
       }
     ],
     "spouseOf": [
@@ -9785,6 +9815,14 @@
         "to": "septimus-dillon-1871"
       },
       {
+        "from": "herbert-clifford-holloway-1887",
+        "to": "howard-holloway"
+      },
+      {
+        "from": "herbert-clifford-holloway-1887",
+        "to": "maud-jean-holloway"
+      },
+      {
         "from": "herbert-dougal-telfer-1881",
         "to": "james-edgerston-telfer-1877"
       },
@@ -10639,6 +10677,18 @@
       {
         "from": "charles-farrow-jr",
         "to": "mary-bayes-farrow-1875"
+      },
+      {
+        "from": "george-holloway",
+        "to": "herbert-clifford-holloway-1887"
+      },
+      {
+        "from": "george-holloway",
+        "to": "howard-holloway"
+      },
+      {
+        "from": "george-holloway",
+        "to": "maud-jean-holloway"
       },
       {
         "from": "john-smith",
@@ -12439,6 +12489,10 @@
       {
         "from": "alma-telfer",
         "to": "susan-telfer-1871"
+      },
+      {
+        "from": "howard-holloway",
+        "to": "maud-jean-holloway"
       }
     ],
     "stepParentOf": [
