@@ -1020,8 +1020,13 @@ function main() {
       // promoted to circular avatars. Any image carrying a bare 7-digit ACI
       // inscription id is an In Memoriam/grave photograph, never a portrait.
       // Also block Find a Grave headstone ids: `-fg<8digits>.jpg`.)
+      // Also block DOCUMENTS: a letter, certificate, will or register page is an
+      // artefact, not a face. (2026-12-08 — Mark: "Probably shouldn't have that
+      // photo as his profile photo", after the John Taylor 1885 letter became
+      // Jane Murray Farrow's circular avatar. A document image is evidence and
+      // belongs on the page; it is never a photograph of the person.)
       person_photo: bodyImages.find(img =>
-        !/grave|cemetery|map|scenery[-_]plate|clipping|newspaper|obituar|trove|in[-_]?memoriam|death[-_]?notice/i.test(img.src) &&
+        !/grave|cemetery|map|scenery[-_]plate|clipping|newspaper|obituar|trove|in[-_]?memoriam|death[-_]?notice|letter|document|certificate|register|will|diary|baptism/i.test(img.src) &&
         !/_[pP]\d+\.jpg$/.test(img.src) &&
         !/(?:^|[-_/])\d{7}(?:[-_.]|$)/.test(img.src) &&
         !/-fg\d{6,}\./i.test(img.src)
