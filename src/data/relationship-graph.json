@@ -3594,6 +3594,11 @@
       "slug": "maud-jean-holloway",
       "id": "Maud Jean Holloway (1891)",
       "generation": 6
+    },
+    {
+      "slug": "margaret-dunn",
+      "id": "Margaret Ena Dunn",
+      "generation": 7
     }
   ],
   "edges": {
@@ -7457,6 +7462,10 @@
       {
         "from": "thomas-holloway",
         "to": "maud-jean-holloway"
+      },
+      {
+        "from": "lachlan-simpson",
+        "to": "margaret-dunn"
       }
     ],
     "spouseOf": [

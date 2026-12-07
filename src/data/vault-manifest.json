@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T10:27:28+10:00",
+  "generated_at": "2026-12-07T20:11:27+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 737,
+  "count": 738,
   "kinds": {
-    "real": 719,
+    "real": 720,
     "redirect": 18,
     "empty": 0
   },
@@ -1039,8 +1039,8 @@
       "kind": "real"
     },
     "Ena Frances Simpson (1910\u20131998).md": {
-      "sha256": "f91e7a88390963328059e26caeab9a894220199ac0cbc274badf124756760e37",
-      "sha256_whole": "f2a846f516ecdd2bc3fe50d18a2f5f07630617f9ce8005f8e8c53426999c2cf6",
+      "sha256": "c842b0221e7979d725e40f52e965094858f553d029db4947294fccb20efa9f6c",
+      "sha256_whole": "c55de339cef54276939918740bfadcca38ae07b54a8e378ec7805a42510e8547",
       "kind": "real"
     },
     "Eric John Telfer (1913\u20131963).md": {
@@ -2518,6 +2518,11 @@
       "sha256_whole": "3527760cab9cabb4e3b6dc791345b0f076e6557297b2dffe62e96597c32fa96d",
       "kind": "real"
     },
+    "Margaret Ena Dunn (n\u00e9e Simpson) (b. 1943).md": {
+      "sha256": "07f07f1820e622e69cece5370ded15aa1cdcfaef6a2c6477e408f2e6b71fef4a",
+      "sha256_whole": "660e225cd622c994d2af00187e9164c60be72148f5b8f912449f7bc701abf450",
+      "kind": "real"
+    },
     "Margaret Jean Richardson (living).md": {
       "sha256": "0f01749b05e0b790a2999e2505a2e727f9e788a374fec31e2ed8aa0beed3d814",
       "sha256_whole": "0f7d0d5bbc16153de7e14b7d05efc83aa10b46cde0f038a1629339a6473463d3",
@@ -3439,8 +3444,8 @@
       "kind": "real"
     },
     "Terence Simpson (1955\u20131955).md": {
-      "sha256": "217e180de9335d4ca02efdb09db37218bacad4207fd08abe8c27e0b8c3c88518",
-      "sha256_whole": "f145ef575258a5df7fe015c92e58c0e08b0c9128f59c226fdfe9177a0f66010d",
+      "sha256": "6d254a6b09f72a2f9d225e8f3f69321c037434b8c28e0a39cc2fc7dc32f06380",
+      "sha256_whole": "5d572b32af026e726811f9683e0fd545348b5af8bbdc41930b7db0db05a660f1",
       "kind": "real"
     },
     "Thelma Ellen Parker (1924\u20132002).md": {

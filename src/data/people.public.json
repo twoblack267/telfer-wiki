@@ -18080,6 +18080,7 @@
     ],
     "children": [
       "terence-simpson",
+      "margaret-dunn",
       {
         "plain_name": "Lachlan"
       },
@@ -19181,7 +19182,7 @@
     "generation": 6,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "verified",
     "single_source": true,
     "provisional_why": null,
     "body_markdown": "# Ena Frances Simpson (1910–1998)\n\n> Ena Frances Simpson (née Smith) — **born 15 November 1910 at Nyngan, NSW; died 28 February 1998, aged 87**. Daughter of [[Francis Telfer Smith (1874–1945)]] and [[Ellie Valentine Smith (1890–1925)]] (née Forbes). Wife of [[Lachlan Alexander Simpson (1901–1988)]]. Great-granddaughter of [[Esther Jane Telfer (1834–1909)]].\n\n## Life\n\nEna was one of the Smith family of \"Eudora\", Nyngan. Her recollections supply much of what the family knows about how her parents' generation actually lived: no refrigeration but a charcoal safe with a troublesome door and a green frog living in the water tray on top of it; canvas water bags hanging on the verandah; round galvanised tubs for bathing, knees under chin or legs over the side; and a first car that was a T Model Ford, driven on summer nights with the hood down at about 20 mph.\n\nShe also remembered the 1955 flood on the Bogon River, when the Dubbo Aero Club dropped food parcels that burst as they hit the water. The family fished tins out of two feet of floodwater with the labels gone, and opened cat food for lunch once without realising what it was.\n\n*(From the Borders to the Bush, 1989, pp.47–57)*\n\n## Photographs\n\n> ![Simpson family group portrait 1979](images/people/Simpson_family_group_portrait_1979.jpg)\n\n*The family of Ena Frances Simpson (née Smith) and Lachlan Alexander Simpson*, photographed in 1979 at the wedding of their son Don to Daisie. Standing, from left: Lachlan (son), Ena, Lachlan (father, \"Lach\"), Robin, Ellie and Bill. Front: Philip, Don and Ron. *(Photograph supplied by Mark Telfer)*\n\n> ![Simpson four generations c1979](images/people/Simpson_four_generations_c1979.jpg)\n\n*Four generations:* Ena Simpson, photographed with her son **Ellie Browne**, her grandson **Terry**, and her great-granddaughter **Courtney** — the fourth generation shown. *(Photograph supplied by Mark Telfer; undated — the infant Courtney's age places it in the early 1980s.)*\n\n## Grave Photograph\n\n> ![Ena frances simpson 8700998](images/people/ena-frances-simpson-8700998.jpg)\n\n**Her headstone at Nyngan General Cemetery** — Presbyterian section, inscription **8700998** on the Australian Cemeteries Index. Died 28 February 1998, aged 87; buried at Nyngan.\n\n*(Photograph © Australian Cemeteries Index, Nyngan Cemetery, inscription 8700998 — reproduced for private family-history use with acknowledgement, per the Index's copyright terms. Photographer: Reg & Jean McDonell, as recorded by the Index.)*\n\n## Sources\n\n- **Birth:** 15 November 1910, Nyngan, NSW — Australian Cemeteries Index inscription 8700998 (recorded there as 1911 registration, BDM 7359/1911).\n- **Death:** 28 February 1998, aged 87 — Australian Cemeteries Index inscription 8700998; Nyngan General Cemetery, Presbyterian section.\n- **Parents:** Francis Telfer Smith and Ellie Valentine (née Forbes) — Australian Cemeteries Index inscription 8700998.\n- **Marriage:** Lachlan Alexander Simpson, 1931 — NSW BDM marriage registration 5909/1931; Australian Cemeteries Index inscriptions 8700997 and 8700998.\n- *From the Borders to the Bush* (1989), pp.47–57.",
@@ -19211,6 +19212,9 @@
       },
       {
         "plain_name": "Bill"
+      },
+      {
+        "plain_name": "Margaret Ena"
       },
       {
         "plain_name": "Philip"
@@ -26781,7 +26785,7 @@
     "generation": 7,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "verified",
     "single_source": true,
     "provisional_why": null,
     "body_markdown": "# Terence Simpson (1955–1955)\n\n> Terence (\"Terry\") Simpson — **stillborn 1 July 1955 at Nyngan, NSW**. Infant son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] (née Smith). He was one of eight children, and the only one who did not live.\n\n## Grave Photograph\n\n> ![Terence simpson 8700999](images/people/terence-simpson-8700999.jpg)\n\n**His grave at Nyngan General Cemetery** — Presbyterian section, inscription **8700999** on the Australian Cemeteries Index. Died 1 July 1955, aged 0; buried at Nyngan.\n\n*(Photograph © Australian Cemeteries Index, Nyngan Cemetery, inscription 8700999 — reproduced for private family-history use with acknowledgement, per the Index's copyright terms. Photographer: Reg & Jean McDonell, as recorded by the Index.)*\n\n## Sources\n\n- **Birth and death:** stillborn 1 July 1955, Nyngan, NSW — NSW BDM 24374/1955; Australian Cemeteries Index inscription 8700999.\n- **Parents:** Lachlan Alexander Simpson and Ena Francis (née Smith) — Australian Cemeteries Index inscription 8700999.\n- **Burial:** Nyngan General Cemetery, Presbyterian section.",
@@ -26812,6 +26816,9 @@
       },
       {
         "plain_name": "Bill"
+      },
+      {
+        "plain_name": "Margaret Ena"
       },
       {
         "plain_name": "Philip"
@@ -28055,6 +28062,87 @@
     "step_children": [],
     "images": [],
     "person_photo": null
+  },
+  {
+    "id": "Margaret Ena Dunn",
+    "slug": "margaret-dunn",
+    "first_name": "Margaret",
+    "middle_name": "Ena",
+    "last_name": "Dunn",
+    "birth_year": null,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_place": "probably Nyngan, NSW",
+    "birth_year_display": "?",
+    "death_year_display": "",
+    "display_name": "Margaret Ena Dunn",
+    "title": "Margaret Ena Dunn (née Simpson) (b. 1943)",
+    "lifespan": "?",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": false,
+    "provisional_why": null,
+    "body_markdown": "# Margaret Ena Dunn (née Simpson) (b. 1943)\n\n> **Margaret Ena Dunn** (née Simpson) — **born 4 October 1943**, daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] (née Smith). Wife of **Ross William Dunn** of Molong. Mother of Bryan, Ashley and Karina Dunn. Great-great-granddaughter of [[Esther Jane Telfer (1834–1909)]].\n\nShe is one of the eight children of Ena and Lachlan Simpson, and the only **Margaret** among them.\n\n## Photographs\n\n> ![Margaret ena dunn birthday 1964 crop](images/people/margaret-ena-dunn-birthday-1964-crop.jpg)\n\n*Margaret at her 21st birthday party, 1964. Captain's hat aside — the floral decoration on the bodice and the cake suggest a proper party. Source: photograph of the printed plate, supplied by Mark Telfer 7 December 2026. Caption as printed.*",
+    "maiden_name": "Simpson",
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "lachlan-simpson"
+    ],
+    "children": [
+      {
+        "plain_name": "Bryan Dunn"
+      },
+      {
+        "plain_name": "Ashley Dunn"
+      },
+      {
+        "plain_name": "Karina Dunn"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Ross William Dunn of Molong (no profile)"
+      }
+    ],
+    "siblings": [
+      "Lachlan Simpson",
+      {
+        "plain_name": "Don Simpson"
+      },
+      {
+        "plain_name": "Robin Simpson"
+      },
+      {
+        "plain_name": "Bill Simpson"
+      },
+      {
+        "plain_name": "Philip Simpson"
+      },
+      {
+        "plain_name": "Ron Simpson"
+      },
+      {
+        "plain_name": "Ellie Simpson"
+      }
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [
+      {
+        "src": "images/people/margaret-ena-dunn-birthday-1964-crop.jpg",
+        "alt": "Margaret ena dunn birthday 1964 crop",
+        "vault_path": "/Users/marktelfer/ObsidianVault/Family History/People/Photos/margaret-ena-dunn-birthday-1964-crop.jpg",
+        "filename": "margaret-ena-dunn-birthday-1964-crop.jpg"
+      }
+    ],
+    "person_photo": "images/people/margaret-ena-dunn-birthday-1964-crop.jpg"
   },
   {
     "id": "Margaret Jean Richardson",
