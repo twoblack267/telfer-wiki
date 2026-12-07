@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-07T10:12:05.925Z",
+  "checkedAt": "2026-12-07T10:19:22.087Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
-    "before": 719,
+    "before": 720,
     "after": 720
   },
   "crownJewelsChecked": 6,
