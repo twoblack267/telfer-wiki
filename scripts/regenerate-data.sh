@@ -35,7 +35,7 @@ for _n in \
   "$HOME/.local/bin" \
   "/opt/homebrew/bin" \
   "/usr/local/bin"; do
-  [ -n "$_n" ] && [ -d "$_n" ] && PATH="$_n:$PATH"
+  if [ -n "$_n" ] && [ -d "$_n" ]; then PATH="$_n:$PATH"; fi
 done
 export PATH
 if ! command -v node >/dev/null 2>&1; then
