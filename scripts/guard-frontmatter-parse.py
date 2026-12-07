@@ -48,11 +48,53 @@ import glob
 import os
 import re
 import sys
+import subprocess
 
 DEFAULT_VAULT = os.path.expanduser("~/ObsidianVault/Family History/People")
 
 # Same pattern the pipeline uses (validate-children-reconcile.py, convert-markdown).
 FM = re.compile(r"^---\n(.*?)\n---", re.S)
+
+# PyYAML lives in the Hermes venv, which is only on sys.path when the calling
+# shell has PYTHONPATH exported. Cron runs with a clean env, so `import yaml`
+# failed there and the guard refused with exit 2 on every night that had
+# hermes-run — a refusal indistinguishable from a real parse failure. Resolve
+# yaml once, at startup, probing interpreters that actually have it.
+_YAML = None
+
+
+def load_yaml():
+    """Return a usable yaml module, or None if genuinely unavailable."""
+    global _YAML
+    if _YAML is not None:
+        return _YAML
+    try:
+        import yaml as _y
+        _YAML = _y
+        return _YAML
+    except ImportError:
+        pass
+    for cand in ("/usr/bin/python3", "/opt/homebrew/bin/python3"):
+        if not os.path.exists(cand) or os.path.realpath(cand) == os.path.realpath(sys.executable):
+            continue
+        try:
+            out = subprocess.run(
+                [cand, "-c", "import yaml,sys;sys.stdout.write(yaml.__file__)"],
+                capture_output=True, text=True, timeout=15,
+            )
+        except (OSError, subprocess.SubprocessError):
+            continue
+        if out.returncode == 0 and out.stdout.strip():
+            ydir = os.path.dirname(os.path.dirname(out.stdout.strip()))
+            if ydir not in sys.path:
+                sys.path.append(ydir)
+            try:
+                import yaml as _y
+                _YAML = _y
+                return _YAML
+            except ImportError:
+                continue
+    return None
 
 
 def explain(err, fm_text, path):
@@ -98,9 +140,8 @@ def check(path):
     if not m:
         return []                                  # no frontmatter; out of scope
 
-    try:
-        import yaml
-    except ImportError:
+    yaml = load_yaml()
+    if yaml is None:
         print("FATAL: PyYAML is not importable from this interpreter — refusing "
               "to guess whether the vault parses.", file=sys.stderr)
         sys.exit(2)
