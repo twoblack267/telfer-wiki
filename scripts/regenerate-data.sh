@@ -20,6 +20,34 @@ cd "$(dirname "$0")/.."
 # calls must not resolve to it. See the guard in validate-children-reconcile.py.
 export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
+# NODE HARDENING — 2026-12-07. The python line above does not help node: the base
+# PATH this script forces contains no node at all, so `node scripts/*.mjs` died with
+# "line 44: node: command not found" whenever the script ran from a git post-commit
+# hook (a stripped environment — no Homebrew, no ~/.local/bin, no nvm). The regen
+# failed loudly, wrote its marker, and the site kept serving yesterday's facts; the
+# hook was right, the PATH was the defect. Add the real interpreters explicitly, in
+# preference order, then refuse to start if none of them exists. A missing
+# interpreter is now a NAMED precondition error at the top of the run, not a death
+# halfway through step 1.
+for _n in \
+  "${TELFER_NODE:-}" \
+  "$HOME/.hermes/tools"/node-*/bin \
+  "$HOME/.local/bin" \
+  "/opt/homebrew/bin" \
+  "/usr/local/bin"; do
+  [ -n "$_n" ] && [ -d "$_n" ] && PATH="$_n:$PATH"
+done
+export PATH
+if ! command -v node >/dev/null 2>&1; then
+  echo "" >&2
+  echo "REGEN BLOCKED: no 'node' on PATH — the .mjs steps cannot run." >&2
+  echo "  PATH: $PATH" >&2
+  echo "  Nothing was regenerated; the data files on disk are UNCHANGED (stale)." >&2
+  echo "  Install node (or set TELFER_NODE=/path/to/node-dir) and re-run." >&2
+  exit 1
+fi
+NODE_VER=$(node -v 2>/dev/null || echo unknown)
+
 KEEP_BAK=0
 [[ "${1:-}" == "--keep-bak" ]] && KEEP_BAK=1
 
