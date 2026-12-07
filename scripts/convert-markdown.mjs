@@ -128,7 +128,7 @@ function captionOrFilenameAlt(filename, nextLineRaw) {
   // NOT itself start another embed (`![[`) — avoids stealing a neighbouring image's
   // caption and avoids folding unrelated prose into the image label.
   const italicCaption = /^\*(?!\*)((.+?))\*$/.exec(trimmed);
-  if (italicCaption && !trimmed.includes('![[[') && !/^!\[\[/.test(trimmed) && !/^\*?\!\[/.test(trimmed)) {
+  if (italicCaption && !trimmed.includes('![[[') && !/^!\[\[/.test(trimmed) && !/^\*?!\[/.test(trimmed)) {
     const cap = italicCaption[1].trim();
     if (cap) return cap;
   }
@@ -661,6 +661,16 @@ function main() {
     const displayName = middleName
       ? `${firstName} ${middleName} ${lastName}`
       : `${firstName} ${lastName}`;
+    // 2026-12-07: a vault page titled "John Murray (1814–1886)" has NO
+    // first_name/middle_name/last_name frontmatter, so displayName fell back to
+    // the bare "John Murray" — indistinguishable from his FATHER John Murray
+    // (1779–1849). resolve-refs then matched the sibling ref to the wrong man and
+    // scan-cross-branch flagged parent-as-sibling contamination. When the file's
+    // own title carries a year span, keep it in the display name so same-named
+    // people stay distinguishable. The year is verbatim from the filename/title,
+    // never inferred.
+    const titleSpan = /\b(\d{4})\s*[–-]\s*(\d{4})\b/.exec(fm.title || file);
+    const displayNameWithYears = titleSpan ? `${displayName} (${titleSpan[1]}–${titleSpan[2]})` : displayName;
 
     // Safe year parsing: handle undefined, null, string 'None', NaN, and falsy values.
     // Also accept approximation prefixes ("~1885", "c.1885", "approx 1885") — the
@@ -918,6 +928,10 @@ function main() {
     // Record vault filename for traceability
     const vaultFile = file;
 
+    // The vault's own filename/title is the citable form: "John Murray (1814–1886)".
+    // Bare display names collide across generations; the year span does not.
+    if (displayNameWithYears !== displayName) console.log(`  ⊙ DISPLAY-YEARS: ${displayName} → ${displayNameWithYears} [${file}]`);
+
     const entry = {
       id: toPersonId(displayName, birthYear, deathYear),
       slug,
@@ -937,7 +951,7 @@ function main() {
       death_place: fm.death_place ? String(fm.death_place).trim() : undefined,
       birth_year_display: birthYearDisplay,
       death_year_display: deathYearDisplay,
-      display_name: displayName,
+      display_name: displayNameWithYears,
       title,
       tags,
       relationships,
