@@ -68,8 +68,13 @@ const EMBED = /!\[\[[^\]]*\]\]|!\[[^\]]*\]\([^)]*\)/;
 
 function checkVault() {
   if (!existsSync(VAULT)) {
-    console.error(`[photo-captions] vault People dir not found: ${VAULT}`);
-    process.exit(1);
+    // In CI the vault is NOT checked out — only this repo is. C1 is unobservable
+    // there, but C2/C3 read dist/, which CI does build, so they still run.
+    // Saying so out loud beats a silent skip: a green tick must never imply
+    // that a check ran when it did not.
+    console.log(`[photo-captions] C1 SKIPPED — vault not present (${VAULT}).` +
+      ` C2/C3 still enforced against dist/.`);
+    return null;
   }
   let files = 0;
   for (const f of readdirSync(VAULT)) {
@@ -208,7 +213,9 @@ if (JSON_OUT) {
 } else if (total === 0) {
   console.log(`[photo-captions] OK — ${rendered.pages} pages, ` +
     `${rendered.figures} figures, ${rendered.captions} captions, 0 missing; ` +
-    `${vaultFiles} vault files clean.`);
+    (vaultFiles == null
+      ? `C1 not checked here (vault absent).`
+      : `${vaultFiles} vault files clean.`));
 } else {
   console.error('\n── PHOTO CAPTION GUARD ─────────────────────────────────────');
   console.error(`  vault profiles scanned : ${vaultFiles}`);
