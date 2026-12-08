@@ -24192,8 +24192,8 @@
     "is_deceased": false,
     "evidence_level": "soft-yes-provisional",
     "single_source": true,
-    "provisional_why": "One source group only (the 1989 family history book). The printed page settles what it states, but no civil registration, index or second independent group has been read — so the birth dates and the names are provisional, not a hard yes.",
-    "body_markdown": "# William Lachlan Simpson (b. 1934)\n\n> **SOURCE STATUS: SINGLE WITNESS.** Everything on this page rests on one source group — *From the Borders to the Bush* (1989). It is an **unverified candidate**, marked rather than deleted, and it will harden or be corrected when a register is read. **Re-check on the yearly pass.**\n\n> **Born 11 April 1934** — the eldest child of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. \"Bill\" in the 1979 family photograph, and the man the earlier research on this branch called simply \"William\".",
+    "provisional_why": "Two source groups for the first two marriages; one for the third marriage, the children and the birth date. Civil registration confirms the 1956 marriage to Christine Alice Lloyd (Nyngan) and the 1970 marriage to Heather May McWhirter (Gilgandra). The birth date of 11 April 1934, the children and the marriage to Kaye Cart still rest on the 1989 family history book alone, so the page stands at soft-yes rather than a hard yes.",
+    "body_markdown": "# William Lachlan Simpson (b. 1934)\n\n> **SOURCE STATUS: TWO MARRIAGES CONFIRMED — REST PROVISIONAL.** The 1956 marriage to **Christine Alice Lloyd** (Nyngan) and the 1970 marriage to **Heather May McWhirter** (Gilgandra) are confirmed against civil registration — a record group independent of both the 1989 book and the Australian Cemeteries Index. The **birth date of 11 April 1934**, the five children and the marriage to **Kaye Cart** still rest on *From the Borders to the Bush* (1989) alone. **Re-check on the yearly pass.**\n\n> **Born 11 April 1934** — the eldest child of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. \"Bill\" in the 1979 family photograph, and the man the earlier research on this branch called simply \"William\".",
     "maiden_name": null,
     "roles": [],
     "tags": [
@@ -24218,7 +24218,7 @@
     ],
     "spouses": [
       {
-        "plain_name": "Christina Lloyd (no profile)"
+        "plain_name": "Christine Alice Lloyd (married 1956); Heather May McWhirter (married 1970); Kaye Cart (no profile)"
       }
     ],
     "siblings": [
@@ -28512,10 +28512,10 @@
     "person_photo": null
   },
   {
-    "id": "Margaret Ena Dunn",
+    "id": "Margaret Eva Dunn",
     "slug": "margaret-dunn",
     "first_name": "Margaret",
-    "middle_name": "Ena",
+    "middle_name": "Eva",
     "last_name": "Dunn",
     "birth_year": null,
     "death_year": null,
@@ -28524,8 +28524,8 @@
     "birth_place": "probably Nyngan, NSW",
     "birth_year_display": "?",
     "death_year_display": "",
-    "display_name": "Margaret Ena Dunn",
-    "title": "Margaret Ena Dunn (née Simpson) (b. 1943)",
+    "display_name": "Margaret Eva Dunn",
+    "title": "Margaret Eva Dunn (née Simpson) (b. 1943)",
     "lifespan": "?",
     "generation": 7,
     "is_living": true,
@@ -28533,7 +28533,7 @@
     "evidence_level": "soft-yes-provisional",
     "single_source": true,
     "provisional_why": "One source group only (the 1989 family history book). The printed page settles what it states, but no civil registration, index or second independent group has been read — so the birth dates and the names are provisional, not a hard yes.",
-    "body_markdown": "# Margaret Ena Dunn (née Simpson) (b. 1943)\n\n> **SOURCE STATUS: SINGLE WITNESS.** Everything on this page rests on one source group — *From the Borders to the Bush* (1989). It is an **unverified candidate**, marked rather than deleted, and it will harden or be corrected when a register is read. **Re-check on the yearly pass.**\n\n> **Margaret Ena Dunn** (née Simpson) — **born 4 October 1943**, daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] (née Smith). Wife of **Ross William Dunn** of Molong. Mother of Bryan, Ashley and Karina Dunn. Great-great-granddaughter of [[Esther Jane Telfer (1834–1909)]].\n\nShe is one of the eight children of Ena and Lachlan Simpson, and the only **Margaret** among them. Her eldest brother is **Lachlan Simpson of Gunningbar** — a different man from their father [[Lachlan Alexander Simpson (1901–1988)]], who shares the name. No profile exists for the son yet, so he is named here rather than linked; the qualifier is his place of residence, not a date, because no birth or death record for him has been sighted.\n\n## Photographs\n\n> ![A square portrait cropped from the 1964 photograph below, used as the round thumbnail at the top of this page. Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-1964-portrait.jpg)\n\n> ![Margaret at her 21st birthday party in 1964, about to cut her cake. The printed caption reads \"Missing from the former group, Margaret, at her 21st Birthday party, 1964.\" Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-birthday-1964-crop.jpg)",
+    "body_markdown": "# Margaret Eva Dunn (née Simpson) (b. 1943)\n\n> **SOURCE STATUS: MARRIAGE CONFIRMED — BIRTH PROVISIONAL.** The marriage to Ross William Dunn is confirmed against a second, independent source group: NSW BDM marriage registration **24913/1966**, district Nyngan, bride recorded as **Margaret Eva**. The **4 October 1943 birth date** still rests on *From the Borders to the Bush* (1989) alone and remains provisional. **Re-check on the yearly pass.**\n\n> **Margaret Eva Dunn** (née Simpson) — **born 4 October 1943**, daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] (née Smith). Wife of **Ross William Dunn** of Molong. Mother of Bryan, Ashley and Karina Dunn. Great-great-granddaughter of [[Esther Jane Telfer (1834–1909)]].\n\nShe is one of the eight children of Ena and Lachlan Simpson, and the only **Margaret** among them. Her eldest brother is **Lachlan Simpson of Gunningbar** — a different man from their father [[Lachlan Alexander Simpson (1901–1988)]], who shares the name. No profile exists for the son yet, so he is named here rather than linked; the qualifier is his place of residence, not a date, because no birth or death record for him has been sighted.\n\n## Photographs\n\n> ![A square portrait cropped from the 1964 photograph below, used as the round thumbnail at the top of this page. Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-1964-portrait.jpg)\n\n> ![Margaret at her 21st birthday party in 1964, about to cut her cake. The printed caption reads \"Missing from the former group, Margaret, at her 21st Birthday party, 1964.\" Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-birthday-1964-crop.jpg)",
     "maiden_name": "Simpson",
     "roles": [],
     "tags": [
