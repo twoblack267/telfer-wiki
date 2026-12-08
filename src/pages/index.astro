@@ -123,13 +123,22 @@ const homeCollectionSchema = {
   <div class="space-y-3 sm:space-y-4">
     <!-- Hero -->
     <section class="text-center py-4 sm:py-6 border-b-2 border-[var(--color-border)]">
-      <img
-        src={import.meta.env.BASE_URL + "images/brand/telfer-lockup-760.png"}
-        alt="Telfer Wiki — a Moreton Bay fig, with Proverbs 22:6"
-        width="760"
-        height="967"
-        class="mx-auto mb-2 w-52 sm:w-64 md:w-72 h-auto"
-      />
+      <picture>
+        <source
+          type="image/webp"
+          srcset={`${import.meta.env.BASE_URL}images/brand/telfer-lockup-288.webp 288w, ${import.meta.env.BASE_URL}images/brand/telfer-lockup-416.webp 416w, ${import.meta.env.BASE_URL}images/brand/telfer-lockup-576.webp 576w`}
+          sizes="(min-width: 768px) 288px, (min-width: 640px) 256px, 208px"
+        />
+        <img
+          src={import.meta.env.BASE_URL + "images/brand/telfer-lockup-416.png"}
+          alt="Telfer Wiki — a Moreton Bay fig, with Proverbs 22:6"
+          width="416"
+          height="529"
+          fetchpriority="high"
+          decoding="async"
+          class="mx-auto mb-2 w-52 sm:w-64 md:w-72 h-auto"
+        />
+      </picture>
       <h1 class="sr-only">Telfer Wiki</h1>
       <p class="text-base sm:text-lg text-[var(--color-ink-light)] font-serif italic max-w-2xl mx-auto px-2">
         A digital archive for the descendants of John Telfer of Castleton — from the Scottish lowlands to the South Australian plains
