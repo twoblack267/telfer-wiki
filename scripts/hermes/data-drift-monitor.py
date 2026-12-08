@@ -46,7 +46,11 @@ VAULT_MANIFEST = os.path.join(REPO, "src/data/vault-manifest.json")
 # CI boundary to catch one drifting from the other — sharing the function is the only
 # contract that cannot silently rot. Missing producer sets _wvm=None and the reader falls
 # back to whole-file bytes, visibly.
-_WVM_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "write-vault-manifest.py")
+_WVM_CANDIDATES = [
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "write-vault-manifest.py"),
+    os.path.expanduser("~/.hermes/scripts/write-vault-manifest.py"),
+]
+_WVM_PATH = next((p for p in _WVM_CANDIDATES if os.path.exists(p)), _WVM_CANDIDATES[0])
 try:
     import importlib.util as _ilu
 
@@ -55,6 +59,11 @@ try:
     _spec.loader.exec_module(_wvm)
 except Exception:  # noqa: BLE001 — any failure means "use the fallback and say so"
     _wvm = None
+    # A missing producer is a BROKEN MONITOR, not data drift. Say which path we looked at
+    # (2026-12-08, card tw-2026-12-08-001): the old silent fallback compared whole-file
+    # bytes against a generative digest and reported 738/738 stale — a broken monitor
+    # masquerading as data drift, which buries real drift.
+    MONITOR_BROKEN = f"producer missing at {_WVM_PATH}"
 # Same exclusions convert-markdown.mjs applies when scanning the vault.
 VAULT_EXCLUDE = {"_Index.md", "Leads.md"}
 # --- profile-count baseline ---
