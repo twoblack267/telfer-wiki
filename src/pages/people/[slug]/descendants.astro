@@ -28,9 +28,15 @@ const derivedModified = (() => {
 })();
 
 // Build descendant tree
-function buildDescendants(rootSlug, people, maxDepth = 6, currentDepth = 0) {
-  if (currentDepth >= maxDepth) return null;
-  
+// MAX-DEPTH CONTRACT (2026-12-09, card tw-2026-12-08-003). This used to `return null`
+// at the cut, which silently DELETED every branch below Gen 6: on the highest-traffic
+// ancestor page of the site those children were not merely collapsed, they did not
+// exist, and the page still claimed "N descendants across M generations" as if the
+// capped partial tree were the whole family. A depth cap is a rendering budget, not a
+// fact about the family — so the cut now emits a terminal CONTINUATION node that says
+// how many people it stands for and links to that child's own /descendants/ page.
+// Nothing is dropped silently; the reader is handed the next hop.
+function buildDescendants(rootSlug, people, maxDepth = 6, currentDepth = 0, seenAncestors = null) {
   // rootSlug might be a slug or a display name — normalize it
   const root = people.find(p => p.slug === rootSlug)
     || people.find(p => p.display_name === rootSlug);
@@ -66,7 +72,28 @@ function buildDescendants(rootSlug, people, maxDepth = 6, currentDepth = 0) {
         childSlug = people.find(p => p.display_name === nameOnly)?.slug;
       }
       if (!childSlug) return null;
-      return buildDescendants(childSlug, people, maxDepth, currentDepth + 1);
+      // The depth cut: keep the child as an honest terminal node carrying the number
+      // of descendants it represents, rather than returning null and erasing them.
+      // CRITICAL (2026-12-09): a "/descendants/" page is only generated for people who
+      // have children (see getStaticPaths). So only offer the continuation link when
+      // this child genuinely has children of their own — otherwise the link 404s and
+      // validate-people-links.mjs fails the build. It did, and this is the repair.
+      if (currentDepth + 1 >= maxDepth) {
+        const childRec = people.find(p => p.slug === childSlug);
+        const below = countAllDescendants(childSlug, people, new Set([...(seenAncestors || []), root.slug]));
+        const hasOwnPage = !!(childRec?.children && childRec.children.length > 0);
+        return {
+          slug: hasOwnPage ? childSlug : null,
+          display_name: childRec?.display_name || '',
+          is_living: !!childRec?.is_living,
+          branch: root.branch,
+          generation: (root.generation || 0) + 1,
+          children: [],
+          truncated: hasOwnPage,
+          moreDescendants: hasOwnPage ? below : 0,
+        };
+      }
+      return buildDescendants(childSlug, people, maxDepth, currentDepth + 1, [...(seenAncestors || []), root.slug]);
     })
     .filter(Boolean);
   
@@ -78,6 +105,27 @@ function buildDescendants(rootSlug, people, maxDepth = 6, currentDepth = 0) {
     generation: root.generation,
     children
   };
+}
+
+// Count a person's FULL descendant set from the raw data, independent of the render
+// depth cap — used to tell the reader how many people a truncated node stands for.
+function countAllDescendants(rootSlug, people, seen = new Set()) {
+  const root = people.find(p => p.slug === rootSlug)
+    || people.find(p => p.display_name === rootSlug);
+  if (!root || seen.has(root.slug)) return 0;
+  seen.add(root.slug);
+  let total = 0;
+  for (const child of root.children || []) {
+    let childSlug = typeof child === 'string'
+      ? (people.find(p => p.slug === child)?.slug || people.find(p => p.display_name === child)?.slug)
+      : null;
+    if (!childSlug && typeof child === 'string') {
+      const nameOnly = String(child).replace(/\s*\([^)]*\)\s*$/, '').trim();
+      childSlug = people.find(p => p.display_name === nameOnly)?.slug;
+    }
+    if (childSlug) total += 1 + countAllDescendants(childSlug, people, seen);
+  }
+  return total;
 }
 
 const descendantTree = buildDescendants(slug, peoplePublic, 6);
@@ -117,6 +165,15 @@ function getMaxGeneration(node) {
 }
 
 const totalDescendants = countDescendants(descendantTree);
+// HOW MANY PEOPLE THE CAPPED RENDER DOES NOT SHOW (card tw-2026-12-08-003).
+// countDescendants walks the RENDERED tree, so it stops where the depth cap stops. The
+// count printed to the reader must be the family's real size, not the render's budget:
+// count the true set from the data, and if the chart is showing less, say so. Presenting
+// a depth-capped partial tree as "66 descendants" was the bug, not the cap itself.
+const trueDescendantCount = descendantTree
+  ? countAllDescendants(slug, peoplePublic, new Set())
+  : 0;
+const hiddenByCap = Math.max(0, trueDescendantCount - totalDescendants);
 // A generation of 99 is the "unknown generation" sentinel, not a real depth — subtract
 // it and you get 230 descendants "across 1 generations" (which was also bad grammar).
 // When the root's generation is unknown, report depth from the chart itself instead.
@@ -174,6 +231,9 @@ function renderDescendantNode(node, depth = 0) {
           ? `<a href="/people/${node.slug}/" class="text-sm font-medium text-[var(--color-link)] hover:underline">${node.display_name}</a>`
           : `<span class="text-sm font-medium">${node.display_name}</span>`}
         ${node.generation ? `<span class="text-xs text-[var(--color-muted)] font-mono">Gen ${node.generation}</span>` : ''}
+        ${(node.truncated && node.moreDescendants > 0)
+          ? `<a href="/people/${node.slug}/descendants/" class="text-xs text-[var(--color-link)] hover:underline font-medium">cont. — ${node.moreDescendants} more descendant${node.moreDescendants === 1 ? '' : 's'} →</a>`
+          : ''}
         
       </summary>
   `;
@@ -204,7 +264,7 @@ export async function getStaticPaths() {
 }
 ---
 
-<BaseLayout title={`Descendants of ${person.display_name}`} canonicalPath={`/people/${slug}/descendants/`} noindex={descendantHasWithdrawn} schema={{ "@context": "https://schema.org", "@type": "CollectionPage", name: `Descendants of ${person.display_name}`, description: `Descendant chart for ${person.display_name}${lifespan(person)} — ${totalDescendants === 0 ? 'no descendants are recorded in the family archive' : `${totalDescendants} descendant${totalDescendants === 1 ? '' : 's'}${generationLabel}`}, from the Telfer family history archive.`, url: `https://telferwiki.com/people/${slug}/descendants/`, isPartOf: { "@type": "WebSite", name: "Telfer Family History", url: "https://telferwiki.com/" }, about: { "@type": "Person", name: person.display_name, url: `https://telferwiki.com/people/${slug}/` }, ...(derivedModified ? { dateModified: derivedModified } : {}) }} description={`Descendant chart for ${person.display_name}${lifespan(person)} — ${totalDescendants === 0 ? 'no descendants are recorded in the family archive' : `${totalDescendants} descendant${totalDescendants === 1 ? '' : 's'}${generationLabel}`}, from the Telfer family history archive.`}>
+<BaseLayout title={`Descendants of ${person.display_name}`} canonicalPath={`/people/${slug}/descendants/`} noindex={descendantHasWithdrawn} schema={{ "@context": "https://schema.org", "@type": "CollectionPage", name: `Descendants of ${person.display_name}`, description: `Descendant chart for ${person.display_name}${lifespan(person)} — ${trueDescendantCount === 0 ? 'no descendants are recorded in the family archive' : `${trueDescendantCount} descendant${trueDescendantCount === 1 ? '' : 's'}${generationLabel}`}, from the Telfer family history archive.`, url: `https://telferwiki.com/people/${slug}/descendants/`, isPartOf: { "@type": "WebSite", name: "Telfer Family History", url: "https://telferwiki.com/" }, about: { "@type": "Person", name: person.display_name, url: `https://telferwiki.com/people/${slug}/` }, ...(derivedModified ? { dateModified: derivedModified } : {}) }} description={`Descendant chart for ${person.display_name}${lifespan(person)} — ${trueDescendantCount === 0 ? 'no descendants are recorded in the family archive' : `${trueDescendantCount} descendant${trueDescendantCount === 1 ? '' : 's'}${generationLabel}`}, from the Telfer family history archive.`}>
   <div class="max-w-4xl mx-auto">
     <!-- Breadcrumb -->
     <div class="text-sm text-[var(--color-muted)] mb-1.5">
@@ -219,13 +279,13 @@ export async function getStaticPaths() {
 
     <header class="mb-6">
       <h1 class="font-serif text-2xl md:text-3xl text-[var(--color-heading)] mb-2">Descendant Chart</h1>
-      <p class="text-[var(--color-muted)]">Descendants of <a href={`/people/${slug}/`} class="text-[var(--color-link)] font-medium">{person.display_name}</a>{lifespan(person)}{totalDescendants > 0 ? ` · ${totalDescendants} descendants` : ''}</p>
+      <p class="text-[var(--color-muted)]">Descendants of <a href={`/people/${slug}/`} class="text-[var(--color-link)] font-medium">{person.display_name}</a>{lifespan(person)}{trueDescendantCount > 0 ? ` · ${trueDescendantCount} descendants${hiddenByCap > 0 ? ` (chart shows first ${totalDescendants})` : ''}` : ''}</p>
     </header>
 
     <!-- Stats -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-6">
       <div class="person-card rounded-xl p-4 text-center">
-        <div class="text-3xl font-bold text-[var(--color-highlight)]">{totalDescendants}</div>
+        <div class="text-3xl font-bold text-[var(--color-highlight)]">{trueDescendantCount}</div>
         <div class="text-sm text-[var(--color-muted)]">Total Descendants</div>
       </div>
       <div class="person-card rounded-xl p-4 text-center">
