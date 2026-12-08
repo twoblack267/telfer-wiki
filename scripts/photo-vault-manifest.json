@@ -1,12 +1,14 @@
 {
  "_comment": "Vault-derived photo inventory for CI, which has no ObsidianVault checkout. sha256 of every image under Family History/. Regenerate with \"node scripts/check-vault-photo-parity.mjs --write-manifest\" AFTER changing photos.",
- "generated": "2026-12-07T23:31:54.912Z",
- "vault_images": 145,
+ "generated": "2026-12-08T00:59:12.339Z",
+ "vault_images": 147,
  "vault_sha256": [
   "095d447380de58959e1a14771d0191e1846861ff6860d1948f41f95db5ea799f",
   "0a614b490eaca20478ce53387db7cb9688d3208a3591757d1453d6aadc55d3c0",
   "0cafe89d10b5bd110c2009efffe42be38b3b315472eab8416a5b3be4b636dc45",
   "0f22c8b58556ae9a93b5ada81520a11d508565f7cfd1ddbdb6d0afd249499920",
+  "0f8c0861acbff48da9902500797ef30fae20dcb1dfce6d34ea49e13c869a72e3",
+  "110854ef434ca5be4cc6defa5a6f4eff4053f749d240850e5adafde2bbd3ebcd",
   "11b5dd857692e8e017a515e8eaeb90b29a395ef99219f782150535fb48a907ad",
   "11ce8cef9a81ee7f22d54761745102485ef634ada5400f421f27d016626b3e3a",
   "129a2e404c3bcd79bc7b52548bab700a60f00199551f0b39c9558a631deae27f",
