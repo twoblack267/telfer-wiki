@@ -1,13 +1,19 @@
 {
-  "checkedAt": "2026-12-08T01:01:29.871Z",
+  "checkedAt": "2026-12-08T02:06:24.936Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
     "before": 720,
-    "after": 720
+    "after": 727
   },
   "crownJewelsChecked": 6,
-  "renames": [],
+  "renames": [
+    {
+      "from": "lachlan-simpson",
+      "to": "lachlan-simpson-1901",
+      "name": "Lachlan Alexander Simpson (1901–1988)"
+    }
+  ],
   "failures": [],
   "warnings": []
 }

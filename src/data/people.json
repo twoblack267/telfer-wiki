@@ -54932,24 +54932,15 @@
       {
         "type": "Children",
         "names": [
-          "Lachlan",
-          "Don",
-          "Robin",
-          "Ellie",
-          "Bill",
-          "Margaret Ena",
-          "Philip",
-          "Ron",
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey",
+          "Ellie Browne",
+          "Ronald Arthur Simpson",
+          "Margaret Ena Dunn",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
           "Terence Simpson"
-        ]
-      },
-      {
-        "type": "Siblings",
-        "names": [
-          "Ronald Malcolm Smith",
-          "Allan Edward Smith",
-          "Jessie Stella Smith",
-          "Laura Ellie Smith"
         ]
       }
     ],
@@ -54961,15 +54952,15 @@
       "francis-telfer-smith-1874"
     ],
     "children": [
+      "william-simpson",
+      "lachlan-simpson-1935",
+      "robin-healey",
+      "ronald-simpson",
+      "donald-simpson",
+      "phillip-simpson",
       "terence-simpson",
-      "Lachlan",
-      "Don",
-      "Robin",
-      "Ellie",
-      "Bill",
-      "Margaret Ena",
-      "Philip",
-      "Ron"
+      "ellie-browne",
+      "margaret-dunn"
     ],
     "siblings": [
       "allan-smith",
@@ -54978,7 +54969,7 @@
       "ronald-smith"
     ],
     "spouses": [
-      "lachlan-simpson"
+      "lachlan-simpson-1901"
     ],
     "step_parents": [],
     "step_children": [],
@@ -55105,7 +55096,7 @@
   },
   {
     "id": "Lachlan Alexander Simpson (1901)",
-    "slug": "lachlan-simpson",
+    "slug": "lachlan-simpson-1901",
     "vault_file": "Lachlan Alexander Simpson (1901–1988).md",
     "first_name": "Lachlan",
     "middle_name": "Alexander",
@@ -55150,13 +55141,14 @@
       {
         "type": "Children",
         "names": [
-          "Lachlan",
-          "Don",
-          "Robin",
-          "Ellie",
-          "Bill",
-          "Philip",
-          "Ron",
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey",
+          "Ellie Browne",
+          "Ronald Arthur Simpson",
+          "Margaret Ena Dunn",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
           "Terence Simpson"
         ]
       }
@@ -55169,15 +55161,15 @@
       "Mary Jane Simpson"
     ],
     "children": [
+      "william-simpson",
+      "lachlan-simpson-1935",
+      "robin-healey",
+      "ronald-simpson",
+      "donald-simpson",
+      "phillip-simpson",
       "terence-simpson",
-      "margaret-dunn",
-      "Lachlan",
-      "Don",
-      "Robin",
-      "Ellie",
-      "Bill",
-      "Philip",
-      "Ron"
+      "ellie-browne",
+      "margaret-dunn"
     ],
     "siblings": [],
     "spouses": [
@@ -55443,11 +55435,18 @@
     "body_stripped": "> Terence (\"Terry\") Simpson — **stillborn 1 July 1955 at Nyngan, NSW**. Infant son of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998) (née Smith). He was one of eight children, and the only one who did not live.\n\n## Grave Photograph\n\n> !Terence Simpson's grave at Nyngan General Cemetery, Presbyterian section (Australian Cemeteries Index 8700999). He died on 1 July 1955, aged less than a year, and is buried at Nyngan.\n\n*(Photograph © Australian Cemeteries Index, Nyngan C",
     "parents": [
       "ena-simpson",
-      "lachlan-simpson"
+      "lachlan-simpson-1901"
     ],
     "children": [],
     "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
       "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "william-simpson",
       "Lachlan",
       "Don",
       "Robin",
@@ -59931,7 +59930,8 @@
     "body_markdown": "# Margaret Ena Dunn (née Simpson) (b. 1943)\n\n> **Margaret Ena Dunn** (née Simpson) — **born 4 October 1943**, daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] (née Smith). Wife of **Ross William Dunn** of Molong. Mother of Bryan, Ashley and Karina Dunn. Great-great-granddaughter of [[Esther Jane Telfer (1834–1909)]].\n\nShe is one of the eight children of Ena and Lachlan Simpson, and the only **Margaret** among them. Her eldest brother is **Lachlan Simpson of Gunningbar** — a different man from their father [[Lachlan Alexander Simpson (1901–1988)]], who shares the name. No profile exists for the son yet, so he is named here rather than linked; the qualifier is his place of residence, not a date, because no birth or death record for him has been sighted.\n\n## Life\n\nThe only documentary account of Margaret Ena that exists in the archive is a single paragraph in *From the Borders to the Bush* (1989, p. 49), in Ena Simpson's own section:\n\n> *\"Margaret Ena — born 4th October, 1943 — married Ross William Dunn of Molong. Their children are Bryan, Ashley and Karina. Karina is a talented entrant in Eisteddfods. Margaret's knitting ability is well known and she is frequently called on to help someone having trouble.\"*\n\n*(From the Borders to the Bush, 1989, p. 49 — OCR text layer; the typeface on that page is two-column and heavily mangled in the scan, but this passage is legible and contiguous.)*\n\n### The 1964 twenty-first\n\nThe photograph below was published on the same plate as the 1979 Simpson family group, captioned:\n\n> *\"Missing from the former group, Margaret, at her 21st Birthday Party, 1964.\"*\n\n\"Missing from the former group\" refers to the family photograph that opens the plate. This is the **only** photograph of Margaret Ena in the archive.\n\n**Internal consistency check:** born 4 October 1943, she turned 21 on 4 October **1964**. The caption's date matches her birth year exactly — independent corroboration that this is the same person and that the caption is correct. Her 21st fell in the same year the older Simpson generations were being photographed for the book's plate.\n\n## Photographs\n\n> ![A square portrait cropped from the 1964 photograph below, used as the round thumbnail at the top of this page. Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-1964-portrait.jpg)\n\n> ![Margaret at her 21st birthday party in 1964, about to cut her cake. The printed caption reads \"Missing from the former group, Margaret, at her 21st Birthday party, 1964.\" Photograph of the printed plate, supplied by Mark Telfer, 7 December 2026.](images/people/margaret-ena-dunn-birthday-1964-crop.jpg)\n\n## Open questions\n\n- **Where is Margaret now?** No death record sighted. Her parents' headstone plaque at Nyngan names no children individually, only \"Dearly Loved Mother of Their Children.\"\n- **Where did the 21st take place?** Unknown. She married Ross William Dunn \"of Molong,\" but her parents were at Nyngan; the party could be either.\n- **Bryan, Ashley and Karina Dunn** are unrecorded in the vault beyond this one paragraph.\n- **The 1964 plate** may contain other photographs of the Smith/Simpson family that are not yet extracted. Worth a full pass of that plate if a physical copy of the book becomes accessible.\n\n## Sources\n\n- *From the Borders to the Bush: A History of the Telfer Family* (1989), pp. 49–50 (narrative), plate facing p. 50 (photograph).\n- Photograph of the printed book plate supplied by Mark Telfer, 7 December 2026.",
     "body_stripped": "> **Margaret Ena Dunn** (née Simpson) — **born 4 October 1943**, daughter of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998) (née Smith). Wife of **Ross William Dunn** of Molong. Mother of Bryan, Ashley and Karina Dunn. Great-great-granddaughter of Esther Jane Telfer (1834–1909).\n\nShe is one of the eight children of Ena and Lachlan Simpson, and the only **Margaret** among them. Her eldest brother is **Lachlan Simpson of Gunningbar** — a different man from their father L",
     "parents": [
-      "lachlan-simpson"
+      "ena-simpson",
+      "lachlan-simpson-1901"
     ],
     "children": [
       "Bryan Dunn",
@@ -59939,7 +59939,14 @@
       "Karina Dunn"
     ],
     "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
       "terence-simpson",
+      "william-simpson",
       "Lachlan Simpson of Gunningbar",
       "Don Simpson",
       "Robin Simpson",
@@ -59977,6 +59984,739 @@
       }
     ],
     "person_photo": "images/people/margaret-ena-dunn-1964-portrait.jpg",
+    "generation": 7
+  },
+  {
+    "id": "Donald Bernard Simpson (1946)",
+    "slug": "donald-simpson",
+    "vault_file": "Donald Bernard Simpson (b. 1946).md",
+    "maiden_name": null,
+    "first_name": "Donald",
+    "middle_name": "Bernard",
+    "last_name": "Simpson",
+    "birth_year": 1946,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1946",
+    "death_year_display": "",
+    "display_name": "Donald Bernard Simpson",
+    "title": "Donald Bernard Simpson (b. 1946)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Donald Bernard Simpson"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Denise Read"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "Rebecca Simpson",
+          "Nicholas Simpson"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ellie Browne (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Donald Bernard Simpson (b. 1946)\n\n> **Born 5 April 1946 at Nyngan** — a son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. His wedding in 1979 is the occasion of the family photograph reproduced in the book.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Donald Bernard — born 5th April, 1946 — married Denise Read of Nyngan. Their children are Rebecca and Nicholas. Don is in partnership with his brother in 'Dalkeith' and is also a wool classer. In 1967/68 he did a tour of duty in Vietnam, and on his return served as President of the Nyngan RSL for 7 years. Denise is interested in needlework, and helps with craft classes at the primary school.\"*\n\n**Two readings of his wife's name, and the book's own answer.** The narrative text reads **\"married Denise Read of Nyngan\"**, and it repeats her as **\"Denise\"** two sentences later — *\"Denise is interested in needlework\"*. The 1979 photograph caption, on the facing plate, reads **\"the wedding of Don and Daisie\"**. The family tree spread adds a further \"Margaret\" beside Don. Given the book prints \"Denise\" twice consecutively in running prose and the other forms appear only in OCR-damaged captions and the wrecked tree, **Denise Read is the reading this page takes**, and the caption variants are recorded rather than followed.\n\n\"Don\" is third in the front row of the 1979 photograph: *\"Front, Philip, Don and Ron.\"*\n\n## Sources\n\n- **Birth:** 5 April 1946, Nyngan — *From the Borders to the Bush* (1989), family chapter. No civil registration read.\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter; photograph caption.\n- **Marriage and children:** Denise Read of Nyngan; Rebecca and Nicholas — same chapter. Caption variants \"Daisie\"/\"Margaret\" are OCR damage, not other wives.\n- **Service:** 1967/68 Vietnam tour; President, Nyngan RSL for seven years — same chapter.\n- **Evidence level:** `unverified`, single source.\n\n## A living man's page\n\nThe keep-list is closed: name, birth date, birthplace, parents, siblings, spouse, children, the printed details, and the photograph. No contact detail, no residence beyond the property named in 1989.",
+    "body_stripped": "> **Born 5 April 1946 at Nyngan** — a son of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998). His wedding in 1979 is the occasion of the family photograph reproduced in the book.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Donald Bernard — born 5th April, 1946 — married Denise Read of Nyngan. Their children are Rebecca and Nicholas. Don is in partnership with his brother in 'Dalkeith' and is also a wool classer. In 1967/68 he did a tour of duty in Vi",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Rebecca Simpson",
+      "Nicholas Simpson"
+    ],
+    "siblings": [
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [
+      "Denise Read"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1946",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "Ellie Browne",
+    "slug": "ellie-browne",
+    "vault_file": "Ellie Browne (née Simpson).md",
+    "maiden_name": null,
+    "first_name": "Ellie",
+    "middle_name": null,
+    "last_name": "Browne",
+    "birth_year": null,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "?",
+    "death_year_display": "",
+    "display_name": "Ellie Browne",
+    "title": "Ellie Browne (née Simpson)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Ellie Browne (née Simpson)"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Harry Browne"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "Henry Browne",
+          "Terrence Browne",
+          "Bernard Browne",
+          "Warwick Browne",
+          "Jennifer Browne",
+          "Kym Browne"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Ellie Browne (née Simpson)\n\n> A daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], who married **Harry Browne**, a policeman, and had six children. In the 1979 photograph she is simply \"Ellie\".\n\n## Life\n\nShe is the one child of this family whose entry the book gives in her own voice. Her paragraph opens with a long quoted recollection of growing up — the sulkies and the stock, and visiting \"Eudora\", her grandfather Francis Smith's property — and closes:\n\n> *\"I had supervised some of my brother's and sister's correspondence school until I married (much to their relief).\"*\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"She married a local policeman, Harry Browne. They have lived in a one-man police station (minus the electricity) at Girilambone; at the police station at Morisset; at the station at Balranald; and lastly, the police station at Armidale. After 34 years of service Harry has now retired from the force.\"*\n\n> *\"They had six children, Henry, who died at the age of 3 years 6 months from a terminal illness. Terrence, teaches at Werris Creek, and Bernard is teaching handicapped children at Westmead Hospital. Warwick is a university graduate, and is continuing his studies (Honours) at Cowra, while Jennifer is a registered nurse at Newcastle, and Kym, also at university, played in the 1988 Australian Universities Soccer Championships, and was selected in the Australian side to coach the younger generation in sport, at which he excelled — especially cricket.\"*\n\nA 1986 reunion photograph in the same chapter is captioned *\"Ellie Browne, Karina Dunn, Margaret Dunn, Hope Simmons, Jenny Smith, Ena Simpson and Ron Smith\"* — and notes she was living in Nyngan then: *\"Ellie enjoys gardening, painting, reading and family history.\"*\n\n**Note on the name.** The book's narrative never prints her married surname as a heading; it prints **Harry Browne** and calls the couple's children Browne. **\"Browne\" is therefore her married name by clear inference from the text, not a heading read off the page.** An earlier draft of this page called her Ellie *Hawke* — that came from a corrupted line in the scanned family tree and was wrong.\n\n## Sources\n\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — *From the Borders to the Bush* (1989), family chapter and photograph caption.\n- **Marriage, husband's career, children:** Harry Browne; Henry, Terrence, Bernard, Warwick, Jennifer, Kym — same chapter. Henry died aged 3 years 6 months.\n- **Birth:** **unknown** — not printed in the readable text.\n- **Evidence level:** `unverified`, single source.\n\n## Do not confuse her with\n\n**[[Laura Ellie Smith (1915–1993)]]** and **[[Ellie Valentine Smith (1890–1925)]]** — her father's kin, *Smith* not *Simpson*, different generations. This page is Ellie, daughter of Lachlan and Ena.\n\n## A living woman's page\n\nEllie Browne may be living. The keep-list is closed: name, parents, siblings, spouse, children, the details printed in 1989, and photographs already published in that book. No further research is undertaken on this page.",
+    "body_stripped": "> A daughter of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998), who married **Harry Browne**, a policeman, and had six children. In the 1979 photograph she is simply \"Ellie\".\n\n## Life\n\nShe is the one child of this family whose entry the book gives in her own voice. Her paragraph opens with a long quoted recollection of growing up — the sulkies and the stock, and visiting \"Eudora\", her grandfather Francis Smith's property — and closes:\n\n> *\"I had supervised some of my b",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Henry Browne",
+      "Terrence Browne",
+      "Bernard Browne",
+      "Warwick Browne",
+      "Jennifer Browne",
+      "Kym Browne"
+    ],
+    "siblings": [
+      "donald-simpson",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [
+      "Harry Browne"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "?",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "Lachlan Allan Simpson (1935)",
+    "slug": "lachlan-simpson-1935",
+    "vault_file": "Lachlan Allan Simpson (b. 1935).md",
+    "maiden_name": null,
+    "first_name": "Lachlan",
+    "middle_name": "Allan",
+    "last_name": "Simpson",
+    "birth_year": 1935,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1935",
+    "death_year_display": "",
+    "display_name": "Lachlan Allan Simpson",
+    "title": "Lachlan Allan Simpson (b. 1935)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Lachlan Allan Simpson"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ellie Browne (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Lachlan Allan Simpson (b. 1935)\n\n> **Born 6 December 1935** — the second son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], and the one who kept the family name in business in Nyngan.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Lachlan Allan — born 6th December, 1935 — single. In partnership with his brother Don they own \"Dalkeith\", and since 1987 Lachlan owns Lachlans Menswear store in Nyngan. He is a keen sportsman and overseas travel.\"*\n\nThe book's phrasing at the end is broken by print setting — \"and overseas travel\" has lost a verb. It reads as an enjoyment of overseas travel and nothing more than that is claimed.\n\n## Two Lachlans, and the caption that separates them\n\nThis is the man the 1979 photograph calls **\"Lachlan, (son)\"** — *\"From left standing, Lachlan, (son), Ena and Lach, Robin, Ellie and Bill.\"* His father is **\"Lach\"** in the same caption. The book uses the parenthesis precisely because both men were alive and both were called Lachlan.\n\n## Sources\n\n- **Birth:** 6 December 1935 — *From the Borders to the Bush* (1989), family chapter. No civil registration read.\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter.\n- **Business:** co-owner of \"Dalkeith\" with his brother Don; owner of Lachlans Menswear, Nyngan, from 1987 — same chapter.\n- **Evidence level:** `unverified`, single source, as printed in 1989.\n\n## A living man's page\n\nHe is single and unmarried in the 1989 record. The keep-list is closed: name, birth date, parents, siblings, the businesses named in the book, and the photograph. No further research is undertaken on this page.",
+    "body_stripped": "> **Born 6 December 1935** — the second son of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998), and the one who kept the family name in business in Nyngan.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Lachlan Allan — born 6th December, 1935 — single. In partnership with his brother Don they own \"Dalkeith\", and since 1987 Lachlan owns Lachlans Menswear store in Nyngan. He is a keen sportsman and overseas travel.\"*\n\nThe book's phrasing at the end is bro",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1935",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "Phillip John Simpson (1950)",
+    "slug": "phillip-simpson",
+    "vault_file": "Phillip John Simpson (b. 1950).md",
+    "maiden_name": null,
+    "first_name": "Phillip",
+    "middle_name": "John",
+    "last_name": "Simpson",
+    "birth_year": 1950,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1950",
+    "death_year_display": "",
+    "display_name": "Phillip John Simpson",
+    "title": "Phillip John Simpson (b. 1950)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Phillip John Simpson"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Michelle Warren"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "Jacob Simpson",
+          "Marcus Simpson",
+          "Bart Simpson",
+          "Beau Simpson"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ellie Browne (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Donald Bernard Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Phillip John Simpson (b. 1950)\n\n> **Born 11 September 1950** — the youngest of [[Lachlan Alexander Simpson (1901–1988)]]'s and [[Ena Frances Simpson (1910–1998)]]'s children to survive infancy.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Phillip John — born 11th September, 1950 — married Michelle Warren, and they have four children, Jacob, Marcus, Bart and Beau. Phillip works in the rural industry and also with the G.H.A. On a number of occasions he has played cricket for the Western Area. Michelle is a maths teacher at the Nyngan High School.\"*\n\n**Name and spelling.** The narrative text prints **Phillip John** with two Ls. The 1979 photograph caption prints **Philip** with one. Both are the same man; this page takes the narrative spelling as the page name and records the caption variant rather than silently preferring one.\n\nHe stands first in the front row: *\"Front, Philip, Don and Ron.\"*\n\n## Sources\n\n- **Birth:** 11 September 1950 — *From the Borders to the Bush* (1989), family chapter. The scanned day reads \"1th\", an OCR loss of the leading digit; September 1950 is the printed month and year, and **11 September is a reading, not a certainty**.\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter; photograph caption.\n- **Marriage and children:** Michelle Warren; Jacob, Marcus, Bart, Beau — same chapter.\n- **Evidence level:** `unverified`, single source.\n\n## A living man's page\n\nThe keep-list is closed: name, birth date, parents, siblings, spouse, children, the printed details, and the photograph. No further research is undertaken on this page.",
+    "body_stripped": "> **Born 11 September 1950** — the youngest of Lachlan Alexander Simpson (1901–1988)'s and Ena Frances Simpson (1910–1998)'s children to survive infancy.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Phillip John — born 11th September, 1950 — married Michelle Warren, and they have four children, Jacob, Marcus, Bart and Beau. Phillip works in the rural industry and also with the G.H.A. On a number of occasions he has played cricket for the Western Area. Michelle is a maths teach",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Jacob Simpson",
+      "Marcus Simpson",
+      "Bart Simpson",
+      "Beau Simpson"
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [
+      "Michelle Warren"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1950",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "Robin Gillian Healey (1937)",
+    "slug": "robin-healey",
+    "vault_file": "Robin Gillian Healey (b. 1937).md",
+    "maiden_name": null,
+    "first_name": "Robin",
+    "middle_name": "Gillian",
+    "last_name": "Healey",
+    "birth_year": 1937,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1937",
+    "death_year_display": "",
+    "display_name": "Robin Gillian Healey",
+    "title": "Robin Gillian Healey (b. 1937)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Robin Gillian Healey (née Simpson)"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Victor Francis Healey"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "Catheryne Healey",
+          "Peter Healey"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Ellie Browne (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Robin Gillian Healey (b. 1937)\n\n> **Born 1 April 1937** — a daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], who married **Victor Francis Healey** of \"Mareblose\", Warren.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim, including the damage:\n\n> *\"Robin Gillian — born 1st April 19: of married Victor Francis Healey \"Mareblose\" Warren, Robin is a telephonist, and they have two children, Catheryne who is a school teacher, and Peter who works on the property.\"*\n\n**Read the scan honestly.** The printed line loses the last two digits of the year — \"19:\" — and the words \"of married\" are broken text where something like \"— married\" belongs. The year **1937 is reconstructed from sequence**, not read off the page: it sits between Lachlan Allan (6 December 1935) and Ronald Arthur (17 January 1940), and a 1 April birth fits only 1937 in that window. **That is inference, and the page says so.** The title carries the inferred year with a \"(b. …)\" form rather than an en-dash range, which is reserved for a read birth-to-death.\n\nShe appears in the 1979 photograph caption as **\"Robin\"**, standing between her mother and her sister Ellie.\n\n## Sources\n\n- **Birth:** 1 April, year **inferred as 1937** from sequence — *From the Borders to the Bush* (1989), family chapter. The year is not legible. No civil registration read.\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter; photograph caption.\n- **Marriage, occupation, children:** Victor Francis Healey; Catheryne and Peter — same chapter.\n- **Evidence level:** `unverified`, single source. The birth year is `inferred`, and is the weakest fact on this page.\n\n## A living woman's page\n\nRobin may be living. The keep-list is closed: name, birth date, parents, siblings, spouse, children, the occupation printed in 1989, and the photograph in that book. No residence beyond the property name printed then, no contact detail.",
+    "body_stripped": "> **Born 1 April 1937** — a daughter of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998), who married **Victor Francis Healey** of \"Mareblose\", Warren.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim, including the damage:\n\n> *\"Robin Gillian — born 1st April 19: of married Victor Francis Healey \"Mareblose\" Warren, Robin is a telephonist, and they have two children, Catheryne who is a school teacher, and Peter who works on the property.\"*\n\n**Read the scan honest",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Catheryne Healey",
+      "Peter Healey"
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [
+      "Victor Francis Healey"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1937",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "Ronald Arthur Simpson (1940)",
+    "slug": "ronald-simpson",
+    "vault_file": "Ronald Arthur Simpson (b. 1940).md",
+    "maiden_name": null,
+    "first_name": "Ronald",
+    "middle_name": "Arthur",
+    "last_name": "Simpson",
+    "birth_year": 1940,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1940",
+    "death_year_display": "",
+    "display_name": "Ronald Arthur Simpson",
+    "title": "Ronald Arthur Simpson (b. 1940)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "Ronald Arthur Simpson"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Christine Boland"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "Ronald Simpson",
+          "Mathew Simpson"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "William Lachlan Simpson",
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ellie Browne (née Simpson)",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# Ronald Arthur Simpson (b. 1940)\n\n> **Born 17 January 1940** — a son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], and the only one of their nine children the book writes up in a paragraph of his own.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Ronald Arthur —born 17th January, 1940, — married Christine Boland, and have two children — Ronald and Mathew. He works in the rural industry, has sporting interests and has served time as President of the Nyngan Tennis Club. At an early age he would saddle his old pony Darby and take a few dogs and spend his day hunting.\"*\n\n\"Ron\" in the front row of the 1979 photograph — *\"Front, Philip, Don and Ron\"* — taken at his brother Don's wedding.\n\n## Sources\n\n- **Birth:** 17 January 1940 — *From the Borders to the Bush* (1989), family chapter. **No civil registration has been read.**\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter; photograph caption.\n- **Marriage and children:** Christine Boland; Ronald and Mathew — same chapter.\n- **Evidence level:** `unverified`, single source, as printed in 1989.\n\n## A gap, honestly named\n\nThe book was printed in 1989 and records him living and working then. **No death is known to me and this page carries no death year.** An earlier draft of this page was titled with a death range taken from no source I could produce, and that range was removed rather than filled in. The no-gap rule forbids inventing a date to make a title look finished.\n\n## A living man's page\n\nThe keep-list is closed: name, birth date, parents, siblings, spouse, children, the occupations the book printed, and a photograph already published. No further research is undertaken on this page.",
+    "body_stripped": "> **Born 17 January 1940** — a son of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998), and the only one of their nine children the book writes up in a paragraph of his own.\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim:\n\n> *\"Ronald Arthur —born 17th January, 1940, — married Christine Boland, and have two children — Ronald and Mathew. He works in the rural industry, has sporting interests and has served time as President of the Nyngan Tennis Club. At an early",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Ronald Simpson",
+      "Mathew Simpson"
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "spouses": [
+      "Christine Boland"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1940",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
+    "generation": 7
+  },
+  {
+    "id": "William Lachlan Simpson (1934)",
+    "slug": "william-simpson",
+    "vault_file": "William Lachlan Simpson (b. 1934).md",
+    "maiden_name": null,
+    "first_name": "William",
+    "middle_name": "Lachlan",
+    "last_name": "Simpson",
+    "birth_year": 1934,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1934",
+    "death_year_display": "",
+    "display_name": "William Lachlan Simpson",
+    "title": "William Lachlan Simpson (b. 1934)",
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "relationships": [
+      {
+        "type": "Self",
+        "names": [
+          "William Lachlan Simpson"
+        ]
+      },
+      {
+        "type": "Father",
+        "names": [
+          "Lachlan Alexander Simpson (1901–1988)"
+        ]
+      },
+      {
+        "type": "Mother",
+        "names": [
+          "Ena Frances Simpson (née Smith, 1910–1998)"
+        ]
+      },
+      {
+        "type": "Spouse",
+        "names": [
+          "Christina Lloyd"
+        ]
+      },
+      {
+        "type": "Children",
+        "names": [
+          "William Simpson",
+          "Max Simpson",
+          "Carmen Simpson",
+          "Margaret Simpson"
+        ]
+      },
+      {
+        "type": "Siblings",
+        "names": [
+          "Lachlan Allan Simpson",
+          "Robin Gillian Healey (née Simpson)",
+          "Ellie Browne (née Simpson)",
+          "Ronald Arthur Simpson",
+          "Donald Bernard Simpson",
+          "Phillip John Simpson",
+          "Margaret Ena Dunn (née Simpson)",
+          "Terence Simpson"
+        ]
+      }
+    ],
+    "roles": [],
+    "body_markdown": "# William Lachlan Simpson (b. 1934)\n\n> **Born 11 April 1934** — the eldest child of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. \"Bill\" in the 1979 family photograph, and the man the earlier research on this branch called simply \"William\".\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim, with the print damage left in:\n\n> *\"William Lachlan — born 11th April, 1934 — married Christina Lloyd and had three children, William, Max and Carmen. Remarried to Heather McWhirter, and had another child, Margaret. William is currently married to Kaye Cart.\"*\n\nNote the tense. **\"Currently married\" is 1989's present, not ours** — the book was printed that year and nothing here has been checked against a later record. He married three times: Christina Lloyd, then Heather McWhirter, then Kaye Cart. Five children across the three marriages are named.\n\n## Sources\n\n- **Birth:** 11 April 1934 — *From the Borders to the Bush* (1989), family chapter. No civil registration read.\n- **Parents:** [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]] — same chapter.\n- **Marriages and children:** Christina Lloyd (William, Max, Carmen); Heather McWhirter (Margaret); Kaye Cart — same chapter. **A second wife and a third marriage are recorded because the book records them, and for no other reason.** No page exists for any of the three wives: they married in, and under the rule at L290 of *How We Work* the tree follows a wife and does not chase a husband's ancestry.\n- **Evidence level:** `unverified`, single source, as printed in 1989.\n\n## Why this page exists\n\nEarlier research framed a question — *\"is William family?\"* — and it turned out to be two different men. **This is the son.** The other William is his grandfather, William Simpson, father of Lachlan Alexander. That man married in from outside and is **not** admitted to the tree.\n\n## A living man's page\n\nHe may be living. The keep-list is closed: name, birth date, parents, siblings, marriages and children as the book printed them, and the photograph. **Nothing about his present circumstances is recorded, and no further research is undertaken on this page.**",
+    "body_stripped": "> **Born 11 April 1934** — the eldest child of Lachlan Alexander Simpson (1901–1988) and Ena Frances Simpson (1910–1998). \"Bill\" in the 1979 family photograph, and the man the earlier research on this branch called simply \"William\".\n\n## Life\n\n*From the Borders to the Bush* (1989), verbatim, with the print damage left in:\n\n> *\"William Lachlan — born 11th April, 1934 — married Christina Lloyd and had three children, William, Max and Carmen. Remarried to Heather McWhirter, and had another child, Ma",
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "William Simpson",
+      "Max Simpson",
+      "Carmen Simpson",
+      "Margaret Simpson"
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson"
+    ],
+    "spouses": [
+      "Christina Lloyd"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "lifespan": "1934",
+    "related_trees": [
+      "telfer-tree"
+    ],
+    "images": [],
+    "person_photo": null,
     "generation": 7
   }
 ]

@@ -3311,7 +3311,7 @@
       "generation": 6
     },
     {
-      "slug": "lachlan-simpson",
+      "slug": "lachlan-simpson-1901",
       "id": "Lachlan Alexander Simpson (1901)",
       "generation": 6
     },
@@ -3598,6 +3598,41 @@
     {
       "slug": "margaret-dunn",
       "id": "Margaret Ena Dunn",
+      "generation": 7
+    },
+    {
+      "slug": "donald-simpson",
+      "id": "Donald Bernard Simpson (1946)",
+      "generation": 7
+    },
+    {
+      "slug": "ellie-browne",
+      "id": "Ellie Browne",
+      "generation": 7
+    },
+    {
+      "slug": "lachlan-simpson-1935",
+      "id": "Lachlan Allan Simpson (1935)",
+      "generation": 7
+    },
+    {
+      "slug": "phillip-simpson",
+      "id": "Phillip John Simpson (1950)",
+      "generation": 7
+    },
+    {
+      "slug": "robin-healey",
+      "id": "Robin Gillian Healey (1937)",
+      "generation": 7
+    },
+    {
+      "slug": "ronald-simpson",
+      "id": "Ronald Arthur Simpson (1940)",
+      "generation": 7
+    },
+    {
+      "slug": "william-simpson",
+      "id": "William Lachlan Simpson (1934)",
       "generation": 7
     }
   ],
@@ -7196,7 +7231,7 @@
         "to": "terence-simpson"
       },
       {
-        "from": "lachlan-simpson",
+        "from": "lachlan-simpson-1901",
         "to": "terence-simpson"
       },
       {
@@ -7464,8 +7499,68 @@
         "to": "maud-jean-holloway"
       },
       {
-        "from": "lachlan-simpson",
+        "from": "ena-simpson",
         "to": "margaret-dunn"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "margaret-dunn"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "donald-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "donald-simpson"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "ellie-browne"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "ellie-browne"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "lachlan-simpson-1935"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "lachlan-simpson-1935"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "robin-healey"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "robin-healey"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "ena-simpson",
+        "to": "william-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1901",
+        "to": "william-simpson"
       }
     ],
     "spouseOf": [
@@ -8011,7 +8106,7 @@
       },
       {
         "from": "ena-simpson",
-        "to": "lachlan-simpson"
+        "to": "lachlan-simpson-1901"
       },
       {
         "from": "howard-kennett",
@@ -12156,6 +12251,10 @@
         "to": "ronald-smith"
       },
       {
+        "from": "terence-simpson",
+        "to": "william-simpson"
+      },
+      {
         "from": "charles-telfer",
         "to": "edith-telfer"
       },
@@ -12505,7 +12604,143 @@
       },
       {
         "from": "margaret-dunn",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "margaret-dunn",
+        "to": "robin-healey"
+      },
+      {
+        "from": "margaret-dunn",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "margaret-dunn",
         "to": "terence-simpson"
+      },
+      {
+        "from": "margaret-dunn",
+        "to": "william-simpson"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "ellie-browne"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "lachlan-simpson-1935"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "margaret-dunn"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "robin-healey"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "donald-simpson",
+        "to": "william-simpson"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "lachlan-simpson-1935"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "margaret-dunn"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "robin-healey"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "ellie-browne",
+        "to": "william-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "margaret-dunn"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "phillip-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "robin-healey"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "lachlan-simpson-1935",
+        "to": "william-simpson"
+      },
+      {
+        "from": "phillip-simpson",
+        "to": "robin-healey"
+      },
+      {
+        "from": "phillip-simpson",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "phillip-simpson",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "phillip-simpson",
+        "to": "william-simpson"
+      },
+      {
+        "from": "robin-healey",
+        "to": "ronald-simpson"
+      },
+      {
+        "from": "robin-healey",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "robin-healey",
+        "to": "william-simpson"
+      },
+      {
+        "from": "ronald-simpson",
+        "to": "terence-simpson"
+      },
+      {
+        "from": "ronald-simpson",
+        "to": "william-simpson"
       }
     ],
     "stepParentOf": [

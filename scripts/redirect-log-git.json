@@ -343,6 +343,12 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "lachlan-simpson",
+    "to": "lachlan-simpson-1901",
+    "matched_by": "display_name",
+    "display_name": "Lachlan Alexander Simpson (1901–1988)"
+  },
+  {
     "from": "lance-gordon-hawkins",
     "to": "lance-hawkins",
     "matched_by": "removed-declared",

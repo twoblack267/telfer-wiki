@@ -18087,7 +18087,7 @@
   },
   {
     "id": "Lachlan Alexander Simpson (1901)",
-    "slug": "lachlan-simpson",
+    "slug": "lachlan-simpson-1901",
     "first_name": "Lachlan",
     "middle_name": "Alexander",
     "last_name": "Simpson",
@@ -18114,37 +18114,21 @@
       "non-telfer"
     ],
     "parents": [
-      {
-        "plain_name": "William Simpson"
-      },
+      "William Simpson",
       {
         "plain_name": "Mary Jane Simpson"
       }
     ],
     "children": [
+      "william-simpson",
+      "lachlan-simpson-1935",
+      "robin-healey",
+      "ronald-simpson",
+      "donald-simpson",
+      "phillip-simpson",
       "terence-simpson",
-      "margaret-dunn",
-      {
-        "plain_name": "Lachlan"
-      },
-      {
-        "plain_name": "Don"
-      },
-      {
-        "plain_name": "Robin"
-      },
-      {
-        "plain_name": "Ellie"
-      },
-      {
-        "plain_name": "Bill"
-      },
-      {
-        "plain_name": "Philip"
-      },
-      {
-        "plain_name": "Ron"
-      }
+      "ellie-browne",
+      "margaret-dunn"
     ],
     "spouses": [
       "ena-simpson"
@@ -19240,34 +19224,18 @@
       "francis-telfer-smith-1874"
     ],
     "children": [
+      "william-simpson",
+      "lachlan-simpson-1935",
+      "robin-healey",
+      "ronald-simpson",
+      "donald-simpson",
+      "phillip-simpson",
       "terence-simpson",
-      {
-        "plain_name": "Lachlan"
-      },
-      {
-        "plain_name": "Don"
-      },
-      {
-        "plain_name": "Robin"
-      },
-      {
-        "plain_name": "Ellie"
-      },
-      {
-        "plain_name": "Bill"
-      },
-      {
-        "plain_name": "Margaret Ena"
-      },
-      {
-        "plain_name": "Philip"
-      },
-      {
-        "plain_name": "Ron"
-      }
+      "ellie-browne",
+      "margaret-dunn"
     ],
     "spouses": [
-      "lachlan-simpson"
+      "lachlan-simpson-1901"
     ],
     "siblings": [
       "allan-smith",
@@ -24205,6 +24173,119 @@
     "person_photo": null
   },
   {
+    "id": "William Lachlan Simpson (1934)",
+    "slug": "william-simpson",
+    "first_name": "William",
+    "middle_name": "Lachlan",
+    "last_name": "Simpson",
+    "birth_year": 1934,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1934",
+    "death_year_display": "",
+    "display_name": "William Lachlan Simpson",
+    "title": "William Lachlan Simpson (b. 1934)",
+    "lifespan": "1934",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# William Lachlan Simpson (b. 1934)\n\n> **Born 11 April 1934** — the eldest child of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. \"Bill\" in the 1979 family photograph, and the man the earlier research on this branch called simply \"William\".",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "William Simpson",
+      {
+        "plain_name": "Max Simpson"
+      },
+      {
+        "plain_name": "Carmen Simpson"
+      },
+      {
+        "plain_name": "Margaret Simpson"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Christina Lloyd (no profile)"
+      }
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "Lachlan Allan Simpson (1935)",
+    "slug": "lachlan-simpson-1935",
+    "first_name": "Lachlan",
+    "middle_name": "Allan",
+    "last_name": "Simpson",
+    "birth_year": 1935,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1935",
+    "death_year_display": "",
+    "display_name": "Lachlan Allan Simpson",
+    "title": "Lachlan Allan Simpson (b. 1935)",
+    "lifespan": "1935",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Lachlan Allan Simpson (b. 1935)\n\n> **Born 6 December 1935** — the second son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], and the one who kept the family name in business in Nyngan.",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [],
+    "spouses": [],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
     "id": "Terence Hooper (1935)",
     "slug": "terence-hooper",
     "first_name": "Terence",
@@ -24453,6 +24534,66 @@
       "laurel-telfer",
       "lyall-telfer",
       "neil-telfer"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "Robin Gillian Healey (1937)",
+    "slug": "robin-healey",
+    "first_name": "Robin",
+    "middle_name": "Gillian",
+    "last_name": "Healey",
+    "birth_year": 1937,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1937",
+    "death_year_display": "",
+    "display_name": "Robin Gillian Healey",
+    "title": "Robin Gillian Healey (b. 1937)",
+    "lifespan": "1937",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Robin Gillian Healey (b. 1937)\n\n> **Born 1 April 1937** — a daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], who married **Victor Francis Healey** of \"Mareblose\", Warren.",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      {
+        "plain_name": "Catheryne Healey"
+      },
+      {
+        "plain_name": "Peter Healey"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Victor Francis Healey (no profile)"
+      }
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
     ],
     "step_parents": [],
     "step_children": [],
@@ -24760,6 +24901,64 @@
       "allan-pedler",
       "shirley-rene-pedler-1942",
       "stanley-james-pedler-1938"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "Ronald Arthur Simpson (1940)",
+    "slug": "ronald-simpson",
+    "first_name": "Ronald",
+    "middle_name": "Arthur",
+    "last_name": "Simpson",
+    "birth_year": 1940,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1940",
+    "death_year_display": "",
+    "display_name": "Ronald Arthur Simpson",
+    "title": "Ronald Arthur Simpson (b. 1940)",
+    "lifespan": "1940",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Ronald Arthur Simpson (b. 1940)\n\n> **Born 17 January 1940** — a son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], and the only one of their nine children the book writes up in a paragraph of his own.",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      "Ronald Simpson",
+      {
+        "plain_name": "Mathew Simpson"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Christine Boland (no profile)"
+      }
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "terence-simpson",
+      "william-simpson"
     ],
     "step_parents": [],
     "step_children": [],
@@ -25441,6 +25640,66 @@
     ],
     "siblings": [
       "allan-telfer"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "Donald Bernard Simpson (1946)",
+    "slug": "donald-simpson",
+    "first_name": "Donald",
+    "middle_name": "Bernard",
+    "last_name": "Simpson",
+    "birth_year": 1946,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1946",
+    "death_year_display": "",
+    "display_name": "Donald Bernard Simpson",
+    "title": "Donald Bernard Simpson (b. 1946)",
+    "lifespan": "1946",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Donald Bernard Simpson (b. 1946)\n\n> **Born 5 April 1946 at Nyngan** — a son of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]]. His wedding in 1979 is the occasion of the family photograph reproduced in the book.",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      {
+        "plain_name": "Rebecca Simpson"
+      },
+      {
+        "plain_name": "Nicholas Simpson"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Denise Read (no profile)"
+      }
+    ],
+    "siblings": [
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
     ],
     "step_parents": [],
     "step_children": [],
@@ -26202,6 +26461,72 @@
     "person_photo": null
   },
   {
+    "id": "Phillip John Simpson (1950)",
+    "slug": "phillip-simpson",
+    "first_name": "Phillip",
+    "middle_name": "John",
+    "last_name": "Simpson",
+    "birth_year": 1950,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1950",
+    "death_year_display": "",
+    "display_name": "Phillip John Simpson",
+    "title": "Phillip John Simpson (b. 1950)",
+    "lifespan": "1950",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Phillip John Simpson (b. 1950)\n\n> **Born 11 September 1950** — the youngest of [[Lachlan Alexander Simpson (1901–1988)]]'s and [[Ena Frances Simpson (1910–1998)]]'s children to survive infancy.",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      {
+        "plain_name": "Jacob Simpson"
+      },
+      {
+        "plain_name": "Marcus Simpson"
+      },
+      {
+        "plain_name": "Bart Simpson"
+      },
+      {
+        "plain_name": "Beau Simpson"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Michelle Warren (no profile)"
+      }
+    ],
+    "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
     "id": "Daryll William Telfer (1951)",
     "slug": "daryll-telfer",
     "first_name": "Daryll",
@@ -26840,12 +27165,19 @@
     ],
     "parents": [
       "ena-simpson",
-      "lachlan-simpson"
+      "lachlan-simpson-1901"
     ],
     "children": [],
     "spouses": [],
     "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
       "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "william-simpson",
       {
         "plain_name": "Lachlan"
       },
@@ -27980,6 +28312,78 @@
     "person_photo": null
   },
   {
+    "id": "Ellie Browne",
+    "slug": "ellie-browne",
+    "first_name": "Ellie",
+    "middle_name": null,
+    "last_name": "Browne",
+    "birth_year": null,
+    "death_year": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "?",
+    "death_year_display": "",
+    "display_name": "Ellie Browne",
+    "title": "Ellie Browne (née Simpson)",
+    "lifespan": "?",
+    "generation": 7,
+    "is_living": true,
+    "is_deceased": false,
+    "evidence_level": "unverified",
+    "single_source": true,
+    "provisional_why": null,
+    "body_markdown": "# Ellie Browne (née Simpson)\n\n> A daughter of [[Lachlan Alexander Simpson (1901–1988)]] and [[Ena Frances Simpson (1910–1998)]], who married **Harry Browne**, a policeman, and had six children. In the 1979 photograph she is simply \"Ellie\".",
+    "maiden_name": null,
+    "roles": [],
+    "tags": [
+      "family",
+      "non-telfer"
+    ],
+    "parents": [
+      "ena-simpson",
+      "lachlan-simpson-1901"
+    ],
+    "children": [
+      {
+        "plain_name": "Henry Browne"
+      },
+      {
+        "plain_name": "Terrence Browne"
+      },
+      {
+        "plain_name": "Bernard Browne"
+      },
+      {
+        "plain_name": "Warwick Browne"
+      },
+      {
+        "plain_name": "Jennifer Browne"
+      },
+      {
+        "plain_name": "Kym Browne"
+      }
+    ],
+    "spouses": [
+      {
+        "plain_name": "Harry Browne (no profile)"
+      }
+    ],
+    "siblings": [
+      "donald-simpson",
+      "lachlan-simpson-1935",
+      "margaret-dunn",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
+      "terence-simpson",
+      "william-simpson"
+    ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
     "id": "Gordon William Rylance",
     "slug": "gordon-rylance",
     "first_name": "Gordon",
@@ -28137,7 +28541,8 @@
       "non-telfer"
     ],
     "parents": [
-      "lachlan-simpson"
+      "ena-simpson",
+      "lachlan-simpson-1901"
     ],
     "children": [
       {
@@ -28156,7 +28561,14 @@
       }
     ],
     "siblings": [
+      "donald-simpson",
+      "ellie-browne",
+      "lachlan-simpson-1935",
+      "phillip-simpson",
+      "robin-healey",
+      "ronald-simpson",
       "terence-simpson",
+      "william-simpson",
       {
         "plain_name": "Lachlan Simpson of Gunningbar"
       },

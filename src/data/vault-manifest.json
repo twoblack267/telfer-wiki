@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T11:00:55+10:00",
+  "generated_at": "2026-12-08T12:06:30+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 738,
+  "count": 745,
   "kinds": {
-    "real": 720,
+    "real": 727,
     "redirect": 18,
     "empty": 0
   },
@@ -728,6 +728,11 @@
       "sha256_whole": "88334bb4b4955af02baca41e7a3be42ee86473141187e522c93bc65ab0406527",
       "kind": "real"
     },
+    "Donald Bernard Simpson (b. 1946).md": {
+      "sha256": "f5e6cc016f299bf9a3f0cb6947a8982d4144c5f6ceaef0777e6557bcc97b8e7b",
+      "sha256_whole": "b161931d270a5b8d171a7a72f3fa1754773edeb92d90b99c65d7b7569e0b33f4",
+      "kind": "real"
+    },
     "Donald Jack Hookings (1916\u20131943).md": {
       "sha256": "e03bb70b59da0c97309ec5e5c9e57037a3cec1171d0649ef397c1888cf66a407",
       "sha256_whole": "600071c17bca146ac909dbaa84d1d76950fef40a9a16fe067ff7b57b6aa14470",
@@ -968,6 +973,11 @@
       "sha256_whole": "cfe98938f6904c2ba42034d26424a7afb1e40100c6fe57ee8ff823b649d054ac",
       "kind": "real"
     },
+    "Ellie Browne (n\u00e9e Simpson).md": {
+      "sha256": "49693a6302a17d1df2928ea19e67fac97bdb0d176df321d0ab1b35729d3514d7",
+      "sha256_whole": "9a3663eb491ff190ef942a6937212fdb28e04ed9bdfbd8c7c2dde392c31c63a0",
+      "kind": "real"
+    },
     "Ellie Valentine Smith (1890\u20131925).md": {
       "sha256": "52a82bb99521a3e665dfdf6f67b12463a345b55dd10065f9585b17d0f9f28c33",
       "sha256_whole": "1f0078a78e6ee569c06d913683ddb0b1e41103e69da062116fd7b423ec1a62ee",
@@ -1039,8 +1049,8 @@
       "kind": "real"
     },
     "Ena Frances Simpson (1910\u20131998).md": {
-      "sha256": "023b56cce1facfa8c968901d629c4ab601774fe9c23b353c2a99d658c0976ade",
-      "sha256_whole": "8cd7f21ba06ba90c1266f0eb47b802b60960472aa0b96339f3bd8d500f3feda1",
+      "sha256": "57e8c6b0e85fbbf53c7d46dd0d4027a2d216a8114d5c782bd465843b49107199",
+      "sha256_whole": "80ecd45206781637cba15aa9dbb1c287b52660ec71a9121f03a01fad1413b533",
       "kind": "real"
     },
     "Eric John Telfer (1913\u20131963).md": {
@@ -2269,8 +2279,13 @@
       "kind": "real"
     },
     "Lachlan Alexander Simpson (1901\u20131988).md": {
-      "sha256": "b56747eba65ad58313fd90bbdea0ebbc32a8844fddbdacad103c96434a5f9614",
-      "sha256_whole": "b7681904133233d8951c5201cebcc7e5495b6141a038cfff233e71c0e4af3d28",
+      "sha256": "cfcdfb536bf2540835eb060a48f83a49089c3ac2b0cf52dc3ac768a33d73d5f5",
+      "sha256_whole": "76a8ea707eb7b3c7b057587e0e44f5f04c9bfd82b6403976fc90a11238a6d3fa",
+      "kind": "real"
+    },
+    "Lachlan Allan Simpson (b. 1935).md": {
+      "sha256": "205925d5ec2d23ff2024a1382cc38a7151484b957ac877a6b9bdb39ed51ad8b6",
+      "sha256_whole": "5426d8d4cee6077df4d0e571cf87c04720ea4a53a6b6b42b037b3f5002689c5b",
       "kind": "real"
     },
     "Lance Gordon Hawkins (1966).md": {
@@ -2948,6 +2963,11 @@
       "sha256_whole": "17ee07fd916ea0ba8fb73c155a3567a87e1632082750b1f2ec2f250ded972471",
       "kind": "real"
     },
+    "Phillip John Simpson (b. 1950).md": {
+      "sha256": "63b0d6d46369b5a2ab05cf503cb053612ae843c7bed38f95dd8daa73c3963d59",
+      "sha256_whole": "78ed557a771076a0e9c8e6b6a3fca5c5db61a153437add12f0eb22cd453580a5",
+      "kind": "real"
+    },
     "Phineas Baker (1870\u20131959).md": {
       "sha256": "4891b17945270c2427eb2bfac4c455831f8c171a1acda725a7d6f9fdc658d8e7",
       "sha256_whole": "ac164acdfe689e64898d796ad215b5e5e465bc7f485f8aeaa8ad2b122fc77a34",
@@ -3103,6 +3123,11 @@
       "sha256_whole": "b7bdcef0aae4ffd65f429a743251677946d1e84f034751786715d570f2bc4f0e",
       "kind": "real"
     },
+    "Robin Gillian Healey (b. 1937).md": {
+      "sha256": "5c99055ba9af51198cbaf00b508060926c18d589cc5f1c0c1c91904e7bc713e8",
+      "sha256_whole": "c7072363e19835fed1627d16d3fcfc782dbdea8e43932309200780d79a1acaa1",
+      "kind": "real"
+    },
     "Robyn Telfer.md": {
       "sha256": "bcb8cb7fd1115c485d708f90776a93c69d877fb1c023e1e9502413e7469595a3",
       "sha256_whole": "c6b3501f2e6f12c9d084d51f68fad5b4289a57d8ecb0980575bb28990a30ca96",
@@ -3126,6 +3151,11 @@
     "Roland John Telfer (1882\u20131975).md": {
       "sha256": "a6405a1a0ef7a58ca951ab3840674ee4f62d48d85038d5fca98c71478c74337a",
       "sha256_whole": "c09a6c9e49da8aff84b01ca5932fe7dec8a1bba51342c8de35d039bb7ef1faaf",
+      "kind": "real"
+    },
+    "Ronald Arthur Simpson (b. 1940).md": {
+      "sha256": "a630af5256dfaa4c4f9305aef7614737b900b688b7f24297b0e12b32667598d6",
+      "sha256_whole": "2040db9a34b183408ed474b8326ced809fc464e900a2084cf0996cc1b1f5a16e",
       "kind": "real"
     },
     "Ronald Henry Faller (b. 1971).md": {
@@ -3651,6 +3681,11 @@
     "William John Dillon.md": {
       "sha256": "546d7396b632d57bd165cc00047bc6172785b8c46df384d8f794db3cbce6d410",
       "sha256_whole": "cbf9ff72a5f5552bcd3a0ff84be304b1a604cb5a62c8010966fff461c0dea3c3",
+      "kind": "real"
+    },
+    "William Lachlan Simpson (b. 1934).md": {
+      "sha256": "8d75338950d0a6ec8bc12ff851cda3e6634e4e0d7a059c72d959ace1f89ebbfc",
+      "sha256_whole": "ca91257b880519f2510bd593a9d1f5b443736863ada19acf9917423185f6fbf2",
       "kind": "real"
     },
     "William Telfer (1802\u20131850).md": {
