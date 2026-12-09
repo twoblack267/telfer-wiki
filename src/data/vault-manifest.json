@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T04:04:24+10:00",
+  "generated_at": "2026-12-09T16:33:12+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 745,
+  "count": 747,
   "kinds": {
-    "real": 727,
+    "real": 729,
     "redirect": 18,
     "empty": 0
   },
@@ -598,6 +598,11 @@
       "sha256_whole": "7f67317c55cb1b0c297775d8f9e70a63909caa87240c331ce16731da2a26fd10",
       "kind": "real"
     },
+    "Colin John Burdon (1921\u20131984).md": {
+      "sha256": "b332b2e8d8bc2b53bec65dbb5216dfb047eddc7d60fbbd6d2400f83a451f3d4e",
+      "sha256_whole": "b129c16ed19d82f5a9a43ccd57b183661bf3f6ab59b2747820f010f660ad0f8e",
+      "kind": "real"
+    },
     "Colin Lindsay Beaton (1915\u20131944).md": {
       "sha256": "3d0468e25e876cdcfa72db1cb929dd8a4885c7cf13f95bed01f318dcdae907b7",
       "sha256_whole": "5a5c40cad58319177a7e35f46e4392600da926bc9df42769459275b4a7ce51cf",
@@ -979,8 +984,8 @@
       "kind": "real"
     },
     "Ellie Valentine Smith (1890\u20131925).md": {
-      "sha256": "52a82bb99521a3e665dfdf6f67b12463a345b55dd10065f9585b17d0f9f28c33",
-      "sha256_whole": "1f0078a78e6ee569c06d913683ddb0b1e41103e69da062116fd7b423ec1a62ee",
+      "sha256": "131cbda4ed3d7c5971c1b7e4c9823bf584a771b92e38327eaa0c27751a667120",
+      "sha256_whole": "4df461e0be02e512da9ce88301fdcc4e2aa39cadd8adbb642ae7817e82076ba1",
       "kind": "real"
     },
     "Elma Ellen Martina Pugsley (b. 1923).md": {
@@ -1014,8 +1019,8 @@
       "kind": "real"
     },
     "Emily Amelia Telfer (1913\u20132000).md": {
-      "sha256": "f5b850e0bd7284bc134ec6f4525d149f7a3d833ebfddb2f4d65c3ac2e67abd40",
-      "sha256_whole": "280f2368cb435af369fca19af7532515d526ab4d70d7407065d15de80a1570f7",
+      "sha256": "af41e60a0f0c0348250cfc8e50db0fbb6c3e3134ee4059d4756d4b20410ccf77",
+      "sha256_whole": "44a974fff97f17550083703d617accde8fc10fa785cca0483a62bc46ef376037",
       "kind": "real"
     },
     "Emily Ellen Thorpe.md": {
@@ -1359,13 +1364,18 @@
       "kind": "real"
     },
     "Gwenda Rosemary Barton (b. 1946).md": {
-      "sha256": "d750da851f091ea68066dfd3ab6157ca3fbe0f35b22ca51d9b46038208d63d87",
-      "sha256_whole": "40afba3af6e86c30d19f1d1912b01af26855854ff8a105028d642d30cec6c675",
+      "sha256": "ff998fe0936fb09a290e390b4333381a7a709fc5da8c933703157755be397435",
+      "sha256_whole": "dd7a4724a2e9a2bd00d5e2b2206241e1f49982e91a83d31b6f4f807325df2547",
       "kind": "real"
     },
     "Gwendoline May Hinder (1909\u20132005).md": {
       "sha256": "1788d8f308f616dd63fb996907083b25bbe6262bef32cd55a081bdaf8d164d8a",
       "sha256_whole": "fafb1b48c565088f6903d747248a376128689d86c156ff1a04ed6e9967f7550f",
+      "kind": "real"
+    },
+    "Gwendoline May Telfer (1922\u2013).md": {
+      "sha256": "8cc2dedd39747b0d5ddf862d5c8188e15fda0175b18171d2b522f7bb0f997261",
+      "sha256_whole": "7c98e0543efa11f51b3880170aa0f031d185f8361b44ec385d75fff03903e52e",
       "kind": "real"
     },
     "Gwendoline Victoria (Campbell) Telfer (1910\u20131966).md": {
@@ -1424,8 +1434,8 @@
       "kind": "real"
     },
     "Hazel Rose Telfer (1891\u20131939).md": {
-      "sha256": "d5871b0e19241a3f5eef90fbccf3fd00b0656c2eb99a58dc8409bcd7f03af4a9",
-      "sha256_whole": "4c3f78662e30871f8fa67bb6b2eb281128a6c81fa00729b7121b7a5314d70495",
+      "sha256": "f92d42929940c662f7ff7af5e3ce1c1ba962803718e9f7b3c601bbd564999058",
+      "sha256_whole": "08af6bbb5aca67e047de420006aab0a653075d38ddb2f817228106e413fc12d3",
       "kind": "real"
     },
     "Heather Joy McMurtrie (b. 1949).md": {
@@ -1459,8 +1469,8 @@
       "kind": "real"
     },
     "Herbert Dougal Telfer (1881\u20131976).md": {
-      "sha256": "28f901965f96f5502a4c7c8bbca1c08d898bf6014e0992d2998b171539c92098",
-      "sha256_whole": "5377e600bf7aaad0dddbc94c702b74da5cf068e2896573d413ccd717839878a9",
+      "sha256": "1415a28b29de657181560d3b7f15d57599de9fc056eadace603d371a471655c2",
+      "sha256_whole": "42a535bae136eafe6ac4a3a24f3ef569aa98c29508747119316eb599408e4b11",
       "kind": "real"
     },
     "Horace Lewis Mahar (1888).md": {
@@ -1614,8 +1624,8 @@
       "kind": "real"
     },
     "James Edgerston Telfer (1877\u20131959).md": {
-      "sha256": "0295d992816e707a586c74a6e45fd4073afcd0b24e0b71451c0eb32f7ba570eb",
-      "sha256_whole": "078b9e646a9ef8354423eecc3bc148a1c7a66336f0f73be6bdda229ccab59a76",
+      "sha256": "a00551b9240dfac1ff81d7cac7944956f98614ba59e913eadab115061f7ac7c3",
+      "sha256_whole": "4c3d3bfc334cfd3613c333559be4414b87947b1f79b7c5e0397eebf2115279c0",
       "kind": "real"
     },
     "James Edward Light (b. 1966).md": {
@@ -1864,8 +1874,8 @@
       "kind": "real"
     },
     "Jessie Stella Smith (1920\u20131937).md": {
-      "sha256": "9bfcd73161030559f9b888fef7bad7d162aa394830406abdd6563a441fad7e91",
-      "sha256_whole": "3d8b97da0a6f68cc1c891dfe98527bef10775b1d19d2d501b93249862bdb283c",
+      "sha256": "a8faa21c35df279a6be252d208c77c611e59e600600540c03608c4ecad4ff93f",
+      "sha256_whole": "8fa801bd6c06bb2d2e9510f99ce14d2fdad56c49f5e31505536940eb5624ae07",
       "kind": "real"
     },
     "Joanna Margaret Welch (b. 1993).md": {

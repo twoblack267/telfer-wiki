@@ -3634,6 +3634,16 @@
       "slug": "william-simpson",
       "id": "William Lachlan Simpson (1934)",
       "generation": 7
+    },
+    {
+      "slug": "colin-burdon",
+      "id": "Colin John Burdon (1921)",
+      "generation": 6
+    },
+    {
+      "slug": "gwendoline-telfer",
+      "id": "Gwendoline May Telfer (1922)",
+      "generation": 6
     }
   ],
   "edges": {
@@ -7561,6 +7571,10 @@
       {
         "from": "lachlan-simpson-1901",
         "to": "william-simpson"
+      },
+      {
+        "from": "james-edgerston-telfer-1877",
+        "to": "gwendoline-telfer"
       }
     ],
     "spouseOf": [
@@ -8143,6 +8157,10 @@
       {
         "from": "hannah-jones",
         "to": "john-mahar"
+      },
+      {
+        "from": "colin-burdon",
+        "to": "gwendoline-telfer"
       }
     ],
     "siblingOf": [

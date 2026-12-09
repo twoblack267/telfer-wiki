@@ -1,13 +1,26 @@
 {
-  "checkedAt": "2026-12-08T21:14:10.944Z",
+  "checkedAt": "2026-12-09T06:35:30.437Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
     "before": 727,
-    "after": 727
+    "after": 729
   },
   "crownJewelsChecked": 6,
   "renames": [],
   "failures": [],
-  "warnings": []
+  "warnings": [
+    {
+      "kind": "FIELD_SHRANK",
+      "slug": "emily-amelia-telfer-1913",
+      "name": "Emily Amelia Telfer (1913–2000)",
+      "field": "children",
+      "before": 4,
+      "after": 3,
+      "lost": 1,
+      "lostEntries": [
+        "Joy Barton"
+      ]
+    }
+  ]
 }
