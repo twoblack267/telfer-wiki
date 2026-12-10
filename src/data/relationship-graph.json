@@ -3644,6 +3644,11 @@
       "slug": "gwendoline-telfer",
       "id": "Gwendoline May Telfer (1922)",
       "generation": 6
+    },
+    {
+      "slug": "william-flavel",
+      "id": "William Flavel (1825)",
+      "generation": 4
     }
   ],
   "edges": {
@@ -7575,6 +7580,10 @@
       {
         "from": "james-edgerston-telfer-1877",
         "to": "gwendoline-telfer"
+      },
+      {
+        "from": "joseph-flavel",
+        "to": "william-flavel"
       }
     ],
     "spouseOf": [
@@ -8959,6 +8968,10 @@
       {
         "from": "david-telfer-merrick-2000",
         "to": "mark-telfer-1986"
+      },
+      {
+        "from": "dinah-flavel-1821",
+        "to": "william-flavel"
       },
       {
         "from": "dinah-flavel-paynter-1869",

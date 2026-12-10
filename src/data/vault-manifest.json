@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T03:00:42+10:00",
+  "generated_at": "2026-12-11T04:25:44+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 747,
+  "count": 748,
   "kinds": {
-    "real": 729,
+    "real": 730,
     "redirect": 18,
     "empty": 0
   },
@@ -2075,7 +2075,7 @@
     },
     "Joseph Flavel (1797\u20131840).md": {
       "sha256": "f5c3a08fcc78d769c044937b8a5941955824c039721540fc7b49e872c3dd68ec",
-      "sha256_whole": "d65807e8ff68ff53e5fef9ed2c6b491fe1620e4fa44d54a400b5bf6eb94a106c",
+      "sha256_whole": "cbc3a1937740cff539afa2065956badce7bb11f93bfc37da66c4797482ee831c",
       "kind": "real"
     },
     "Joseph Francis Farrow.md": {
@@ -3641,6 +3641,11 @@
     "William Baker (1853\u20131933).md": {
       "sha256": "4602e176b55489cee21cd7e5a0be3a7875bb3902f8c66975ca297f9957369c54",
       "sha256_whole": "d12c5fa28614cae59e00cba7cc1dabd2a2b4683e20da9a9a5ecfee68301067d5",
+      "kind": "real"
+    },
+    "William Flavel (1825\u20131918).md": {
+      "sha256": "d784d1f050a92e24baa31ec45ec4d4715312e4a44659bc2bfb5b9f2f92493e95",
+      "sha256_whole": "901123a4fe6062a8f89fd0fd173006bd8c486003ec2e472a83af3f5458da55ac",
       "kind": "real"
     },
     "William Francis \"Frank\" Telfer (1885\u20131955).md": {
