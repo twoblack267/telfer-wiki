@@ -162,6 +162,11 @@ function convertObsidianImages(body) {
     if (!m) continue;
     const fullMatch = m[0];
     const wikilink = m[1];
+    // Obsidian embed width: ![[photo.jpg|350]] -> 350. The suffix was being thrown
+    // away entirely, so a requested width never reached the HTML and the image
+    // rendered at natural size in a narrow column (Beaton portrait 445px, 2026-12-11).
+    const widthMatch = /\|(\d{2,4})\s*$/.exec(wikilink.trim());
+    const embedWidth = widthMatch ? parseInt(widthMatch[1], 10) : null;
     const vaultPath = resolveVaultImage(wikilink);
 
     if (!vaultPath) {
@@ -182,7 +187,8 @@ function convertObsidianImages(body) {
       src: publicSrc,
       alt,
       vault_path: vaultPath,
-      filename
+      filename,
+      width: embedWidth
     });
 
     // Remove this line's Obsidian embed so it isn't double-processed if the caption

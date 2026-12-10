@@ -1397,6 +1397,28 @@ function navIsActive(entry: { href: string; match: string }): boolean {
     overflow-wrap: anywhere;
   }
 
+  /* Body photographs (2026-12-11).
+     Museum and portrait scans embed at natural pixel width — the Beaton AWM
+     portrait P06966.001 is 445×654 — and render bare inside
+     `<figure class="my-0">` with no width rule, so a tall scan overflows a
+     narrow bio column. The Obsidian embed width suffix (![[photo.jpg|350]])
+     is parsed by convert-markdown but was never emitted into the HTML, so
+     nothing capped it. Cap here: never wider than the column, never taller
+     than 32rem, never upscaled past the column, and the aspect ratio is
+     preserved by object-fit. */
+  .wiki-content figure:has(> img) {
+    max-width: 26rem;
+  }
+
+  .wiki-content figure > img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    max-height: 32rem;
+    object-fit: contain;
+    border-radius: 0.5rem;
+  }
+
   /* Some body text is not wrapped in <p>/<li> — it sits as a direct child of
      .wiki-content (measured 25 Oct 2026: a raw "Family History/Records/
      Stribling_..." path node holding the page at 518px on a 390px screen).
