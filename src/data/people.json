@@ -55948,6 +55948,12 @@
         ]
       },
       {
+        "type": "Spouse",
+        "names": [
+          "Reginald Arthur Case (m. 1939)"
+        ]
+      },
+      {
         "type": "Siblings",
         "names": [
           "William James Telfer (1902–1955)",
@@ -55959,7 +55965,7 @@
       }
     ],
     "roles": [],
-    "body_markdown": "# Mary Irene Telfer (1910–)\n\n**Born:** 6 September 1910, Mount Gambier, South Australia\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Mary Irene Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Edith Amelia Telfer (1908–1969)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |\n\n## Life Summary\n\nMary Irene Telfer was the fifth child and third daughter of Charles William Telfer and Amelia Curkpatrick James, born at Mount Gambier in the Grey district of South Australia on 6 September 1910. Her birth was registered in the South Australian birth register at Book 849, Page 71. Her mother died in August 1919, when Mary Irene was eight years old. No marriage or death for her has been located in the South Australian registers indexed to date.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 6 Sep 1910 | Born at Mount Gambier, South Australia |\n| 28 Aug 1919 | Death of mother Amelia, aged 41 |\n\n## Sources\n\n- **Genealogy SA — Birth Registrations, Book/Page 849/71** (read from the online index, 11 Nov 2026): TELFER, Mary Irene, b. 06-Sep-1910, Mount Gambier, District Grey; father Charles William TELFER, mother Amelia JAMES",
+    "body_markdown": "# Mary Irene Telfer (1910–)\n\n**Born:** 6 September 1910, Mount Gambier, South Australia\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Mary Irene Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Edith Amelia Telfer (1908–1969)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |\n| Husband | Reginald Arthur Case (married 1939) |\n\n## Life Summary\n\nMary Irene Telfer was the fifth child and third daughter of Charles William Telfer and Amelia Curkpatrick James, born at Mount Gambier in the Grey district of South Australia on 6 September 1910. Her birth was registered in the South Australian birth register at Book 849, Page 71. Her mother died in August 1919, when Mary Irene was eight years old.\n\nShe married **Reginald Arthur Case** on 1 April 1939, at the Deanery, Mount Gambier, in the Grey district. She was 28 and gave her status as spinster; the groom was 24 and a bachelor, son of Arthur William Case. Her father was recorded as Charles William Telfer. The marriage was registered at Book 398, Page 1281. No death for her has been located in the South Australian registers indexed to date, so she remains treated as living under the wiki rules.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 6 Sep 1910 | Born at Mount Gambier, South Australia |\n| 28 Aug 1919 | Death of mother Amelia, aged 41 |\n| 1 Apr 1939 | Married Reginald Arthur Case at the Deanery, Mount Gambier |\n\n## Sources\n\n- **Genealogy SA — Birth Registrations, Book/Page 849/71** (read from the online index, 11 Nov 2026): TELFER, Mary Irene, b. 06-Sep-1910, Mount Gambier, District Grey; father Charles William TELFER, mother Amelia JAMES\n- **Genealogy SA — Marriage Registrations, Book/Page 398/1281** (read from the online index under member login, 11 Dec 2026): CASE, Reginald Arthur (24, single, father Arthur William CASE) married TELFER, Mary Irene (28, single, father Charles William TELFER), 01-Apr-1939, Deanery Mt. Gambier, District Grey",
     "body_stripped": "**Born:** 6 September 1910, Mount Gambier, South Australia\n**Father:** Charles Telfer (1875–1954)\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n\n## Family\n\n Relation  Name \n\n Self  Mary Irene Telfer \n Father  Charles Telfer (1875–1954) \n Mother  Amelia Curkpatrick (James) Telfer (1878–1919) \n Brother  William James Telfer (1902–1955) \n Brother  Charles Roy Telfer (1904–1956) \n Sister  Ruby Martha Telfer (1906–1998) \n Sister  Edith Amelia Telfer (1908–1969) \n Brother  Eric John Telfer",
     "parents": [
       "charles-telfer-1875",
@@ -55973,13 +55979,15 @@
       "ruby-telfer",
       "william-telfer"
     ],
-    "spouses": [],
+    "spouses": [
+      "Reginald Arthur Case (m. 1939)"
+    ],
     "step_parents": [],
     "step_children": [],
     "is_living": true,
     "is_deceased": false,
-    "evidence_level": null,
-    "single_source": false,
+    "evidence_level": "verified",
+    "single_source": true,
     "provisional_why": null,
     "lifespan": "1910",
     "related_trees": [

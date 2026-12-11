@@ -19680,10 +19680,10 @@
     "generation": 6,
     "is_living": true,
     "is_deceased": false,
-    "evidence_level": null,
-    "single_source": false,
+    "evidence_level": "verified",
+    "single_source": true,
     "provisional_why": null,
-    "body_markdown": "# Mary Irene Telfer (1910–)\n\n**Born:** 6 September 1910, Mount Gambier, South Australia\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Mary Irene Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Edith Amelia Telfer (1908–1969)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |",
+    "body_markdown": "# Mary Irene Telfer (1910–)\n\n**Born:** 6 September 1910, Mount Gambier, South Australia\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Mary Irene Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Edith Amelia Telfer (1908–1969)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |\n| Husband | Reginald Arthur Case (married 1939) |",
     "maiden_name": null,
     "roles": [],
     "tags": [
@@ -19699,7 +19699,11 @@
       }
     ],
     "children": [],
-    "spouses": [],
+    "spouses": [
+      {
+        "plain_name": "Reginald Arthur Case (m. 1939) (no profile)"
+      }
+    ],
     "siblings": [
       "charles-telfer",
       "edith-telfer",
