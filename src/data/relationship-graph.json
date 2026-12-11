@@ -3507,7 +3507,7 @@
     },
     {
       "slug": "mary-jane-liebich",
-      "id": "Mary Jane Jane Liebich (1837)",
+      "id": "Mary Jane Liebich (1837)",
       "generation": 5
     },
     {
@@ -5588,6 +5588,10 @@
       {
         "from": "william-francis-telfer-1885",
         "to": "ruth-carson"
+      },
+      {
+        "from": "mary-jane-liebich",
+        "to": "ellen-liebich"
       },
       {
         "from": "reginald-masters-telfer-1922",

@@ -4969,18 +4969,18 @@
     "person_photo": null
   },
   {
-    "id": "Mary Jane Jane Liebich (1837)",
+    "id": "Mary Jane Liebich (1837)",
     "slug": "mary-jane-liebich",
-    "first_name": "Mary Jane",
+    "first_name": "Mary",
     "middle_name": "Jane",
     "last_name": "Liebich",
     "birth_year": 1837,
     "death_year": 1913,
     "birth_date": null,
-    "death_date": null,
+    "death_date": "16 July 1913",
     "birth_year_display": "1837",
     "death_year_display": "1913",
-    "display_name": "Mary Jane Jane Liebich",
+    "display_name": "Mary Jane Liebich",
     "title": "Mary Jane Liebich (née Orr)",
     "lifespan": "1837 – 1913",
     "generation": 5,
@@ -5003,6 +5003,7 @@
     "parents": [],
     "children": [
       "elizabeth-liebich-1859",
+      "ellen-liebich",
       {
         "plain_name": "Agnes Leopold"
       },
@@ -8628,6 +8629,7 @@
       "non-telfer"
     ],
     "parents": [
+      "mary-jane-liebich",
       {
         "plain_name": "Gustav Johann Liebich (~1835–1895)"
       }
