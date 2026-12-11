@@ -546,12 +546,27 @@ const yearText = !unknownSpan
 // the year on 12 pages. What we actually need to know is "does the name already show this
 // year?", so test the year TEXT: if the partial span names a year the name already prints,
 // the name has years.
-const nameHasYears = Boolean(yearText) && (
-  person.display_name.includes(`(${yearText})`) ||
-  (partialSpan
-    ? person.display_name.includes(partialSpan.replace(/^b\.\s*|^d\.\s*/, ""))
-    : false)
-);
+// DASH STYLE IS NOT STABLE (card tw-2026-12-11-002, was tw-2026-10-31-001). Records carry
+// BOTH "1728–1816" (tight en dash) and "1741 – 1819" (spaced en dash), sometimes a hyphen.
+// A plain includes(`(${yearText})`) therefore missed every spaced-to-tight mismatch and the
+// lifespan printed twice on live pages: "Adam Murray (1728–1816) (1728 – 1816). Born: …".
+// Normalise BOTH sides to digits before comparing — punctuation must never decide whether
+// a fact is duplicated.
+const yearDigits = (s) => String(s || "").replace(/[^0-9]/g, "");
+const nameHasYears = Boolean(yearText) && (() => {
+  const want = yearDigits(yearText);
+  if (!want) return false;
+  // Every "…" block in the name, reduced to digits, is compared as a whole.
+  const blocks = Array.from(String(person.display_name || "").matchAll(/\(([^)]*)\)/g), (m) => yearDigits(m[1]));
+  if (blocks.includes(want)) return true;
+  // Partial spans ("b. 1850" / "d. 1850") only assert ONE year: accept a name block that
+  // carries that same year whenever the partial span is what produced yearText.
+  if (partialSpan) {
+    const one = yearDigits(partialSpan);
+    return one.length === 4 && blocks.some((b) => b === one);
+  }
+  return false;
+})();
 
 // Template form — kept as the FALLBACK for profiles with no prose, and with the
 // unknown-date placeholder suppressed so it never prints "(? – ?)".
@@ -792,7 +807,13 @@ const factDescription = clampDescription(
       // Only take this path when a real place survives; otherwise keep the full fact.
       if (rest.length >= 18) cleaned = rest;
     }
-    return `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${cleaned}.`;
+    // DO NOT TERMINATE A SENTENCE THAT ALREADY TERMINATES ITSELF. The fact line is lifted
+    // from the profile, and a profile line usually ends in its own full stop ("Born: 20
+    // December 1878 in Millicent, South Australia."). Blindly appending `${cleaned}.` shipped
+    // "South Australia.." as the Google snippet on robert-campbell and nita-mutton (card
+    // tw-2026-12-11-002, round 2). Add a stop only when the text does not already end in one.
+    const terminated = /[.!?…]$/.test(cleaned) ? cleaned : `${cleaned}.`;
+    return `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${terminated}`;
   })()
 );
 
@@ -1369,7 +1390,16 @@ const decodeEntities = (t) => String(t || "")
 // the guard has to sit HERE as well, or the page falls through to a template that
 // appends whatever it is handed. Reject a lead that opens with a dangling "Child of"/
 // "Spouse of"/"Parent of" or carries vault bookkeeping anywhere.
+// A DISAMBIGUATION NOTICE IS NOT A BIOGRAPHY. "Hugh Kelly Parker (1896–1959) is NOT a
+// sibling of William Henry Parker." exists to stop a wrong merge — it belongs on the page,
+// but as a meta description it repeats the name, the lifespan and says nothing about the
+// life. Refuse it as the lead so the structured-fact template describes the person instead
+// (card tw-2026-12-11-002).
+const leadIsDisambiguation = !leadSentence
+  || /\b(?:is|was)\s+NOT\s+(?:a|the)\s+(?:sibling|brother|sister|son|daughter|child|father|mother|same)\b/i.test(leadSentence)
+  || /\bnot\s+(?:to\s+be\s+)?confused\s+with\b/i.test(leadSentence);
 const leadIsAStub = !leadSentence
+  || leadIsDisambiguation
   || /^(?:Child|Spouse|Parent|Sibling|Son|Daughter|Father|Mother)\s+of\s*(?:[—–-]|$)/i.test(leadSentence.replace(/^[^A-Za-z]+/, ""))
   || /\b(?:vault (?:profile|file)|flagged unverified|confirmed here from the printed page|not printed in the tree)\b/i.test(leadSentence);
 // A RELATIONSHIP LABEL IS NOT A SENTENCE ABOUT A LIFE. When the body's first prose block is
@@ -1388,9 +1418,34 @@ const leadIsBareNameWithDates = !leadSentence
 // factDescription() produced a whole sentence from a real "**Born:**" line, prefer it — the
 // structured fact is the honest summary, and the prose lead only fills in when there isn't one.
 const preferFact = Boolean(factDescription) && factDescription.length >= 40;
+// A LEAD THAT ALREADY NAMES THE PERSON MUST NOT BE NAMED AGAIN (card tw-2026-12-11-002).
+// "Hugh Kelly Parker (1896 – 1959). Hugh Kelly Parker (1896–1959) is NOT a sibling of …"
+// printed the lifespan twice in one <meta>: the template prefixed the name, and the lead
+// sentence then opened with it too. Strip a leading repeat of the person's own name —
+// bare, or with the years attached — before stitching the description.
+const stripLeadingSelfName = (text, name) => {
+  const t = String(text || "").trim();
+  const n = String(name || "").trim();
+  if (!n || !t) return t;
+  const esc = n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // Name, optionally followed by a parenthesised lifespan. A LEADING VERB must survive:
+  // stripping "… is NOT a sibling of X" down to "is NOT a sibling of X" leaves a fragment
+  // that opens lowercase on a stranded verb. Match the name only up to the point where the
+  // sentence's own subject begins, then re-capitalise whatever is left.
+  const re = new RegExp(`^\\s*${esc}\\s*(?:\\([^)]{0,24}\\))?\\s*[,:]?\\s*`, "i");
+  let out = t.replace(re, "").trim();
+  // "is / was / died / born …" — the lead's real predicate; put the name back in front so
+  // the sentence reads as English rather than as a sentence missing its subject.
+  if (/^(?:is|was|were|died|was born|were born|married|emigrated|settled|lived|had)\b/i.test(out)) {
+    return t;
+  }
+  // Never return an empty string: if the lead was ONLY the name, keep the original.
+  if (out.length && /^[a-z]/.test(out)) out = out[0].toUpperCase() + out.slice(1);
+  return out.trim().length >= 15 ? out.trim() : t;
+};
 const rawSeoDescription = leadSentence && !preferFact && !leadIsAStub && !leadIsBareNameWithDates && decodeEntities(leadSentence).length >= 40
   ? clampDescription(decodeEntities(
-      `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${stripVaultMarks(leadSentence)}`
+      `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${stripVaultMarks(stripLeadingSelfName(leadSentence, person.display_name))}`
     ))
   : // A bare "Name — Telfer family history. 6th generation Telfer." says nothing a searcher
     // cannot already see in the title. If the profile states a date or a place, prefer that

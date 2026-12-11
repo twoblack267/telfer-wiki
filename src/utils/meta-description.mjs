@@ -67,6 +67,11 @@ export function decodeDescriptionEntities(text) {
 function closeShort(text, max = META_DESCRIPTION_MAX) {
   const t = String(text == null ? "" : text).trim();
   if (!t) return t;
+  // A DESCRIPTION ALREADY ENDING IN A STOP IS CLOSED — EVEN IF THAT STOP IS A DOUBLE.
+  // The test used to allow one trailing period only, so "South Australia." (a place name
+  // whose own stop the fact line carries) fell through to the append branch and shipped
+  // "South Australia.." — a stray double stop in a meta description (card tw-2026-12-11-002
+  // round 2). A run of stops is already terminated; never add another.
   if (/[.!?…\)\]]$/.test(t)) return t;
   if (t.length + 1 <= max) return `${t}.`;
   // No room for the stop: trim to fit, then close.
