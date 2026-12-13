@@ -92,6 +92,10 @@ function resolveVaultImage(wikilink) {
     path.join(VAULT_BASE, clean),
     path.join(VAULT_BASE, 'Family History', '_assets', path.basename(clean)),
     path.join(VAULT_BASE, 'Family History', 'People', 'Photos', path.basename(clean)),
+    // Documents/Images: document scans filed by provenance (AAF A.119 statements,
+    // 2026-12-13). Without this, embeds resolve to null and the photo silently
+    // never renders — check-rendered-photos then blocks the build.
+    path.join(VAULT_BASE, 'Family History', 'Documents', 'Images', path.basename(clean)),
   ];
 
   for (const c of candidates) {
