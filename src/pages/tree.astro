@@ -58,7 +58,7 @@ const selectedSlug = undefined; // Will be set via client-side JS from hash
     <p class="text-xs sm:text-sm text-[var(--color-ink-light)] leading-relaxed max-w-2xl">
       This view starts at <strong>Francis Charles Telfer (1875–1954)</strong>, the first Telfer born in
       South Australia with living descendants — the earlier generations are on the
-      <a href="/people/full-tree/" class="text-[var(--color-link)] underline">full tree</a>.
+      <a href={`${import.meta.env.BASE_URL}people/full-tree/`} class="text-[var(--color-link)] underline">full tree</a>.
       Click a name to see their details and descendants. Search anyone in the sidebar.
     </p>
     {/* THE NAMING RULE, ON THE PAGE THAT NEEDS IT (Mark, 4 Nov 2026).
