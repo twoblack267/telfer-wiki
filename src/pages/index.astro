@@ -29,8 +29,11 @@ const years = validPeople.map((p) => p.birth_year as number);
 const minYear = years.length > 0 ? Math.min(...years) : 1731;
 const maxYear = years.length > 0 ? Math.max(...years, new Date().getFullYear()) : new Date().getFullYear();
 
-// Count generations from John Telfer (of Castleton) (~1731) to the kids (2008+)
-// 9 generations: John→James→Francis→John→Francis Charles→Murray→Timothy→Mark→Mitchell/Levi/Zabella
+// Ten generations, counted from the data (field `generation` in people.public.json), never
+// from elapsed years. The earliest birth in the file is Elspeth Young, 1722 — a spouse, not
+// the head of the line; the head is John of Castleton, b. 1731. The direct chain runs
+// John→James→Francis→John→Francis Charles→Murray→Timothy→Mark→Mitchell/Levi/Zabella, with
+// David Mark Kenneth Telfer-Merrick (b. 2000) the one record at generation 10.
 const generationRanges = [
   // Data-derived, not hand-picked: min/max birth year per generation in
   // people.public.json (generation 99 = unplaced, excluded). Each band runs to
