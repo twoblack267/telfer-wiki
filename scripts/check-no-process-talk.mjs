@@ -40,6 +40,28 @@ const PATTERNS = [
   [/\bnot one page read twice\b/i,             'not one page read twice'],
   [/\b(I|we) (read|checked|verified) (it|this) (twice|myself)\b/i, 'I read it myself'],
   [/\btwo independent (printed )?books,? not\b/i, 'two books not one'],
+  // Access, cost and editing: what it took to get or fix the record is not the ancestor's life.
+  [/\b(paid|paywalled|free) (transcription|download|access)s?\b/i, 'paid-access receipt'],
+  [/\b(member|subscriber) (rate|price|fee)\b/i,  'member rate'],
+  [/\bwhile logged in\b/i,                     'while logged in'],
+  [/\bcorrected here\b/i,                      'corrected here'],
+  [/\bthis (file|note|page) (was|is) (a )?(mis-?named|renamed|moved|duplicate)\b/i, 'note self-reference'],
+  // Tool names and reading mechanics: the reader cares what the book says, not how it was read.
+  [/\bvision[_ ]analy[sz]e\b/i,               'vision tool name'],
+  [/\bextract(?:ed)? via\b/i,                 'extract via'],
+  [/\b(?:extract(?:ed)?|transcrib(?:ed|ption)) (?:via|using|with|by) (?:OCR|vision|AI|model)/i, 'method credit'],
+  [/\bspine facts?\b/i,                       'spine facts'],
+  // Biography clichés: a summary sentence that could sit on any stranger's page.
+  [/\bthe (?:defining|binding|guiding|central) thread of (?:his|her|their) life\b/i, 'defining thread'],
+  [/\ba man of the land\b/i,                  'man of the land'],
+  [/\bpillar of (?:the|his|her|their) (?:local )?community\b/i, 'pillar of the community'],
+  [/\bbrought stability to the household\b/i,  'invented comfort'],
+  [/\brespected local (?:identity|figure)\b/i, 'respected local identity'],
+  [/\bestablished the [A-Z][a-z]+ name\b/i,    'established the name'],
+  // House voice: the site speaks as a person, not a brochure.
+  [/\bthis is a living family history\b/i,    'brochure line'],
+  [/\bblood of the same root\b/i,             'brochure line'],
+  [/\bbuilt for the living\b/i,               'brochure line'],
 ];
 
 // Working papers: method talk is the subject, not a leak.
@@ -58,21 +80,35 @@ if (!existsSync(root)) {
   process.exit(0);
 }
 
-const files = execSync(`find "${root}" -name '*.md'`, { encoding: 'utf8' })
-  .trim().split('\n').filter(Boolean);
+// A file argument is how the self-test exercises the gate on a scratch file.
+// Without it the gate scans the vault, which is the real job.
+const argFiles = process.argv.slice(2);
+const files = argFiles.length
+  ? argFiles
+  : execSync(`find "${root}" -name '*.md'`, { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
 
 const violations = [];
 
 for (const file of files) {
-  const rel = file.slice(root.length + 1);
+  const rel = file.startsWith(root) ? file.slice(root.length + 1) : file;
   if (EXEMPT.some(e => rel.includes(e))) continue;
   if (EXEMPT_DIRS.some(d => rel.startsWith(d + '/'))) continue;
 
   const lines = readFileSync(file, 'utf8').split('\n');
   let inFrontmatter = false;
+  let inComment = false; // HTML comments are build notes, never rendered prose
   lines.forEach((line, i) => {
     if (i === 0 && line.trim() === '---') { inFrontmatter = true; return; }
     else if (inFrontmatter && line.trim() === '---') { inFrontmatter = false; return; }
+
+    // Track <!-- ... --> spans, including single-line and multi-line comments.
+    const opens = (line.match(/<!--/g) || []).length;
+    const closes = (line.match(/-->/g) || []).length;
+    const startsInComment = inComment;
+    if (opens > closes && !inComment) inComment = true;
+    else if (closes > opens && inComment) inComment = false;
+    // A line wholly inside a comment (or opening one) is invisible to readers.
+    if (startsInComment || (opens > 0 && line.trim().startsWith('<!--'))) return;
 
     for (const [re, label] of PATTERNS) {
       if (!re.test(line)) continue;
@@ -91,4 +127,5 @@ if (violations.length) {
   process.exit(1);
 }
 
-console.log(`✅ no-process-talk: ${files.length} person notes clean — frontmatter included.`);
+const how = argFiles.length ? 'file(s) checked in self-test mode' : 'person notes clean';
+console.log(`✅ no-process-talk: ${files.length} ${how} — frontmatter included.`);

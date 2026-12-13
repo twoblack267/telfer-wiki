@@ -103,9 +103,13 @@ function getAllChildren(person: PersonData) {
     .filter((c) => c)
     .sort((a, b) => (a.birth_year || 9999) - (b.birth_year || 9999));
 
+  // The root person's public slug is francis-telfer-1875 (there is no
+  // francis-charles-telfer slug), so match the years too — otherwise the
+  // Charles & Sons branch list never applies and only wiki children render.
   const isFrancis =
+    person.slug === "francis-telfer-1875" ||
     person.slug === "francis-charles-telfer" ||
-    person.display_name === "Francis Charles Telfer";
+    (person.display_name === "Francis Charles Telfer" && person.birth_year === 1875);
 
   if (isFrancis) {
     // KNOWN_CHILDREN is the authoritative list of Francis's children (sons +
@@ -341,7 +345,8 @@ ${indent}</details>`;
 }
 
 // Generate tree from Francis Charles Telfer (Charles & Sons)
-const FRANCIS_ID = "Francis Charles Telfer (1875–1954)";
+// findPerson matches id, display_name or slug; the data id reads "Francis Charles Telfer (1875)".
+const FRANCIS_ID = "Francis Charles Telfer (1875)";
 const francis = findPerson(FRANCIS_ID);
 const treeHtml = francis ? renderSurnameTree(francis) : "<p>Francis Charles Telfer not found</p>";
 ---

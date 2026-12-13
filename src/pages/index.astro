@@ -32,15 +32,20 @@ const maxYear = years.length > 0 ? Math.max(...years, new Date().getFullYear()) 
 // Count generations from John Telfer (of Castleton) (~1731) to the kids (2008+)
 // 9 generations: John→James→Francis→John→Francis Charles→Murray→Timothy→Mark→Mitchell/Levi/Zabella
 const generationRanges = [
-  { label: "1st Gen", range: "1731–1761", from: 1731, to: 1761 },
-  { label: "2nd Gen", range: "1761–1809", from: 1762, to: 1809 },
-  { label: "3rd Gen", range: "1809–1846", from: 1809, to: 1846 },
-  { label: "4th Gen", range: "1847–1874", from: 1847, to: 1874 },
-  { label: "5th Gen", range: "1875–1923", from: 1875, to: 1923 },
-  { label: "6th Gen", range: "1924–1958", from: 1924, to: 1958 },
-  { label: "7th Gen", range: "1959–1985", from: 1959, to: 1985 },
-  { label: "8th Gen", range: "1986–2007", from: 1986, to: 2007 },
-  { label: "9th Gen", range: "2008–", from: 2008, to: new Date().getFullYear() },
+  // Data-derived, not hand-picked: min/max birth year per generation in
+  // people.public.json (generation 99 = unplaced, excluded). Each band runs to
+  // one year before the next band starts, so no year appears twice and none is
+  // missing. Every person has a birth year except the newest generation.
+  { label: "1st Gen", range: "1722–1749", from: 1722, to: 1749 },
+  { label: "2nd Gen", range: "1750–1775", from: 1750, to: 1775 },
+  { label: "3rd Gen", range: "1776–1808", from: 1776, to: 1808 },
+  { label: "4th Gen", range: "1809–1835", from: 1809, to: 1835 },
+  { label: "5th Gen", range: "1836–1855", from: 1836, to: 1855 },
+  { label: "6th Gen", range: "1856–1895", from: 1856, to: 1895 },
+  { label: "7th Gen", range: "1896–1925", from: 1896, to: 1925 },
+  { label: "8th Gen", range: "1926–1955", from: 1926, to: 1955 },
+  { label: "9th Gen", range: "1956–1999", from: 1956, to: 1999 },
+  { label: "10th Gen", range: "2000–", from: 2000, to: new Date().getFullYear() },
 ];
 
 // Pre-compute generation members
@@ -85,7 +90,7 @@ const homeSchema = {
   alternateName: "Telfer Family Wiki",
   url: "https://telferwiki.com/",
   description:
-    "A digital family history archive tracing nine generations of Telfers from Scotland to South Australia.",
+    "A digital family history archive tracing ten generations of Telfers from Scotland to South Australia.",
   inLanguage: "en-AU",
   potentialAction: {
     "@type": "SearchAction",
@@ -147,13 +152,12 @@ const homeCollectionSchema = {
       <!-- What we are -->
       <div class="max-w-xl mx-auto mt-4 px-2 text-left">
         <p class="text-sm sm:text-base text-[var(--color-ink-light)] font-serif italic leading-relaxed">
-          This is a living family history. <strong>Nine generations</strong> of Telfers — shepherds and farmers,
-          miners and merchants — traced from the hills of Roxburghshire, Scotland (~1715) through the copper
-          boom of South Australia, across the Eyre Peninsula, and into the present day.
+          This is our family history, and I'm still adding to it. <strong>Ten generations</strong> of Telfers —
+          shepherds and farmers, miners and merchants — traced from the hills of Roxburghshire, Scotland (from 1731)
+          through the copper boom of South Australia, across the Eyre Peninsula, and into the present day.
         </p>
         <p class="text-sm sm:text-base text-[var(--color-ink-light)] font-serif italic leading-relaxed mt-2">
-          Every person here is blood of the same root. Every page tells a piece of the story.
-          This is <strong>our</strong> family's record — built for the living, remembering the gone.
+          Every page follows one source at a time, and every claim says where it came from.
         </p>
       </div>
 

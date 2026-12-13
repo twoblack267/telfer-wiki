@@ -22,7 +22,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 const currentPath = Astro.url.pathname;
 const canonicalUrl = canonicalPath ? `https://telferwiki.com${canonicalPath}` : Astro.url.origin + Astro.url.pathname;
-const defaultDescription = clampDescription("The Telfer Family Wiki — a digital family history archive tracing nine generations of Telfers from Scotland to South Australia. A living record of the family line from John Telfer of Castleton to the present day.");
+const defaultDescription = clampDescription("The Telfer Family Wiki — a digital family history archive tracing ten generations of Telfers from Scotland to South Australia. A living record of the family line from John Telfer of Castleton to the present day.");
 // Decode entities HERE, in the layout, because this is the exact point the value becomes
 // HTML: Astro escapes whatever string it is given, so a description that already contains
 // a real '"' would be re-encoded to &#34; and Google shows the escape instead of the quote.
@@ -708,7 +708,7 @@ function navIsActive(entry: { href: string; match: string }): boolean {
           &ldquo;Train up a child in the way he should go, and when he is old he will not depart from it.&rdquo;
           <footer class="mt-2 not-italic font-bold text-xs tracking-widest uppercase text-[var(--color-heading)]">Proverbs 22:6</footer>
         </blockquote>
-        <p class="font-serif italic mt-4">Telfer Wiki — a living family history archive. From the Scottish lowlands to the South Australian plains.</p>
+        <p class="font-serif italic mt-4">The Telfer family, from the Scottish lowlands to the South Australian plains.</p>
         <p class="mt-1">
           {/* Name count fixed 2026-11-05. Mark: "I had my name twice in the main
               page". It was actually three times within one footer paragraph —

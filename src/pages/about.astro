@@ -17,7 +17,14 @@ const noYearCount = people.filter(p => !p.birth_year && !p.death_year).length;
 const birthYears = people.filter(p => p.birth_year).map(p => p.birth_year as number);
 const earliest = Math.min(...birthYears) || 1731;
 const latestYear = new Date().getFullYear();
-const generations = Math.round((latestYear - earliest) / 30) + 1;
+// Counted, not calculated. The old rule was round((latestYear - earliest) / 30) + 1,
+// which measures elapsed time rather than people: it reached 11 because the earliest
+// birth in the data is a spouse's (Elspeth Young, 1722), not the first generation.
+// Read the generation field instead. Every person from generation 1 to 9 is on the
+// direct Scottish-to-Australian line; generation 10 is one great-grandchild
+// (David Mark Kenneth Telfer-Merrick, 2000). So ten generations of people, which is
+// also what the site now says everywhere.
+const generations = Math.max(...people.map(p => (p.generation as number) || 0).filter(g => g > 0 && g < 99));
 
 // Count surnames represented
 const surnames = new Set<string>();
