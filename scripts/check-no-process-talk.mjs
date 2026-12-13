@@ -1,0 +1,92 @@
+#!/usr/bin/env node
+/**
+ * check-no-process-talk.mjs — pages describe ancestors, not how the site was made.
+ *
+ * Why this exists: a site-wide sweep cleaned 171 notes of phrases like "rendered
+ * at 300 dpi", "vision model", "emailed as a PDF attachment" and "one source, not
+ * two". One survivor was found afterwards in a person note's FRONTMATTER —
+ * "Two independent printed books, not one page read twice" — because the sweep
+ * used subagents that were deliberately barred from frontmatter. It never
+ * rendered, so no rendered-page check would ever have caught it, and the only
+ * thing that found it was Mark asking whether the work had actually been looked at.
+ *
+ * A gate means the next one fails the build instead of reaching a reader.
+ *
+ * Scope: the WHOLE vault note — frontmatter included, which is the point. This
+ * reads the vault, not dist/, so metadata that never renders is still checked.
+ * Exempt: the working-paper notes, where method talk is the subject matter.
+ */
+import { readFileSync, existsSync } from 'node:fs';
+import { execSync } from 'node:child_process';
+import { join } from 'node:path';
+
+const VAULT = process.env.TELFER_VAULT_ROOT || '/Users/marktelfer/ObsidianVault';
+const PEOPLE_DIR = 'Family History/People';
+
+// Method talk: how a page was produced, read or compared. Not ancestor content.
+const PATTERNS = [
+  [/\brendered at \d+\s?dpi\b/i,                'rendered at N dpi'],
+  [/\bvision model\b/i,                        'vision model'],
+  [/\bWeVisDoc\b/i,                            'WeVisDoc'],
+  [/\bindependent engines?\b/i,                'independent engines'],
+  [/\bOCR (text layer|pass|engine)\b/i,        'OCR mechanics'],
+  [/\bcourtesy of\b/i,                         'courtesy of'],
+  [/\bwith thanks\b/i,                         'with thanks'],
+  [/\bemailed\b/i,                             'emailed'],
+  [/\bemail attachment\b/i,                    'email attachment'],
+  [/\bone source, not two\b/i,                 'one source, not two'],
+  [/\bcopy of copies\b/i,                      'copy of copies'],
+  [/\bread twice\b/i,                          'read twice'],
+  [/\bnot one page read twice\b/i,             'not one page read twice'],
+  [/\b(I|we) (read|checked|verified) (it|this) (twice|myself)\b/i, 'I read it myself'],
+  [/\btwo independent (printed )?books,? not\b/i, 'two books not one'],
+];
+
+// Working papers: method talk is the subject, not a leak.
+const EXEMPT = [
+  'How We Work (Telfer Wiki Rules)',
+  'Corrections Log',
+];
+const EXEMPT_DIRS = ['Leads'];
+
+const root = join(VAULT, PEOPLE_DIR);
+if (!existsSync(root)) {
+  console.error(`❌ no-process-talk: vault people directory not found at ${root}`);
+  console.error('   Set TELFER_VAULT_ROOT if the vault has moved. Refusing to pass blind.');
+  process.exit(1);
+}
+
+const files = execSync(`find "${root}" -name '*.md'`, { encoding: 'utf8' })
+  .trim().split('\n').filter(Boolean);
+
+const violations = [];
+
+for (const file of files) {
+  const rel = file.slice(root.length + 1);
+  if (EXEMPT.some(e => rel.includes(e))) continue;
+  if (EXEMPT_DIRS.some(d => rel.startsWith(d + '/'))) continue;
+
+  const lines = readFileSync(file, 'utf8').split('\n');
+  let inFrontmatter = false;
+  lines.forEach((line, i) => {
+    if (i === 0 && line.trim() === '---') { inFrontmatter = true; return; }
+    else if (inFrontmatter && line.trim() === '---') { inFrontmatter = false; return; }
+
+    for (const [re, label] of PATTERNS) {
+      if (!re.test(line)) continue;
+      const where = inFrontmatter ? 'frontmatter' : 'body';
+      violations.push(`${rel}:${i + 1} [${where}] ${label} — ${line.trim().slice(0, 90)}`);
+      break;
+    }
+  });
+}
+
+if (violations.length) {
+  console.error('\n❌ Process talk in family notes — the page is about the ancestor, not the method:\n');
+  violations.forEach(v => console.error('   ' + v));
+  console.error(`\n   ${violations.length} violation(s). Say where a record came from, not how it was read.`);
+  console.error('   Frontmatter counts: it is metadata a reader never sees, but it is still ours to keep clean.');
+  process.exit(1);
+}
+
+console.log(`✅ no-process-talk: ${files.length} person notes clean — frontmatter included.`);
