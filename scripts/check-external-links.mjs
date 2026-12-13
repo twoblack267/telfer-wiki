@@ -78,6 +78,7 @@ const BOT_WALL_HOSTS = [
 /** Pull every outbound http(s) href/src out of the built HTML. */
 function collectOutbound() {
   const pages = new Map(); // url -> Set(page rel path)
+  const declared = new Map(); // url -> [visible text windows]
 
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -115,6 +116,16 @@ function collectOutbound() {
         if (SKIP_HOSTS.has(host) || SKIP_HOSTS.has("www." + host)) continue;
         if (!pages.has(u)) pages.set(u, new Set());
         pages.get(u).add(rel);
+        // Remember the visible text around this citation on each page, so a link
+        // the page itself DECLARES dead can be told apart from one it still
+        // promises. Without this, an honest "this link no longer resolves"
+        // annotation reads as a defect and the checker becomes noise.
+        const win = html.slice(Math.max(0, m.index - 400), m.index + 400)
+          .replace(/<[^>]*>/g, " ")
+          .replace(/\s+/g, " ")
+          .toLowerCase();
+        if (!declared.has(u)) declared.set(u, []);
+        declared.get(u).push(win);
       }
     }
   }
@@ -124,7 +135,28 @@ function collectOutbound() {
     process.exit(2);
   }
   walk(DIST);
-  return pages;
+  return { pages, declared };
+}
+
+/**
+ * True when the citing page's own prose says the target is gone. A dead-link
+ * annotation is not a defect — it is the honesty the rules demand. Only phrases
+ * that state the link NO LONGER works count; a page that merely mentions 404
+ * while still offering the link goes on the dead list.
+ */
+const DECLARED_DEAD = [
+  "no longer resolves",
+  "no longer works",
+  "link is dead",
+  "this link is dead",
+  "returns 404",
+  "now returns 404",
+  "has moved",
+  "dead link",
+];
+function isDeclaredDead(urls) {
+  const wins = urls || [];
+  return wins.some((w) => DECLARED_DEAD.some((p) => w.includes(p)));
 }
 
 function isBotWall(url) {
@@ -173,13 +205,14 @@ function probe(url) {
 }
 
 async function main() {
-  const outbound = collectOutbound();
+  const { pages: outbound, declared } = collectOutbound();
   const all = [...outbound.keys()];
   console.log(`🔗 Outbound links found: ${all.length} across the built site`);
 
   const target = LIMIT ? all.slice(0, LIMIT) : all;
   const dead = [];
   const unchecked = [];
+  const acknowledged = [];
   let ok = 0;
 
   // Bounded concurrency — polite to archives, and fast enough for a night run.
@@ -192,9 +225,15 @@ async function main() {
       const verdict = await probe(url);
       if (verdict === "dead") {
         const pages = [...outbound.get(url)];
-        dead.push({ url, pages: pages.slice(0, 3), pageCount: pages.length });
-        console.log(`🔴 DEAD  ${url}`);
-        if (VERBOSE) console.log(`        cited on ${pages.length} page(s): ${pages.slice(0, 3).join(", ")}`);
+        if (isDeclaredDead(declared.get(url))) {
+          acknowledged.push(url);
+          console.log(`⚪ declared-dead (page says so)  ${url}`);
+          if (VERBOSE) console.log(`        cited on ${pages.length} page(s); the text names it as gone`);
+        } else {
+          dead.push({ url, pages: pages.slice(0, 3), pageCount: pages.length });
+          console.log(`🔴 DEAD  ${url}`);
+          if (VERBOSE) console.log(`        cited on ${pages.length} page(s): ${pages.slice(0, 3).join(", ")}`);
+        }
       } else if (verdict === "unchecked") {
         unchecked.push(url);
         if (isBotWall(url) && VERBOSE) console.log(`⚪ blocked/unknown (bot wall)  ${url}`);
@@ -214,6 +253,7 @@ async function main() {
   console.log(`   Alive:     ${ok}`);
   console.log(`   DEAD:      ${dead.length}`);
   console.log(`   Unchecked: ${unchecked.length} (blocks us / timeout — not judged)`);
+  if (acknowledged.length) console.log(`   Declared dead: ${acknowledged.length} (page states the link is gone — not a defect)`);
 
   if (OUT) {
     fs.mkdirSync(path.dirname(OUT), { recursive: true });
