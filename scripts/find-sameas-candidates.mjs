@@ -69,15 +69,44 @@ const newCandidates = allCandidates.filter(
   (c) => !checkedSet.has(c.slug) && !EXISTING_SAMEAS.has(c.slug)
 );
 
-// Append freshly-surfaced to the registry so the next run doesn't re-propose.
-checked.slugs.push(...newCandidates.map((c) => c.slug));
-checked.updated_at = new Date().toISOString();
-writeFileSync(checkedPath, JSON.stringify(checked, null, 2), "utf8");
+// ---- LOOP-DETECTION FIX (14 Dec 2026) ----
+// Previously this script appended newCandidates to the registry UNCONDITIONALLY,
+// which meant every candidate that the agent reviewed and deliberately did NOT
+// ship (silent null-event) was still marked "checked" — and if the registry file
+// was ever reverted/restored, the same candidate resurfaced and was re-reviewed.
+// Worse, a candidate ADDED TO sameas.json manually would be flagged as new again
+// on a registry reset. Record a review decision only when this process is the
+// reviewing authority: the caller passes --mark-checked <slug[,slug]> after it has
+// finished verifying. Default behaviour = read-only (no silent writes).
+const markCheckedArg = process.argv.indexOf("--mark-checked");
+if (markCheckedArg !== -1) {
+  const explicit = (process.argv[markCheckedArg + 1] || "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  for (const slug of explicit) {
+    if (!checkedSet.has(slug)) {
+      checkedSet.add(slug);
+      checked.slugs.push(slug);
+    }
+  }
+  checked.updated_at = new Date().toISOString();
+  writeFileSync(checkedPath, JSON.stringify(checked, null, 2), "utf8");
+}
+
+// Slugs whose sameAs link is already live must never be offered as candidates.
+// (EXISTING_SAMEAS is the static guard; also read sameas.json so the two cannot drift.)
+let liveSameas = new Set(EXISTING_SAMEAS);
+try {
+  const sm = JSON.parse(readFileSync(join(__dirname, "..", "src", "data", "sameas.json"), "utf8"));
+  for (const slug of Object.keys(sm.people || {})) liveSameas.add(slug);
+} catch {}
+const finalCandidates = newCandidates.filter((c) => !liveSameas.has(c.slug));
 
 // Emit new candidates to stdout (JSON). cron agent consumes + live-verifies.
 process.stdout.write(JSON.stringify({
   generated_at: new Date().toISOString(),
   total_scanned: allCandidates.length,
-  previously_checked: allCandidates.length - newCandidates.length,
-  new_candidates: newCandidates.map((c) => ({ slug: c.slug, name: c.name, born: c.born, death: c.death })),
+  previously_checked: allCandidates.length - finalCandidates.length,
+  new_candidates: finalCandidates.map((c) => ({ slug: c.slug, name: c.name, born: c.born, death: c.death })),
 }, null, 2));
