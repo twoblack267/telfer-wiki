@@ -182,8 +182,20 @@ const DIST_PATTERNS = [
   [/\brelationship-graph\.json\b/, 'internal data file'],
   [/\bnpm run [a-z-]+/i, 'build instruction'],
   [/\b[a-z0-9-]+\.mjs\b/, 'script filename'],
+  // A link into the vault's working folders publishes our own scratch space.
+  [/\/(?:work|_backups|_drafts)\/[^"'\s<]*/i, 'working note path'],
   [/Guard [a-z-]+|guard-[a-z-]+/, 'gate name'],
   [/\bregenerate-data\b/, 'build instruction'],
+  // Development history shipped in view-source comments: round counts, dates of
+  // fixes, and "revealed by" notes describe how the code was arrived at, not what
+  // the page says. A reader who views source should learn nothing about our process.
+  [/\b(?:two|three|four|\d+)\s+rounds?\s+of\s+fixes?\b/i, 'fix history'],
+  [/\bround\s+(?:one|two|three|1|2|3)\s+(?:gave|fixed|lets)\b/i, 'fix history'],
+  // Only recent dates are process notes. A historical date in parentheses —
+  // "(1838-12-26)" — is genealogy and must pass. Start this century.
+  [/\((?:20[2-9]\d)-(?:0\d|1[0-2])-(?:[0-2]\d|3[01])\)/, 'dated working note'],
+  [/\brevealed by\b/i, 'working note'],
+  [/\bdo not hand-edit\b|\bdo-not-hand-edit\b/i, 'working note'],
 ];
 if (!argFiles.length && existsSync(DIST)) {
   const distViolations = [];
@@ -199,11 +211,16 @@ if (!argFiles.length && existsSync(DIST)) {
         const body = readFileSync(p, 'utf8')
           .replace(/<style[\s\S]*?<\/style>/gi, ' ')
           .replace(/<script[\s\S]*?<\/script>/gi, ' ');
+        // A link's visible text is a title, not a sentence. Vault notes are
+        // titled things like "NZ Telfer Contacts — Otorohanga Lead Sheet
+        // (2026-10-20)"; publishing that title is correct. The href is left in
+        // place so a link to a working note (work/Leads.md) still fires.
+        const scan = body.replace(/(<a\b[^>]*>)[\s\S]*?(<\/a>)/gi, '$1$2');
         for (const [re, label] of DIST_PATTERNS) {
-          const m = body.match(re);
+          const m = scan.match(re);
           if (m) {
-            const at = body.indexOf(m[0]);
-            distViolations.push(`${p.slice(DIST.length + 1)} — ${label}: "${m[0]}" … ${body.slice(Math.max(0, at - 60), at + 40).replace(/\s+/g, ' ')}`);
+            const at = scan.indexOf(m[0]);
+            distViolations.push(`${p.slice(DIST.length + 1)} — ${label}: "${m[0]}" … ${scan.slice(Math.max(0, at - 60), at + 40).replace(/\s+/g, ' ')}`);
           }
         }
       }
