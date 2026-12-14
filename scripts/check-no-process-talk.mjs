@@ -184,6 +184,13 @@ const DIST_PATTERNS = [
   [/\b[a-z0-9-]+\.mjs\b/, 'script filename'],
   // A link into the vault's working folders publishes our own scratch space.
   [/\/(?:work|_backups|_drafts)\/[^"'\s<]*/i, 'working note path'],
+  // A vault note's title may carry its own date — "Otorohanga Lead Sheet
+  // (2026-10-20)". That is the name of a document, and the reader is given
+  // it as a reference, not shown our diary. It is a title when a word that
+  // begins with a capital letter sits immediately before the date;
+  // "closed as a phantom (2026-12-09)" has "phantom" there and stays a
+  // working note. Only recent years, so historical dates never match.
+  [/(?<!\b[A-Z][\w\u2019'-]+\s)\((?:20[2-9]\d)-(?:0\d|1[0-2])-(?:[0-2]\d|3[01])\)/, 'dated working note'],
   [/Guard [a-z-]+|guard-[a-z-]+/, 'gate name'],
   [/\bregenerate-data\b/, 'build instruction'],
   // Development history shipped in view-source comments: round counts, dates of
@@ -193,7 +200,7 @@ const DIST_PATTERNS = [
   [/\bround\s+(?:one|two|three|1|2|3)\s+(?:gave|fixed|lets)\b/i, 'fix history'],
   // Only recent dates are process notes. A historical date in parentheses —
   // "(1838-12-26)" — is genealogy and must pass. Start this century.
-  [/\((?:20[2-9]\d)-(?:0\d|1[0-2])-(?:[0-2]\d|3[01])\)/, 'dated working note'],
+
   [/\brevealed by\b/i, 'working note'],
   [/\bdo not hand-edit\b|\bdo-not-hand-edit\b/i, 'working note'],
 ];
