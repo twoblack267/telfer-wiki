@@ -450,7 +450,12 @@ const provenance = (() => {
       if (!trimmed) continue;
       if (/^[-*+]\s/.test(trimmed)) {
         sawBullets = true;
-        citations++;
+        // A bullet pointing at another page of THIS site is a cross-reference,
+        // not evidence — the archive cannot cite itself. Skip it, and skip any
+        // bullet that only reports a record was NOT found.
+        const isSelfRef = /\bvault profile\b|^\s*[-*+]\s*[^:]*:\s*\[\[/i.test(trimmed);
+        const isNegative = /\b(?:no|not|none)\b[^.;]{0,50}\b(?:record|register|entry|certificate)s?\b/i.test(trimmed);
+        if (!isSelfRef && !isNegative) citations++;
         continue;
       }
       if (sawBullets) continue; // continuation of the bullet above — not a new source
@@ -462,20 +467,25 @@ const provenance = (() => {
     if (!sawBullets) citations += loose;
   }
 
-  // 2. Numbered / named source references anywhere in the body.
-  for (const re of CITATION_PATTERNS) {
-    for (const m of countable.matchAll(re)) {
-      const key = String(m[0]).toLowerCase().replace(/\s+/g, " ").trim();
-      if (key && !seen.has(key)) {
-        seen.add(key);
-        citations++;
-      }
-    }
-  }
+  // (No body-wide pattern pass: sources are counted only from the `## Sources`
+  //  section above. Scanning the prose scored sentences that report a record
+  //  as ABSENT — "no marriage record found" — as if the page cited one.)
 
+  // Source KINDS are read from the `## Sources` section only, never from the
+  // prose. Prose frequently says "the Castleton marriage registers begin in 1759",
+  // which is a statement that no marriage record was found — reading the body as
+  // a source list advertised registers this page does not cite. A bullet under
+  // Sources is the only thing that counts as naming a source of that kind.
   const kinds: string[] = [];
+  const srcHead = countable.match(/^##+\s*Sources\b[^\n]*$/im);
+  let sourcesBlock = "";
+  if (srcHead) {
+    const after = countable.slice(srcHead.index + srcHead[0].length);
+    const nxt = after.match(/^##+\s/m);
+    sourcesBlock = nxt ? after.slice(0, nxt.index) : after;
+  }
   for (const [re, label] of SOURCE_KINDS) {
-    if (re.test(countable) && !kinds.includes(label)) kinds.push(label);
+    if (re.test(sourcesBlock) && !kinds.includes(label)) kinds.push(label);
   }
   return { citations, kinds: kinds.slice(0, 3), changed: formatGitDate(lastmod?.people?.[person.slug]) };
 })();

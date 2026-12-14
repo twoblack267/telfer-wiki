@@ -16,7 +16,7 @@
  * reads the vault, not dist/, so metadata that never renders is still checked.
  * Exempt: the working-paper notes, where method talk is the subject matter.
  */
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { join } from 'node:path';
 
@@ -169,3 +169,52 @@ if (violations.length) {
 
 const how = argFiles.length ? 'file(s) checked in self-test mode' : 'person notes clean';
 console.log(`✅ no-process-talk: ${files.length} ${how} — frontmatter included.`);
+
+// ── Second pass: the built HTML ──────────────────────────────────────────────
+// The vault scan cannot see strings written directly in .astro components. A
+// page shipped `people.json` and a `npm run …` instruction for weeks with this
+// gate green, because the leak lived in the template, not the note. Scan what
+// readers actually receive.
+const DIST = process.env.TELFER_DIST || '/Users/marktelfer/telfer-wiki/dist';
+const DIST_PATTERNS = [
+  [/\bpeople\.json\b/, 'internal data file'],
+  [/\bpeople\.public\.json\b/, 'internal data file'],
+  [/\brelationship-graph\.json\b/, 'internal data file'],
+  [/\bnpm run [a-z-]+/i, 'build instruction'],
+  [/\b[a-z0-9-]+\.mjs\b/, 'script filename'],
+  [/Guard [a-z-]+|guard-[a-z-]+/, 'gate name'],
+  [/\bregenerate-data\b/, 'build instruction'],
+];
+if (!argFiles.length && existsSync(DIST)) {
+  const distViolations = [];
+  const walk = (dir) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const p = join(dir, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith('.html')) {
+        // Style and script blocks are code, not prose: a CSS selector name is not
+        // a process leak, and firing on every one of 3,400 pages would make the
+        // gate useless. HTML comments in CONTENT are still scanned — those ship
+        // in view-source and are published just like page prose.
+        const body = readFileSync(p, 'utf8')
+          .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+          .replace(/<script[\s\S]*?<\/script>/gi, ' ');
+        for (const [re, label] of DIST_PATTERNS) {
+          const m = body.match(re);
+          if (m) {
+            const at = body.indexOf(m[0]);
+            distViolations.push(`${p.slice(DIST.length + 1)} — ${label}: "${m[0]}" … ${body.slice(Math.max(0, at - 60), at + 40).replace(/\s+/g, ' ')}`);
+          }
+        }
+      }
+    }
+  };
+  walk(DIST);
+  if (distViolations.length) {
+    console.error('\n❌ Process talk in BUILT pages — the template leaks what the vault does not:\n');
+    [...new Set(distViolations)].forEach(v => console.error('   ' + v));
+    console.error(`\n   ${distViolations.length} hit(s) in dist/. Fix the .astro component, then rebuild.`);
+    process.exit(1);
+  }
+  console.log('✅ no-process-talk: built HTML clean too.');
+}
