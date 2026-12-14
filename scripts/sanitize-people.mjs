@@ -959,6 +959,12 @@ export function scrubWithheldNamesFromProse(values, withheldNames) {
     // full-name pass from leaving a ragged "Aaron, Jared, Lauren & <redacted>".
     out = out.replace(listRe, REDACTED);
     for (const re of patterns) out = out.replace(re, REDACTED);
+    // NOTHING REDACTED → the string is not ours to tidy. The cleanup chain
+    // below exists to repair damage a redaction leaves behind ("Levi & Zabella"
+    // → "Levi& Zabella" was it eating the space around a surviving '&' in
+    // prose that never mentioned a withheld person at all). Own-voice prose
+    // passes through verbatim.
+    if (out === String(v)) return v;
     return out
       // Collapse the lists a redaction can leave behind: "X, Y & Z" -> "a family member…"
       .replace(new RegExp(`(?:${REDACTED})(?:,\\s*(?:${REDACTED}))+`, 'g'), REDACTED)

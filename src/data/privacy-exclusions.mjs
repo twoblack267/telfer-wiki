@@ -43,22 +43,18 @@ export const PRIVACY_STRIP_SLUGS = new Set([
   'lauren-ivory-1994',
   'karina-ivory',
   'sheryle-telfer-1961',
-  // MINORS — a birth year plus a full name is the pair an identity fraud
-  // needs. Under-18s keep their NAME as plain text on their parents' pages
-  // (a parent must not read as childless) but get no page, no birth year in
-  // a title, no sitemap entry, no Google. Age is computed, never hardcoded:
-  // see MINOR_BIRTH_YEAR_CUTOFF — a person born after it is a minor today.
-  'mitchell-telfer-2008',
-  'levi-telfer-2017',
-  'zabella-telfer-2019',
+  // OWNER REVERSAL — Mark, 14 Dec 2026: the minors withdrawal was a mistake.
+  // "I want their date of birth in their full names." Mitchell, Levi and
+  // Zabella are published again, in full, with full dates of birth. They are
+  // NOT on this list and must not be re-added by an audit: this was an owner
+  // decision, not an oversight.
 ]);
 
 /**
- * Anyone with a birth year ABOVE this value is treated as a minor and pushed
- * into PRIVACY_STRIP_SLUGS automatically by resolveMinorSlugs() below, so no
- * one has to remember to add the next baby. 2008 keeps all of 2008 an adult
- * (they turn 18 during 2026) — a conservative reading: we would rather keep a
- * newly-adult page down for a few months than publish a 17-year-old's.
+ * REVERSED 14 Dec 2026 — owner instruction. There is NO automatic minor
+ * suppression: resolveMinorSlugs() was never implemented, and the owner has
+ * ruled that his children are published in full with full dates of birth.
+ * Do not reinstate this cutoff.
  */
 export const MINOR_BIRTH_YEAR_CUTOFF = 2008;
 

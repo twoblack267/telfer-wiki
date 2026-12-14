@@ -584,24 +584,6 @@
       "reason": "SLUG CORRECTION, not a removal. Vault file renamed \"Elizabeth Telfer (Mrs Mansfield).md\" -> \"Elizabeth Telfer (1841).md\" on 2026-11-13 and birth_year: 1841 added to frontmatter. The old -living suffix was never a privacy flag: it was the bare-slug-collision disambiguator that convert-markdown.mjs appends when several people share a name and none carries a birth year. The 1841 birth year now disambiguates properly, so the suffix is retired and the person keeps her page under her own year.",
       "date": "2026-11-13",
       "kind": "rename"
-    },
-    "levi-telfer-2017": {
-      "to": "mark-telfer-1986",
-      "reason": "Privacy withdrawal, not a data change. Levi Leonard Timothy Telfer is a living minor; a full name plus a birth year is the pair identity fraud needs. His name remains as plain text on his parents' pages; only his own page, birth year and search exposure are withdrawn. Unlocks on his 18th birthday, by hand.",
-      "date": "2026-12-14",
-      "corrections_log": "n/a - privacy withdrawal, no fact changed"
-    },
-    "zabella-telfer-2019": {
-      "to": "mark-telfer-1986",
-      "reason": "Privacy withdrawal, not a data change. Zabella Violet Zelda Telfer is a living minor; a full name plus a birth year is the pair identity fraud needs. Her name remains as plain text on her parents' pages; only her own page, birth year and search exposure are withdrawn. Unlocks on her 18th birthday, by hand.",
-      "date": "2026-12-14",
-      "corrections_log": "n/a - privacy withdrawal, no fact changed"
-    },
-    "mitchell-telfer-2008": {
-      "to": "mark-telfer-1986",
-      "reason": "Privacy withdrawal, not a data change. Mitchell Telfer is a living minor; a full name plus a birth year is the pair identity fraud needs. His name remains as plain text on his parents' pages; only his own page, birth year and search exposure are withdrawn. Unlocks on his 18th birthday, by hand.",
-      "date": "2026-12-14",
-      "corrections_log": "n/a - privacy withdrawal, no fact changed"
     }
   }
 }
