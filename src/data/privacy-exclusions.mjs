@@ -43,7 +43,24 @@ export const PRIVACY_STRIP_SLUGS = new Set([
   'lauren-ivory-1994',
   'karina-ivory',
   'sheryle-telfer-1961',
+  // MINORS — a birth year plus a full name is the pair an identity fraud
+  // needs. Under-18s keep their NAME as plain text on their parents' pages
+  // (a parent must not read as childless) but get no page, no birth year in
+  // a title, no sitemap entry, no Google. Age is computed, never hardcoded:
+  // see MINOR_BIRTH_YEAR_CUTOFF — a person born after it is a minor today.
+  'mitchell-telfer-2008',
+  'levi-telfer-2017',
+  'zabella-telfer-2019',
 ]);
+
+/**
+ * Anyone with a birth year ABOVE this value is treated as a minor and pushed
+ * into PRIVACY_STRIP_SLUGS automatically by resolveMinorSlugs() below, so no
+ * one has to remember to add the next baby. 2008 keeps all of 2008 an adult
+ * (they turn 18 during 2026) — a conservative reading: we would rather keep a
+ * newly-adult page down for a few months than publish a 17-year-old's.
+ */
+export const MINOR_BIRTH_YEAR_CUTOFF = 2008;
 
 /**
  * ⛔ DO NOT ADD PAUL IVORY OR TIM TELFER TO THIS SET. ⛔

@@ -34386,7 +34386,7 @@
     "body_markdown": "# Kylie Isabella Telfer (née Dance)\n\n**Role:** Mother of Levi & Zabella\n**Born:** 20 May 1982\n**Birthplace:** Redcliffe, Queensland\n\n**Maiden Name:** Dance\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Mother** | [[Sandra Lee Smith]] |\n| **Father** | [[Leonard Arthur Dance]] |\n| **Spouse** | [[Mark Kenneth Telfer (1986)]] (m. 12 Mar 2016) |\n| **Children** | [[Levi Leonard Timothy Telfer (2017)]], [[Zabella Violet Zelda Telfer (2019)]] |\n\n---\n\n## Baptism — 12 September 1982\n\nBaptized 12 September 1982 at St Mary's Church of England, Redcliffe, by the Rector. Sponsors included Lisa Joan Smith and Steven Wayne Smith. See the *Baptism Certificate — Kylie Isabella Dance (1982)* on file in the family vault for the full record.\n\n---\n\n## Photos\n\n![Mark and Kylie Telfer at Redcliffe Pier on their wedding day, 12 March 2016.](images/people/Wedding---Mark---Kylie-Telfer--12-Mar-2016-.jpg)\n\n---",
     "maiden_name": null,
     "roles": [
-      "Mother of Levi& Zabella"
+      "Mother of a family member whose own record is withheld"
     ],
     "tags": [
       "bio",
@@ -34398,8 +34398,14 @@
       "sandra-lee-smith"
     ],
     "children": [
-      "levi-telfer-2017",
-      "zabella-telfer-2019"
+      {
+        "plain_name": "Levi Leonard Timothy Telfer",
+        "withheld": true
+      },
+      {
+        "plain_name": "Zabella Violet Zelda Telfer",
+        "withheld": true
+      }
     ],
     "spouses": [
       "mark-telfer-1986"
@@ -35138,7 +35144,7 @@
     "body_markdown": "# Mark Kenneth Telfer\n\n**Role:** Son of Tim & Penny and stepson of Allen Merrick, husband of Kylie, father of Mitchell, Levi & Zabella\n**Born:** 21 March 1986\n**Birthplace:** Redcliffe, Queensland\n\n**Stepmother:** [[Sheryle Telfer (1961)]]\n**Stepfather:** [[Allen Merrick]]\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Mother** | [[Penny Telfer]] |\n| **Father** | [[Timothy Neil Telfer (1959)]] |\n| **Stepfather** | [[Allen Merrick]] |\n| **Spouse** | [[Kylie Isabella Telfer (1982)]] (m. 12 Mar 2016) |\n| **Children** | [[Mitchell Telfer (2008)|Mitchell Telfer]], [[Levi Leonard Timothy Telfer (2017)]], [[Zabella Violet Zelda Telfer (2019)]] |\n| **Siblings** | [[Amy Nicole Telfer]], [[David Telfer-Merrick]] (half) |\n| **Grandparents** | [[Murray John Telfer (1924–2009)]] & [[Shirley Edna Telfer (1929–2017)]] |\n\n---\n\n## Education\n\n**Mueller College**, Rothwell, Queensland — attended from 1991 to 2003, Prep through to Year 12.\n\n**Graduated 2003** (Year 12), aged 17.\n\n---\n\n## Photos\n\n![Mark and Kylie Telfer at Redcliffe Pier on their wedding day, 12 March 2016.](images/people/Wedding---Mark---Kylie-Telfer--12-Mar-2016-.jpg)\n\n![Mark Telfer, aged two, on a \"NO. 1 DRIVER\" ride-on, Christmas 1988. From a local newspaper feature on Christmas toys.](images/people/Mark-Telfer-newspaper-clipping-1988.jpg)\n\n![Mark with his mother Penny on the Nutmobile train at The Big Pineapple, Woombye, 1990. Mark was about four and held the basket pole.](images/people/Mark_Penny_nutmobile_Big_Pineapple_1990.jpg)\n\n![Mark Telfer's Year 12 graduation portrait, Mueller College, Rothwell.](images/people/Mark_Telfer_year12_graduation_portrait.jpg)\n\n![Mueller College, Rothwell, Year 7 class photograph, 1999. Mark is in the bottom row at far left, aged 13. Photograph by Cox Photographers.](images/people/Mark_Telfer_Mueller_College_Year7_class_photo_1999.jpg)\n\n---",
     "maiden_name": null,
     "roles": [
-      "Son of Tim& Penny and stepson of Allen Merrick, husband of Kylie, father of Mitchell, Levi& Zabella"
+      "Son of Tim& Penny and stepson of Allen Merrick, husband of Kylie, father of a family member whose own record is withheld"
     ],
     "tags": [
       "bio",
@@ -35150,9 +35156,18 @@
       "timothy-telfer-1959"
     ],
     "children": [
-      "mitchell-telfer-2008",
-      "levi-telfer-2017",
-      "zabella-telfer-2019"
+      {
+        "plain_name": "Mitchell Telfer",
+        "withheld": true
+      },
+      {
+        "plain_name": "Levi Leonard Timothy Telfer",
+        "withheld": true
+      },
+      {
+        "plain_name": "Zabella Violet Zelda Telfer",
+        "withheld": true
+      }
     ],
     "spouses": [
       "kylie-telfer-1982"
@@ -38066,159 +38081,6 @@
     "person_photo": null
   },
   {
-    "id": "Mitchell Telfer (2008)",
-    "slug": "mitchell-telfer-2008",
-    "first_name": "Mitchell",
-    "middle_name": null,
-    "last_name": "Telfer",
-    "birth_year": 2008,
-    "death_year": null,
-    "birth_date": null,
-    "death_date": null,
-    "birth_year_display": "2008",
-    "death_year_display": "",
-    "display_name": "Mitchell Telfer",
-    "title": "Mitchell Telfer — Ohdo Syndrome Awareness — Family & Biography",
-    "lifespan": "2008",
-    "generation": 9,
-    "is_living": true,
-    "is_deceased": false,
-    "evidence_level": "unverified",
-    "single_source": true,
-    "provisional_why": null,
-    "body_markdown": "# Mitchell Telfer\n\n**Role:** Son of Crystal Rose McDonald\n**Born:** 28 May 2008\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Mother** | [[Crystal Rose McDonald]] |\n| **Father** | [[Mark Kenneth Telfer (1986)]] |\n\n---\n\n## Photos\n\n![Mitchell Telfer on his 16th birthday, 28 May 2024.](images/people/Mitchell-Telfer---16th-Birthday.jpg)\n\n![Mitchell Telfer on his 18th birthday, 28 May 2026. ](images/people/Mitchell-Telfer---18th-Birthday.jpg)\n\n---",
-    "maiden_name": null,
-    "roles": [
-      "Son of Crystal Rose McDonald"
-    ],
-    "tags": [
-      "bio",
-      "family",
-      "person"
-    ],
-    "parents": [
-      "crystal-rose-mcdonald",
-      "mark-telfer-1986"
-    ],
-    "children": [],
-    "spouses": [],
-    "siblings": [
-      "levi-telfer-2017",
-      "zabella-telfer-2019"
-    ],
-    "step_parents": [],
-    "step_children": [],
-    "images": [
-      {
-        "src": "images/people/Mitchell-Telfer---16th-Birthday.jpg",
-        "alt": "Mitchell Telfer on his 16th birthday, 28 May 2024.",
-        "vault_path": "/Users/marktelfer/ObsidianVault/Family History/People/Photos/Mitchell-Telfer---16th-Birthday.jpg",
-        "filename": "Mitchell-Telfer---16th-Birthday.jpg",
-        "width": null
-      },
-      {
-        "src": "images/people/Mitchell-Telfer---18th-Birthday.jpg",
-        "alt": "Mitchell Telfer on his 18th birthday, 28 May 2026. From a post by Crystal McDonald on TikTok, three days earlier.",
-        "vault_path": "/Users/marktelfer/ObsidianVault/Family History/People/Photos/Mitchell-Telfer---18th-Birthday.jpg",
-        "filename": "Mitchell-Telfer---18th-Birthday.jpg",
-        "width": null
-      }
-    ],
-    "person_photo": "images/people/Mitchell-Telfer---16th-Birthday.jpg"
-  },
-  {
-    "id": "Levi Leonard Timothy Telfer (2017)",
-    "slug": "levi-telfer-2017",
-    "first_name": "Levi",
-    "middle_name": "Leonard Timothy",
-    "last_name": "Telfer",
-    "birth_year": 2017,
-    "death_year": null,
-    "birth_date": null,
-    "death_date": null,
-    "birth_year_display": "2017",
-    "death_year_display": "",
-    "display_name": "Levi Leonard Timothy Telfer",
-    "title": "Levi Leonard Timothy Telfer — Family & Biography",
-    "lifespan": "2017",
-    "generation": 9,
-    "is_living": true,
-    "is_deceased": false,
-    "evidence_level": null,
-    "single_source": false,
-    "provisional_why": null,
-    "body_markdown": "# Levi Leonard Timothy Telfer\n\n**Role:** Son of Mark and Kylie\n**Born:** 31 January 2017\n**Birthplace:** Redcliffe Hospital\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Mother** | [[Kylie Isabella Telfer (1982)]] |\n| **Father** | [[Mark Kenneth Telfer (1986)]] |\n| **Siblings** | [[Zabella Violet Zelda Telfer (2019)]], [[Mitchell Telfer (2008)|Mitchell Telfer]] (half-brother) |\n\n---",
-    "maiden_name": null,
-    "roles": [
-      "Mark& Kylie's son"
-    ],
-    "tags": [
-      "bio",
-      "family",
-      "person"
-    ],
-    "parents": [
-      "kylie-telfer-1982",
-      "mark-telfer-1986"
-    ],
-    "children": [],
-    "spouses": [],
-    "siblings": [
-      "mitchell-telfer-2008",
-      "zabella-telfer-2019"
-    ],
-    "step_parents": [],
-    "step_children": [],
-    "images": [],
-    "person_photo": null
-  },
-  {
-    "id": "Zabella Violet Zelda Telfer (2019)",
-    "slug": "zabella-telfer-2019",
-    "first_name": "Zabella",
-    "middle_name": "Violet Zelda",
-    "last_name": "Telfer",
-    "birth_year": 2019,
-    "death_year": null,
-    "birth_date": null,
-    "death_date": null,
-    "birth_year_display": "2019",
-    "death_year_display": "",
-    "display_name": "Zabella Violet Zelda Telfer",
-    "title": "Zabella Violet Zelda Telfer — Family & Biography",
-    "lifespan": "2019",
-    "generation": 9,
-    "is_living": true,
-    "is_deceased": false,
-    "evidence_level": null,
-    "single_source": false,
-    "provisional_why": null,
-    "body_markdown": "# Zabella Violet Zelda Telfer\n\n**Role:** Daughter of Mark and Kylie\n**Born:** 17 February 2019\n**Birthplace:** Redcliffe Hospital\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Mother** | [[Kylie Isabella Telfer (1982)]] |\n| **Father** | [[Mark Kenneth Telfer (1986)]] |\n| **Siblings** | [[Levi Leonard Timothy Telfer (2017)]], [[Mitchell Telfer (2008)|Mitchell Telfer]] (half-brother) |\n\n---",
-    "maiden_name": null,
-    "roles": [
-      "Mark& Kylie's daughter"
-    ],
-    "tags": [
-      "bio",
-      "family",
-      "person"
-    ],
-    "parents": [
-      "kylie-telfer-1982",
-      "mark-telfer-1986"
-    ],
-    "children": [],
-    "spouses": [],
-    "siblings": [
-      "levi-telfer-2017",
-      "mitchell-telfer-2008"
-    ],
-    "step_parents": [],
-    "step_children": [],
-    "images": [],
-    "person_photo": null
-  },
-  {
     "id": "David Mark Kenneth Telfer-Merrick (2000)",
     "slug": "david-telfer-merrick-2000",
     "first_name": "David",
@@ -38345,7 +38207,10 @@
     ],
     "parents": [],
     "children": [
-      "mitchell-telfer-2008"
+      {
+        "plain_name": "Mitchell Telfer",
+        "withheld": true
+      }
     ],
     "spouses": [],
     "siblings": [],
