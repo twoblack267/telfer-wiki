@@ -277,13 +277,13 @@ const directLine = directLineAncestors(people);
 // byte-for-byte against these two exact strings. They are navigational shims for
 // named ancestors, not a general claim — keep the suffix explicit, do not derive it.
 const ROUTE_MARKER_SLUGS = new Set(["james-telfer-1761", "john-telfer-of-castleton-1731"]);
-// ── Evidence provenance banner (added 2026-10-28) ────────────────────────────
-// Mark, 28 Oct 2026: "I just don't want anyone floating off on their own with no
-// sauce, just a document." The vault already answers that question in its own
-// frontmatter — `single_source`, `evidence_level`, `provisional_why` — but the
-// converter used to drop all three, so the site presented a single-witness page
-// with the same unblinking confidence as a certified one. That is the defect this
-// banner fixes. It reports what the vault says; it never upgrades or softens it.
+// ── Evidence provenance banner ───────────────────────────────────────────────
+// Mark: "I just don't want anyone floating off on their own with no sauce, just
+// a document." The vault answers that question in its own frontmatter —
+// `single_source`, `evidence_level`, `provisional_why` — and every one of the
+// three must reach the page. A single-witness page must not be presented with the
+// same unblinking confidence as a certified one. This banner reports what the
+// vault says; it never upgrades or softens it.
 //
 // Absence of a field is NOT proof of strength: 239 files say `single_source: true`
 // and 99 say `evidence_level: single_source`, but plenty of older files predate the
@@ -311,16 +311,16 @@ const evidenceNote = (() => {
       tier: "provisional",
       title: "Unverified — no source recorded",
       body:
-        "This profile itself carries no citation. Its frontmatter says so: the facts " +
-        "here are a lead, not a finding. Nothing on this page should be taken as " +
-        "settled until a record is named against it.",
+        "This profile itself carries no citation. The facts here are a lead, not a " +
+        "finding. Nothing on this page should be taken as settled until a record is " +
+        "named against it.",
     };
   }
   if (evidenceLevel === "verified") {
     return {
       tier: "verified",
       title: "Independently corroborated",
-      body: "The vault records this profile's facts as confirmed against an independent record.",
+      body: "The facts on this profile are confirmed against an independent record.",
     };
   }
   if (evidenceLevel === "soft-yes-provisional") {
@@ -1875,7 +1875,6 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
           ? <>No documentary source claimed</>
           : <>No citations recorded</>}
       {provenance.kinds.length > 0 && <> · {provenance.kinds.join(", ")}</>}
-      {provenance.changed && <> · page data last changed {provenance.changed}</>}
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-1.5">
