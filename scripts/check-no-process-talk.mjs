@@ -62,6 +62,40 @@ const PATTERNS = [
   [/\bthis is a living family history\b/i,    'brochure line'],
   [/\bblood of the same root\b/i,             'brochure line'],
   [/\bbuilt for the living\b/i,               'brochure line'],
+
+  // ---- Plumbing: our filing system and build machinery, not the ancestor ----
+  // A reader opening John Telfer's page must never learn where the JPEG lives
+  // or which JSON file holds the spouse edge. Every pattern here was a real
+  // leak found on a live page (14 Dec 2026): the gate existed but only knew
+  // about method talk, so implementation notes walked straight past it.
+  [/\bpeople\.json\b/i,                       'data file named'],
+  [/\bpeople\.public\.json\b/i,               'data file named'],
+  [/\brelationship-graph\.json\b/i,           'data file named'],
+  [/\b[a-z0-9-]+\.mjs\b/i,                    'script filename'],
+  [/\bregenerate-data\b/i,                    'build script named'],
+  [/\bGoogle Drive\b/i,                       'personal cloud path'],
+  [/\bDropbox\b|\biCloud Drive\b/i,           'personal cloud path'],
+  // Vault paths are fine inside an embed — `![[Family History/…]]` is how a photo
+  // is attached, and the converter strips it before publishing. What must not
+  // happen is a path described in PROSE a reader actually sees. So skip lines
+  // whose only path is an embed, and judge the rest.
+  // A record's provenance — "Filed in the vault: `Family History/Records/…`" — IS
+  // the citation, and the wiki rules want it. What must never publish is MY tooling:
+  // my sync folder (Google Drive, a bare `Photos/…` path), a data filename, an edit
+  // log, or an open bug. Path under `Family History/` = honest provenance. Anything
+  // that only means something to me = leak. Keep the two test cases in the self-test.
+  [/`Photos\/[^`]*`/,                         'personal sync path'],
+  [/\b[Ff]iled (in|to|under) (Google|Drive|Photos)\b/, 'filing note'],
+  [/\b[Ff]iled:\s*\**\s*$/,                   'filing note'],
+  [/\bDe-duplicated \d{4}-\d{2}-\d{2}\b/i,    'edit log date'],
+  [/\bDe-duplicated\b/i,                      'edit log'],
+  [/\bbeing fixed separately\b/i,             'open-bug note'],
+  [/\b(has been|is being) (fixed|corrected) (separately|elsewhere)\b/i, 'open-bug note'],
+  [/\bawaits a ruling\b/i,                    'open-decision note'],
+  [/\b(todo|fixme|hack)\s*:/i,                'developer marker'],
+  [/\bsidebar shows?\b/i,                     'UI description, not the ancestor'],
+  [/\bthe site (yet|still)\b/i,               'site self-reference'],
+  [/\bon the site yet\b/i,                    'site self-reference'],
 ];
 
 // Working papers: method talk is the subject, not a leak.
@@ -110,8 +144,14 @@ for (const file of files) {
     // A line wholly inside a comment (or opening one) is invisible to readers.
     if (startsInComment || (opens > 0 && line.trim().startsWith('<!--'))) return;
 
+    // An embed/attachment line — `![[Family History/People/Photos/x.jpg|350]]` — is
+    // the correct way to attach a photo and is stripped before publishing. Only
+    // the vault-path patterns care, so blank those spans rather than skip the line
+    // (a line can carry both an embed and prose).
+    const scannable = line.replace(/!?\[\[[^\]]*\]\]/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '');
+
     for (const [re, label] of PATTERNS) {
-      if (!re.test(line)) continue;
+      if (!re.test(scannable)) continue;
       const where = inFrontmatter ? 'frontmatter' : 'body';
       violations.push(`${rel}:${i + 1} [${where}] ${label} — ${line.trim().slice(0, 90)}`);
       break;

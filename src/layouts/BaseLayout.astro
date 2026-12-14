@@ -584,12 +584,11 @@ function navIsActive(entry: { href: string; match: string }): boolean {
           Telfer Wiki
         </a>
 
-        <!-- THE site menu (2026-11-03) — the only <nav> link list in the DOM.
-             It renders as a row on desktop and as a stacked panel on mobile, so
-             a page never carries two copies of the same links. The hamburger
-             above only toggles this one element's visibility below the lg
-             breakpoint; nothing is duplicated for a second breakpoint.
-             Guarded by scripts/guard-presentation-integrity.mjs (rule P2b). -->
+        <!-- Site menu — the only <nav> link list in the DOM. It renders as a row
+             on desktop and as a stacked panel on mobile, so a page never carries
+             two copies of the same links. The hamburger above only toggles this
+             one element's visibility below the lg breakpoint; nothing is
+             duplicated for a second breakpoint. -->
         <div id="nav-desktop" class="lg:flex gap-1 items-center">
           {/* `hidden` items stay in NAV (so the route and its active-state match
               still work) but are not advertised. DNA is hidden while its page is
