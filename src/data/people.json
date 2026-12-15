@@ -5544,7 +5544,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -23872,7 +23872,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -23928,7 +23928,7 @@
     "generation": 4,
     "step_parents": [],
     "step_children": [],
-    "evidence_level": null,
+    "evidence_level": "unverified",
     "single_source": false,
     "provisional_why": null,
     "is_deceased": true,
@@ -25364,7 +25364,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -28533,8 +28533,8 @@
     "death_date": null,
     "birth_year_display": "1869",
     "death_year_display": "?",
-    "display_name": "William Adam Francis Telfer (1869–1951)",
-    "title": "William Adam Francis Telfer (1869–1951)",
+    "display_name": "William Adam Francis Telfer",
+    "title": "William Adam Francis Telfer (b. 1869)",
     "tags": [
       "family",
       "telfer",
@@ -28544,7 +28544,7 @@
       {
         "type": "Self",
         "names": [
-          "William Adam Francis Telfer (1869–1951)"
+          "William Adam Francis Telfer (b. 1869)"
         ]
       },
       {
@@ -28582,7 +28582,7 @@
     "roles": [
       "Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base."
     ],
-    "body_markdown": "# William Adam Francis Telfer (1869–1951)\n\n**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Robert Telfer (1835–1907)]] |\n| **Mother** | [[Susan Burton Telfer (1844–1924)]] |\n| **Siblings** | [[James Robert Telfer (1866–1925)]], [[Elizabeth Rowbotham (1868–1908)]], [[Susan Telfer of German Creek (1871–1954)]], [[Harriett Helen Telfer (1873–1929)]], [[Lindsay Burton Telfer (1875–1943)]], [[Francis John Burton Telfer (1877–)]], [[Edith Mary Kathleen Telfer]], [[Robert Allan Burton Telfer (1882–1940)]] |\n\n## Life Summary\n\nWilliam Adam Francis Telfer was born on 15 July 1869 in the **German Creek** section of South Australia's Grey district, the son of Robert Telfer (1835–1907) and Susan Burton. His birth registration corroborates the family's long-held association with the German Creek area — a detail the 1986 booklet *A Brief Account of the First Telfer Families to Settle in SA* records (p.15) as the \"German Creek section\" from which the Robert Telfer branch later moved.\n\nHe is listed as a child of Robert and Susan in *A Brief Account*; nothing further about his adult life has yet been located.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Jul 1869 | Born — German Creek, Grey district, SA |\n\n## Later life — leads only, not yet verified\n\n- **Death year 1951 — LEAD ONLY, not verified.** It rests on a single printed page of\n *A Telfer Family Tree — Supplement 2008* (B3 p.33), which the archive's standing rule treats as a **lead**, not a\n witness. No civil registration has been read. Do **not** treat 1951 as established; add `death_year: 1951`\n only when a registration arrives.\n- **Marriage — LEAD ONLY.** B3 p.33 names his wife as **Mildred Emily Cornelia Wilson**. No marriage\n registration has been read and no profile exists for her yet.\n- One of the **nine children** named in their parents' 1907 obituary (*\"He left a widow, five sons, and four\n daughters\"*, *Border Watch*, 15 January 1907) and listed identically in the family chapter.\n\n## Sources\n\n1. **Genealogy SA — Birth Registration, Grey 75/202** — `TELFER, William Adam Francis — 15-Jul-1869 — father\n Robert TELFER, mother Susan BURTON — German Creek, Grey` — read 17 Sep 2026. *Primary. Witnesses the birth.*\n2. **A Brief Account of the First Telfer Families to Settle in SA (1986), p.15** — the \"German Creek section\".\n3. **A Telfer Family Tree — Supplement 2008 (B3), p.33** — **LEAD.** Death year 1951 and the wife's name.\n4. **Border Watch, 15 January 1907** — the parents' obituary: *\"He left a widow, five sons, and four daughters.\"*",
+    "body_markdown": "# William Adam Francis Telfer (b. 1869)\n\n**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Robert Telfer (1835–1907)]] |\n| **Mother** | [[Susan Burton Telfer (1844–1924)]] |\n| **Siblings** | [[James Robert Telfer (1866–1925)]], [[Elizabeth Rowbotham (1868–1908)]], [[Susan Telfer of German Creek (1871–1954)]], [[Harriett Helen Telfer (1873–1929)]], [[Lindsay Burton Telfer (1875–1943)]], [[Francis John Burton Telfer (1877–)]], [[Edith Mary Kathleen Telfer]], [[Robert Allan Burton Telfer (1882–1940)]] |\n\n## Life Summary\n\nWilliam Adam Francis Telfer was born on 15 July 1869 in the **German Creek** section of South Australia's Grey district, the son of Robert Telfer (1835–1907) and Susan Burton. His birth registration corroborates the family's long-held association with the German Creek area — a detail the 1986 booklet *A Brief Account of the First Telfer Families to Settle in SA* records (p.15) as the \"German Creek section\" from which the Robert Telfer branch later moved.\n\nHe is listed as a child of Robert and Susan in *A Brief Account*; nothing further about his adult life has yet been located.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Jul 1869 | Born — German Creek, Grey district, SA |\n\n## Later life — leads only, not yet verified\n\n- **Death year 1951 — LEAD ONLY, not verified.** It rests on a single printed page of\n *A Telfer Family Tree — Supplement 2008* (B3 p.33), which the archive's standing rule treats as a **lead**, not a\n witness. No civil registration has been read. Do **not** treat 1951 as established; add `death_year: 1951`\n only when a registration arrives.\n- **Marriage — LEAD ONLY.** B3 p.33 names his wife as **Mildred Emily Cornelia Wilson**. No marriage\n registration has been read and no profile exists for her yet.\n- One of the **nine children** named in their parents' 1907 obituary (*\"He left a widow, five sons, and four\n daughters\"*, *Border Watch*, 15 January 1907) and listed identically in the family chapter.\n\n## Sources\n\n1. **Genealogy SA — Birth Registration, Grey 75/202** — `TELFER, William Adam Francis — 15-Jul-1869 — father\n Robert TELFER, mother Susan BURTON — German Creek, Grey` — read 17 Sep 2026. *Primary. Witnesses the birth.*\n2. **A Brief Account of the First Telfer Families to Settle in SA (1986), p.15** — the \"German Creek section\".\n3. **A Telfer Family Tree — Supplement 2008 (B3), p.33** — **LEAD.** Death year 1951 and the wife's name.\n4. **Border Watch, 15 January 1907** — the parents' obituary: *\"He left a widow, five sons, and four daughters.\"*",
     "body_stripped": "**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n Relation  Name \n\n **Father**  Robert Telfer (1835–1907) \n **Mother**  Susan Burton Telfer (1844–1924) \n **Siblings**  James Robert Telfer (1866–1925), Elizabeth Rowbotham (1868–1908), Susan Telfer of German Creek (1871–1954), Harriett Helen ",
     "parents": [
       "robert-telfer-1835",
@@ -37434,7 +37434,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Lindsay Burton Telfer (1875–1943)",
           "Francis John Burton Telfer (1877–)",
@@ -37523,7 +37523,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Francis John Burton Telfer (1877–)",
@@ -37561,7 +37561,7 @@
     "images": [],
     "person_photo": null,
     "generation": 5,
-    "evidence_level": null,
+    "evidence_level": "unverified",
     "single_source": false,
     "provisional_why": null,
     "is_deceased": true,
@@ -37673,7 +37673,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -37713,7 +37713,7 @@
     "images": [],
     "person_photo": null,
     "generation": 5,
-    "evidence_level": null,
+    "evidence_level": "unverified",
     "single_source": false,
     "provisional_why": null,
     "is_deceased": true,
@@ -37762,7 +37762,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
           "Francis John Burton Telfer (1877–)",
@@ -37800,7 +37800,7 @@
     "images": [],
     "person_photo": null,
     "generation": 5,
-    "evidence_level": null,
+    "evidence_level": "unverified",
     "single_source": true,
     "provisional_why": null,
     "is_deceased": true,
@@ -54094,7 +54094,7 @@
         "names": [
           "James Robert Telfer (1866–1925)",
           "Elizabeth Rowbotham (1868–1908)",
-          "William Adam Francis Telfer (1869–1951)",
+          "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",

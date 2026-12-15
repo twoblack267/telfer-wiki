@@ -52,7 +52,7 @@ const base = import.meta.env.BASE_URL;
 
 <BaseLayout
   title="People"
-  description={`Browse all ${telferPeople.length} profiles in the Telfer line — ${telferPeople.filter(p => p.is_deceased).length} with a death date and ${telferPeople.filter(p => !p.is_deceased).length} without one — from John Telfer of Castleton (b. 1731) to the present day. Part of the Telfer Family Wiki.`}
+  description={`Browse all ${telferPeople.length} profiles in the Telfer line — ${telferPeople.filter(p => p.death_year).length} with a death year and ${telferPeople.filter(p => !p.death_year).length} without one — from John Telfer of Castleton (b. 1731) to the present day. Part of the Telfer Family Wiki.`}
 >
   <div class="page-header">
     <h1>All People</h1>
@@ -68,11 +68,16 @@ const base = import.meta.env.BASE_URL;
         two meanings, printed centimetres apart.
 
         Now every number states exactly what it counts, and the two main ones
-        add up: 652 = 369 with a death date + 283 without. */}
+        add up: 652 = 369 with a death date + 283 without.
+
+        "With a death date" means a recorded death YEAR (death_year), not
+        is_deceased, which is true for 31 more records that carry no year at
+        all. The heading says "death date", so the number beside it must count a
+        date. */}
     <p class="text-[var(--color-ink-light)] mt-2">
       {telferPeople.length} profiles in the Telfer line
-      &nbsp;·&nbsp; <span>{telferPeople.filter(p => p.is_deceased).length} with a death date</span>
-      &nbsp;·&nbsp; <span class="text-[var(--color-muted)]">{telferPeople.filter(p => !p.is_deceased).length} without one</span>
+      &nbsp;·&nbsp; <span>{telferPeople.filter(p => p.death_year).length} with a death date</span>
+      &nbsp;·&nbsp; <span class="text-[var(--color-muted)]">{telferPeople.filter(p => !p.death_year).length} without one</span>
       {unknownPeople.length > 0 && (
         <>
           &nbsp;·&nbsp; <span class="text-[var(--color-muted)]">{unknownPeople.length} with no dates at all</span>
