@@ -143,7 +143,10 @@ people.forEach(p => {
           </div>
           <div class="bg-[var(--color-card-bg)] border border-[var(--color-border)] rounded-xl p-4 text-center">
             <div class="text-3xl font-bold text-[var(--color-highlight)]">{deceasedCount}</div>
-            <div class="text-sm text-[var(--color-text-muted)] mt-1">With a recorded death</div>
+            {/* 2026-12-16: counts is_deceased (death YEAR or the vault's
+                deceased:true flag) — 31 more than the people index's
+                "with a death date" (death_year only). Label says which. */}
+            <div class="text-sm text-[var(--color-text-muted)] mt-1">Death recorded (year or flag)</div>
           </div>
           <div class="bg-[var(--color-card-bg)] border border-[var(--color-border)] rounded-xl p-4 text-center">
             <div class="text-3xl font-bold text-[var(--color-highlight)]">{noYearCount}</div>

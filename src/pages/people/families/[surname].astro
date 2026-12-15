@@ -95,7 +95,7 @@ const tags = [...new Set(members.flatMap((p) => (p.tags || []).filter((t) => !["
 
 <BaseLayout
   title={`${surname} Family`}
-  description={`The ${surname} family in the Telfer line — ${countLabel.replace(" · ", ", ")}${span ? ` spanning ${span}` : ""}, including ${deceased.length} with a recorded death. Part of the Telfer Family Wiki, tracing ten generations from Scotland to South Australia.`}
+  description={`The ${surname} family in the Telfer line — ${countLabel.replace(" · ", ", ")}${span ? ` spanning ${span}` : ""}, including ${deceased.length} with a death recorded (year or flag). Part of the Telfer Family Wiki, tracing ten generations from Scotland to South Australia.`}
 >
   <div class="max-w-4xl mx-auto">
     <!-- Breadcrumb -->
@@ -119,7 +119,7 @@ const tags = [...new Set(members.flatMap((p) => (p.tags || []).filter((t) => !["
             {span ? ` · spanning ${span}` : ""}
           </p>
           <div class="flex gap-2 mt-3">
-            <span class="text-xs px-3 py-1 rounded badge-deceased">{deceased.length} with a recorded death</span>
+            <span class="text-xs px-3 py-1 rounded badge-deceased">{deceased.length} with a death recorded (year or flag)</span>
             <span class="text-xs px-3 py-1 rounded border border-[var(--color-border)] text-[var(--color-muted)]">{noDeathRecord.length} awaiting dates</span>
           </div>
         </div>

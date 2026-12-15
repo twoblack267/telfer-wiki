@@ -196,7 +196,11 @@ const homeCollectionSchema = {
         </div>
         <div class="person-card rounded-lg p-3 sm:p-4 text-center">
           <div class="text-2xl sm:text-3xl font-bold font-serif text-[var(--color-heading)]">{deceasedTelfer.length}</div>
-          <div class="text-sm text-[var(--color-muted)] mt-0.5">With a recorded death</div>
+          {/* 2026-12-16: this counts is_deceased (death YEAR or the vault's
+              deceased:true flag), which is 31 more than the people index's
+              "with a death date" (death_year only). Say which measure this is
+              so the two pages cannot read as contradicting each other. */}
+          <div class="text-sm text-[var(--color-muted)] mt-0.5">Death recorded (year or flag)</div>
         </div>
         <div class="person-card rounded-lg p-3 sm:p-4 text-center">
           <div class="text-2xl sm:text-3xl font-bold font-serif text-[var(--color-heading)]">{noYearTelfer.length}</div>

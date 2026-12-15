@@ -96,7 +96,7 @@ const otherSurnames = Object.entries(surnameCounts)
 
 <BaseLayout
   title="The Telfer Family"
-  description={`The Telfer family line from Scotland to Australia — ${telferPeople.length} profiles spanning ${minYear}–${maxYear}, including ${deceasedCount} with a recorded death and ${noDeathRecordCount} with no death record, plus the ${otherSurnames.length} allied surnames who married in.`}
+  description={`The Telfer family line from Scotland to Australia — ${telferPeople.length} profiles spanning ${minYear}–${maxYear}, including ${deceasedCount} with a death recorded (year or flag) and ${noDeathRecordCount} with no death record, plus the ${otherSurnames.length} allied surnames who married in.`}
   schema={[
     {
       "@context": "https://schema.org",
@@ -122,7 +122,7 @@ const otherSurnames = Object.entries(surnameCounts)
     <h1>The Telfer Family</h1>
     <p class="text-[var(--color-ink-light)] mt-2">
       {telferPeople.length} profiles · {minYear}–{maxYear}
-      &nbsp;·&nbsp; <span class="text-[var(--color-burgundy)]">{deceasedCount} with a recorded death</span>
+      &nbsp;·&nbsp; <span class="text-[var(--color-burgundy)]">{deceasedCount} with a death recorded (year or flag)</span>
       &nbsp;·&nbsp; <span class="text-[var(--color-muted)]">{noDeathRecordCount} awaiting dates</span>
     </p>
     <p class="text-sm text-[var(--color-muted)] mt-1 italic">

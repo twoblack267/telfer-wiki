@@ -1,0 +1,756 @@
+{
+ "renamed": {
+  "james-telfer-1762": "james-telfer-living",
+  "elizabeth-telfer-living": "elizabeth-telfer-1841",
+  "joseph-francis-farrow": "joseph-farrow",
+  "kerryn-leigh-manuel": "kerryn-leigh-manuel-1975",
+  "gladys-merle-telfer-1917": "gladys-telfer",
+  "janet-lawrie": "janet-lawrie-1881",
+  "florence-nicholas-~1885": "florence-nicholas",
+  "john-james-telfer-farrow": "john-farrow",
+  "william-john-dillon": "william-dillon",
+  "aaron-ivory": "aaron-ivory-1989",
+  "adam-dillon": "adam-dillon-1870",
+  "alberta-grace-lawrie": "alberta-grace-lawrie-1882",
+  "alma-ida-sporer": "alma-ida-sporer-1880",
+  "amy-telfer-nicole": "amy-telfer",
+  "arnold-cuthbert-lawrie": "arnold-cuthbert-lawrie-1895",
+  "avis-muriel-nicholls": "avis-muriel-nicholls-1918",
+  "caroline-edna-lawrie": "caroline-edna-lawrie-1890",
+  "caroline-hosking": "caroline-hosking-1851",
+  "edward-albert-parker": "edward-albert-parker-1888",
+  "elizabeth-anne-smith": "elizabeth-smith",
+  "elspeth-young": "elspeth-young-1722",
+  "ethel-edith-telfer": "ethel-edith-telfer-1894",
+  "francis-telfer-dillon": "francis-telfer-dillon-1864",
+  "gladys-merle-telfer": "gladys-telfer",
+  "hannah-baker": "hannah-baker-1855",
+  "hazel-rose-telfer": "hazel-rose-telfer-1891",
+  "howard-lindsay-parker": "howard-lindsay-parker-1920",
+  "hugh-kelly-parker": "hugh-kelly-parker-1896",
+  "inez-priscilla-dillon": "inez-priscilla-dillon-1899",
+  "isabella-kelly": "isabella-kelly-1825",
+  "isabella-mabel-parker-carne": "isabella-mabel-parker-carne-1895",
+  "jared-ivory": "jared-ivory-1993",
+  "joel-ivory": "joel-ivory-1986",
+  "julia-matilda-seebohm": "julia-matilda-seebohm-1876",
+  "lauren-ivory": "lauren-ivory-1994",
+  "martha-allen": "martha-allen-1840",
+  "mina-evelyn-parker": "mina-evelyn-parker-1897",
+  "paul-ivory": "paul-ivory-1955",
+  "robert-dunlop-lawrie": "robert-dunlop-lawrie-1850",
+  "stella-winifred-parker": "stella-winifred-parker-1899",
+  "thomas-cleveland-dillon": "thomas-cleveland-dillon-1900",
+  "timothy-telfer": "timothy-telfer-1959",
+  "zabella-telfer": "zabella-telfer-2019",
+  "david-telfer-merrick": "david-telfer-merrick-2000",
+  "agnes-telfer": "agnes-telfer-1848",
+  "andrew-telfer-living": "andrew-telfer",
+  "jane-sophie-smith": "jane-sophie-smith-1866",
+  "beth-telfer": "beth-telfer-1946",
+  "ian-telfer": "ian-telfer-1947",
+  "janet-dunlop-living": "janet-dunlop-1811",
+  "amy-ellen-telfer": "amy-telfer-1884",
+  "john-robert-telfer": "john-telfer-robert"
+ },
+ "ambiguous": [
+  [
+   "john-lawrie",
+   "john lawrie",
+   [
+    "john-lawrie-1810",
+    "john-lawrie-1840",
+    "john-lawrie-1845"
+   ]
+  ],
+  [
+   "margaret-telfer-1802",
+   "margaret telfer",
+   [
+    "margaret-telfer-1829",
+    "margaret-telfer-1962",
+    "margaret-telfer-living"
+   ]
+  ],
+  [
+   "william-telfer-living",
+   "william telfer",
+   [
+    "william-telfer-1811",
+    "william-telfer-1841",
+    "william-telfer-1847"
+   ]
+  ],
+  [
+   "john-lawrie-living",
+   "john lawrie",
+   [
+    "john-lawrie-1810",
+    "john-lawrie-1840",
+    "john-lawrie-1845"
+   ]
+  ],
+  [
+   "margaret-telfer-1807",
+   "margaret wright telfer",
+   [
+    "margaret-telfer-1810",
+    "margaret-telfer-1869"
+   ]
+  ]
+ ],
+ "deleted": [
+  [
+   "aaron-ivory-1989",
+   "aaron paul ivory"
+  ],
+  [
+   "amy-telfer",
+   "amy nicole telfer"
+  ],
+  [
+   "elizabeth-beattie-telfer-1871",
+   "elizabeth beattie telfer (1871\u20131948)"
+  ],
+  [
+   "elizabeth-farrow",
+   "elizabeth farrow"
+  ],
+  [
+   "francis-telfer-1768",
+   "francis telfer (1768\u20131836)"
+  ],
+  [
+   "jared-ivory-1993",
+   "jared mitchell ivory"
+  ],
+  [
+   "joel-ivory-1986",
+   "joel matthew ivory"
+  ],
+  [
+   "john-telfer-1877",
+   "john ernest telfer (1877\u20131877)"
+  ],
+  [
+   "karina-ivory",
+   "karina ivory"
+  ],
+  [
+   "lauren-ivory-1994",
+   "lauren maree ivory"
+  ],
+  [
+   "sheryle-telfer-1961",
+   "sheryle joy telfer"
+  ],
+  [
+   "john-smith",
+   "john james smith (1871\u20131943)"
+  ],
+  [
+   "donald-fatchen",
+   "donald rex fatchen"
+  ],
+  [
+   "joseph-farrow",
+   "joseph francis farrow"
+  ],
+  [
+   "frederick-parker",
+   "frederick parker"
+  ],
+  [
+   "elizabeth-telfer",
+   "elizabeth lillian telfer"
+  ],
+  [
+   "elisabeth-telfer-1806",
+   "elisabeth telfer"
+  ],
+  [
+   "john-telfer-1791",
+   "john telfer"
+  ],
+  [
+   "john-dillon",
+   "john boswell dillon"
+  ],
+  [
+   "esther-farrow",
+   "esther farrow"
+  ],
+  [
+   "robert-farrow",
+   "robert farrow"
+  ],
+  [
+   "geoffrey-telfer",
+   "geoffrey francis telfer"
+  ],
+  [
+   "david-telfer",
+   "david lyndon telfer"
+  ],
+  [
+   "helen-telfer",
+   "helen telfer"
+  ],
+  [
+   "doris-elma-telfer-1919",
+   "doris elma telfer"
+  ],
+  [
+   "frederick-parker-1838",
+   "frederick parker"
+  ],
+  [
+   "ann-telfer",
+   "ann telfer"
+  ],
+  [
+   "jessie-telfer",
+   "jessie telfer"
+  ],
+  [
+   "johnnie-telfer",
+   "johnnie telfer"
+  ],
+  [
+   "robina-telfer",
+   "robina telfer"
+  ],
+  [
+   "charles-farrow-jr-~1865",
+   "charles farrow jr"
+  ],
+  [
+   "adam-murray",
+   "adam murray"
+  ],
+  [
+   "albert-telfer",
+   "albert george telfer"
+  ],
+  [
+   "alfred-george-stribling",
+   "alfred george stribling"
+  ],
+  [
+   "amy-farrow-stribling",
+   "amy farrow stribling"
+  ],
+  [
+   "ann-taylor",
+   "ann taylor"
+  ],
+  [
+   "arthur-clifford-stribling",
+   "arthur clifford stribling"
+  ],
+  [
+   "caroline-telfer",
+   "caroline amelia telfer"
+  ],
+  [
+   "charles-farrow",
+   "charles farrow"
+  ],
+  [
+   "clarice-may-telfer",
+   "clarice may telfer"
+  ],
+  [
+   "colin-telfer",
+   "colin roy telfer"
+  ],
+  [
+   "dinah-flavel",
+   "dinah flavel"
+  ],
+  [
+   "dinah-flavel-paynter",
+   "dinah flavel paynter"
+  ],
+  [
+   "doris-elma-telfer",
+   "doris elma telfer"
+  ],
+  [
+   "douglas-telfer",
+   "douglas telfer"
+  ],
+  [
+   "elizabeth-hannah-telfer",
+   "elizabeth hannah telfer"
+  ],
+  [
+   "elizabeth-oliver",
+   "elizabeth oliver"
+  ],
+  [
+   "elizabeth-telfer-farrow-holloway",
+   "elizabeth telfer farrow holloway"
+  ],
+  [
+   "emily-amelia-telfer",
+   "emily amelia telfer"
+  ],
+  [
+   "ernest-telfer",
+   "ernest telfer"
+  ],
+  [
+   "esther-cowan",
+   "esther cowan"
+  ],
+  [
+   "esther-farrow-latter",
+   "esther farrow latter"
+  ],
+  [
+   "esther-telfer-smith",
+   "esther telfer smith"
+  ],
+  [
+   "ethel-jean-telfer",
+   "ethel jean telfer"
+  ],
+  [
+   "eva-rowena-telfer",
+   "eva rowena telfer"
+  ],
+  [
+   "floris-telfer",
+   "floris telfer"
+  ],
+  [
+   "francis-telfer-paynter",
+   "francis telfer paynter"
+  ],
+  [
+   "francis-telfer-smith",
+   "francis telfer smith"
+  ],
+  [
+   "george-hope-farrow",
+   "george hope farrow"
+  ],
+  [
+   "george-sidney-gilbert-stribling",
+   "george sidney gilbert stribling"
+  ],
+  [
+   "george-telfer",
+   "george telfer"
+  ],
+  [
+   "herbert-dougal-telfer",
+   "herbert dougal telfer"
+  ],
+  [
+   "james-robert-telfer",
+   "james robert telfer"
+  ],
+  [
+   "james-telfer-of-sorbietrees",
+   "james telfer (of sorbietrees)"
+  ],
+  [
+   "james-dillon",
+   "james telfer dillon"
+  ],
+  [
+   "jane-murray-farrow",
+   "jane murray farrow"
+  ],
+  [
+   "janet-welsh",
+   "janet welsh"
+  ],
+  [
+   "jean-murray",
+   "jean murray"
+  ],
+  [
+   "jenet-telfer",
+   "jenet telfer"
+  ],
+  [
+   "john-murray",
+   "john murray"
+  ],
+  [
+   "john-telfer-of-castleton",
+   "john telfer (of castleton)"
+  ],
+  [
+   "joyce-telfer",
+   "joyce telfer"
+  ],
+  [
+   "lindsay-telfer",
+   "lindsay telfer"
+  ],
+  [
+   "margaret-dougal-smith",
+   "margaret dougal smith"
+  ],
+  [
+   "maria-clara-telfer",
+   "maria clara telfer"
+  ],
+  [
+   "marian-cornish",
+   "marian telfer cornish"
+  ],
+  [
+   "martha-henstridge",
+   "martha henstridge"
+  ],
+  [
+   "martha-cameron",
+   "martha telfer cameron"
+  ],
+  [
+   "mary-jane-paynter",
+   "mary jane paynter"
+  ],
+  [
+   "murray-telfer",
+   "murray john telfer"
+  ],
+  [
+   "richard-paynter",
+   "richard paynter"
+  ],
+  [
+   "ruth-penna",
+   "ruth penna"
+  ],
+  [
+   "sarah-jacobs",
+   "sarah jacobs"
+  ],
+  [
+   "sheryle-telfer",
+   "sheryle telfer"
+  ],
+  [
+   "shirley-telfer",
+   "shirley edna telfer"
+  ],
+  [
+   "sophia-webster",
+   "sophia webster"
+  ],
+  [
+   "sydney-parker",
+   "sydney hugh parker"
+  ],
+  [
+   "vernon-ray-st-clair-telfer",
+   "vernon ray st. clair telfer"
+  ],
+  [
+   "vida-telfer",
+   "vida telfer"
+  ],
+  [
+   "violet-hope-telfer",
+   "violet hope telfer"
+  ],
+  [
+   "wilhelm-seebohm",
+   "wilhelm seebohm"
+  ],
+  [
+   "william-john-baker",
+   "william john baker"
+  ],
+  [
+   "charles-masters",
+   "charles masters"
+  ],
+  [
+   "martha-masters",
+   "martha masters"
+  ],
+  [
+   "emma-masters",
+   "emma jane masters"
+  ],
+  [
+   "frederick-masters",
+   "frederick charles masters"
+  ],
+  [
+   "james-masters",
+   "james masters"
+  ],
+  [
+   "jemima-masters",
+   "jemima williams masters"
+  ],
+  [
+   "mary-masters",
+   "mary ellen masters"
+  ],
+  [
+   "william-masters",
+   "william williams masters"
+  ],
+  [
+   "melville-telfer",
+   "melville bruce telfer"
+  ],
+  [
+   "rita-telfer",
+   "rita joyce telfer"
+  ],
+  [
+   "james-alexander-alcorn",
+   "james alexander alcorn"
+  ],
+  [
+   "john-koppio-telfer",
+   "john koppio telfer"
+  ],
+  [
+   "trevor-andrew-thomson",
+   "trevor andrew thomson"
+  ],
+  [
+   "robert-telfer",
+   "robert telfer"
+  ],
+  [
+   "clara-blanche-telfer",
+   "clara blanche telfer"
+  ],
+  [
+   "joseph-watson",
+   "joseph watson"
+  ],
+  [
+   "elva-may-southwood",
+   "elva may southwood"
+  ],
+  [
+   "robert-telfer-dillon",
+   "robert telfer dillon"
+  ],
+  [
+   "rose-rankin",
+   "rose isabel margaret paynter (rankin)"
+  ],
+  [
+   "alfred-edward-lillecrapp",
+   "alfred edward lillecrapp"
+  ],
+  [
+   "hannah-peacock",
+   "hannah peacock"
+  ],
+  [
+   "herbert-clifford-holloway",
+   "herbert clifford holloway"
+  ],
+  [
+   "emma-turner",
+   "emma turner"
+  ],
+  [
+   "mary-ann-dillon",
+   "mary ann dillon"
+  ],
+  [
+   "kenneth-telfer",
+   "kenneth telfer"
+  ],
+  [
+   "reginald-masters-telfer",
+   "reginald masters telfer"
+  ],
+  [
+   "esther-jane-telfer",
+   "esther jane telfer"
+  ],
+  [
+   "james-edgerston-telfer",
+   "james edgerston telfer"
+  ],
+  [
+   "mary-bayes-farrow",
+   "mary bayes farrow"
+  ],
+  [
+   "isabella-telfer",
+   "isabella lucieton telfer"
+  ],
+  [
+   "elizabeth-hannah",
+   "elizabeth hannah"
+  ],
+  [
+   "elizabeth-telfer-farrow",
+   "elizabeth telfer farrow"
+  ],
+  [
+   "sophia-parker",
+   "sophia parker"
+  ],
+  [
+   "eva-agnes-farrow",
+   "eva agnes farrow"
+  ],
+  [
+   "gilbert-telfer",
+   "gilbert telfer"
+  ],
+  [
+   "esther-jane",
+   "esther jane"
+  ],
+  [
+   "jessie-sargent",
+   "jessie sargent"
+  ],
+  [
+   "reginald-telfer",
+   "reginald telfer"
+  ],
+  [
+   "malcolm-george-telfer",
+   "malcolm george telfer"
+  ],
+  [
+   "betty-hutton",
+   "betty hutton"
+  ],
+  [
+   "caroline-edna",
+   "caroline edna"
+  ],
+  [
+   "clara-blanche-lane",
+   "clara blanche lane"
+  ],
+  [
+   "robert-telfer-1907",
+   "robert telfer"
+  ],
+  [
+   "edwin-telfer-1888",
+   "edwin telfer"
+  ],
+  [
+   "doris-elma-rowe",
+   "doris elma rowe"
+  ],
+  [
+   "emily-amelia-barton",
+   "emily amelia barton"
+  ],
+  [
+   "ethel-jean-mcmurtrie",
+   "ethel jean mcmurtrie"
+  ],
+  [
+   "gladys-merle-pedler",
+   "gladys merle pedler"
+  ],
+  [
+   "james-telfer-sorbietrees",
+   "james telfer sorbietrees"
+  ],
+  [
+   "george-wright",
+   "george wright"
+  ],
+  [
+   "caroline-masters",
+   "caroline masters"
+  ],
+  [
+   "elizabeth-beattie",
+   "elizabeth beattie"
+  ],
+  [
+   "elizabeth-hutton",
+   "elizabeth hutton"
+  ],
+  [
+   "hannah-peacock-1840",
+   "hannah peacock"
+  ],
+  [
+   "robert-telfer-1837",
+   "robert telfer"
+  ],
+  [
+   "susan-burton-1845",
+   "susan burton"
+  ],
+  [
+   "murray-telfer-1911",
+   "murray telfer"
+  ],
+  [
+   "amy-farrow",
+   "amy farrow"
+  ],
+  [
+   "clarice-may-fatchen",
+   "clarice may fatchen"
+  ],
+  [
+   "hannah-peacock-living",
+   "hannah peacock"
+  ],
+  [
+   "mary-anne-mcintyre-anne",
+   "mary anne mcintyre"
+  ],
+  [
+   "margaret-wright-living",
+   "margaret wright"
+  ],
+  [
+   "margaret-wright-1807",
+   "margaret wright"
+  ],
+  [
+   "elizabeth-hutton-1774-1774",
+   "elizabeth hutton"
+  ],
+  [
+   "alberta-grace",
+   "alberta grace"
+  ],
+  [
+   "janet-welsh-1835",
+   "janet welsh"
+  ],
+  [
+   "reginald-telfer-1923",
+   "reginald telfer"
+  ],
+  [
+   "ruth-penna-1855",
+   "ruth penna"
+  ],
+  [
+   "shirley-edna-parker",
+   "shirley edna parker"
+  ],
+  [
+   "vida-templer",
+   "vida templer"
+  ],
+  [
+   "william-webster",
+   "william webster"
+  ]
+ ]
+}
