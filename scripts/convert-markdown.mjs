@@ -398,12 +398,26 @@ function roleValue(raw) {
   return first;
 }
 
+// A Role / Occupation value can WRAP across lines in the vault — e.g.
+//   **Role:** Younger son of [[Francis Adam Telfer (1875–1955)]] and Clara Ann
+//   Millicent Dunn; husband of
+//   Emily Alice Michell
+//   **Born:** 27 March 1911 …
+// A `([^\n]+)` capture stopped at the newline mid-sentence and the live page
+// shipped "…husband of" with the spouse's name amputated (card tw-2026-12-15-002).
+// Capture the first line plus any following lines that are NOT a new `**Label:**`
+// block, then collapse the wrap back into one space-joined sentence.
 function extractRoles(body) {
   if (!body) return [];
   const out = [];
   for (const label of ['Role', 'Occupation']) {
-    const m = body.match(new RegExp(`\\*\\*${label}[:\\s]+\\*\\*([^\\n]+)`, 'i'));
-    if (m) { const v = roleValue(m[1]); if (v) out.push(v); }
+    const m = body.match(
+      new RegExp(`\\*\\*${label}[:\\s]+\\*\\*([\\s\\S]*?)(?=\\n\\s*\\n|\\n\\s*\\*\\*[A-Z][^*\\n]{0,30}:\\*\\*|$)`, 'i')
+    );
+    if (m) {
+      const v = roleValue(String(m[1]).replace(/\s*\n\s*/g, ' ').trim());
+      if (v) out.push(v);
+    }
   }
   return out;
 }

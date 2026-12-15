@@ -623,8 +623,12 @@ const spouseMatch = spouseTable ? spouseTrailing(spouseTable) : spouseBodyLine;
 // survives is bookkeeping or a bare label. The relationship is already in the Family
 // table, so losing the phrase costs a searcher nothing.
 const cleanRoleText = (() => {
+  // `"$2" || "$1"` in a template literal is just the truthy string "$2" — every
+  // wikilink became the literal text "$2", so "[[Francis Adam Telfer (1875–1955)]]"
+  // rendered as "$2" and the alias-less link vanished. Pick the alias when there
+  // is one, otherwise the target. (card tw-2026-12-15-002)
   let t = String(roleMatch?.[1] || "")
-    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, "$2" || "$1")
+    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, target, alias) => alias || target)
     .trim();
   if (!t) return "";
   // THE OWNER'S NAME DOES NOT BELONG ON EVERY PAGE. Roles were written as
