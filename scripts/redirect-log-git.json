@@ -99,13 +99,6 @@
     "reason": "Duplicate with a misspelled middle name. The vault profile is Angelina Ellen Telfer, b. 17 Apr 1988 Tumby Bay. This one reads 'Elen', a transcription slip, not a second child."
   },
   {
-    "from": "ann-telfer",
-    "to": "john-telfer-1847",
-    "matched_by": "removed-declared",
-    "display_name": "Ann Telfer",
-    "reason": "Fabricated child of the Ann Taylor stub. No standalone daughter named Ann in this family — every 'Ann Telfer' in the books is a MIDDLE name (Susan Ann, Mary Ann, Sarah Ann, Sandra Ann). Empty 212-byte shell with no dates."
-  },
-  {
     "from": "anna-kate-nicholson",
     "to": "anna-nicholson",
     "matched_by": "removed-declared",
@@ -136,13 +129,6 @@
     "to": "avis-muriel-nicholls-1918",
     "matched_by": "display_name",
     "display_name": "Avis Muriel Nicholls"
-  },
-  {
-    "from": "beryl-ruth-telfer-1949",
-    "to": "miriam-ruth-telfer-1949",
-    "matched_by": "removed-declared",
-    "display_name": "miriam-ruth-telfer-1949",
-    "reason": "Phantom duplicate, not a real person. 'Beryl Ruth Telfer' was produced by OCR corruption of 'Miriam Ruth Telfer, b. 5 Jul 1949' in the 2008 Supplement's scan-derived text layer. Two independent sources print Miriam Ruth: the Supplement's own Reginald/Edwin block and the Borders text layer. Miriam Ruth already has her own profile (miriam-ruth-telfer-1949), correctly parented to Edwin Roy Telfer. The phantom carried a wrong father link that was ALSO poisoning Brenda Janice and Lyndell Marie's parentage. Visitors land on the real person."
   },
   {
     "from": "beth-telfer",
@@ -863,13 +849,6 @@
     "reason": "Bare-name URL that once resolved. Same class as adam-murray: the undated duplicate was retired by the duplicate-identity gate (commit bd834e0) with no declared successor URL, so the bare URL 404s. The person is published at john-telfer-of-castleton-1731. A URL rename, not a removal."
   },
   {
-    "from": "johnnie-telfer",
-    "to": "john-telfer-1847",
-    "matched_by": "removed-declared",
-    "display_name": "Johnnie Telfer",
-    "reason": "Fabricated child of the Ann Taylor stub. 'Johnnie' returns ZERO hits across all three book texts. Empty 228-byte shell with no dates."
-  },
-  {
     "from": "jono-telfer",
     "to": "jonathon-telfer",
     "matched_by": "removed-declared",
@@ -1297,13 +1276,6 @@
     "to": "robert-telfer-dillon-1862",
     "matched_by": "vault_file",
     "display_name": "Robert Telfer Dillon"
-  },
-  {
-    "from": "robina-telfer",
-    "to": "john-telfer-1847",
-    "matched_by": "removed-declared",
-    "display_name": "Robina Telfer",
-    "reason": "Fabricated child of the Ann Taylor stub. The only 'Robina' in the books belongs to the Scottish Newcastleton branch (Borders p.361), not the South Australian 1847 line. Empty 224-byte shell with no dates."
   },
   {
     "from": "rose-rankin",
