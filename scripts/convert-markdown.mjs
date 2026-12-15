@@ -384,10 +384,28 @@ function parseRelationships(relStr) {
   return result;
 }
 
+// A role/occupation value is what follows the label on the SAME line, up to the
+// next pipe-separated field. The summary line is `**Born:** … | **Died:** … |
+// **Occupation:** ? | **Buried:** Unknown` — a `(.+?)$` capture took the
+// remaining fields too, so an unknown occupation rendered as the job title
+// "? | **Buried:** Unknown" on the live page (found 2026-12-15).
+// A placeholder is not a value (wiki rules: "a dash is not a value — blank the cell").
+function roleValue(raw) {
+  const first = String(raw).split(/\s*\|\s*\*\*/)[0].replace(/\s*\|\s*$/, '').trim();
+  if (!first) return '';
+  if (/^[-—–?]+$/.test(first)) return '';
+  if (/^(unknown|unk\.?|not known|unverified|n\/a)$/i.test(first)) return '';
+  return first;
+}
+
 function extractRoles(body) {
   if (!body) return [];
-  const match = body.match(/\*\*Role[:\s]+\*\*(.+?)(?:\n|$)/i);
-  return match ? [match[1].trim()] : [];
+  const out = [];
+  for (const label of ['Role', 'Occupation']) {
+    const m = body.match(new RegExp(`\\*\\*${label}[:\\s]+\\*\\*([^\\n]+)`, 'i'));
+    if (m) { const v = roleValue(m[1]); if (v) out.push(v); }
+  }
+  return out;
 }
 
 // Body-table BIOLOGICAL relationships (added 2026-10-28).
@@ -1310,7 +1328,10 @@ function main() {
       existing.vault_file = entry.vault_file;
       existing.tags = entry.tags;
       existing.relationships = entry.relationships;
-      existing.roles = entry.roles.length > 0 ? entry.roles : (existing.roles || []);
+      // THE VAULT IS TRUTH. This used to fall back to `existing.roles` whenever the
+      // vault produced none, so a deleted occupation value (e.g. "?") could never be
+      // corrected in the vault — the merge quietly reinstated it on every regen.
+      existing.roles = entry.roles;
       if (entry.body_markdown && entry.body_markdown.trim()) {
         existing.body_markdown = entry.body_markdown;
         existing.body_stripped = entry.body_stripped;

@@ -559,6 +559,18 @@ const filteredRedirects = uniqueRedirects.filter(r => {
 // whole point is that a person whose page was removed still resolves to a real
 // page, without the site publishing them. See src/data/privacy-exclusions.mjs.
 let REMOVED_DECLARED = new Set();
+// DECLARED_GONE: removed-redirects entries declared with to:null — "this person
+// was withdrawn and has NO successor". No alias rule may redirect such a URL to
+// somebody else: that would send a reader to a different person under the name of
+// a removed one. Measured 2026-12-15: eric-john-telfer was removed as a sourceless
+// shell (child of John Telfer 1840); the middle-name alias rule emitted
+// eric-john-telfer -> eric-telfer, a DIFFERENT Eric John Telfer (child of Charles),
+// because the ambiguity bucket is keyed by name+year and could not see it.
+let DECLARED_GONE = new Set();
+try {
+  const removedJson = JSON.parse(fs.readFileSync('src/data/removed-redirects.json', 'utf-8')).removed || {};
+  DECLARED_GONE = new Set(Object.entries(removedJson).filter(([, v]) => v && v.to === null).map(([k]) => k));
+} catch { /* the REMOVED_DECLARED block below reports an unreadable file */ }
 try {
   const removedJson = JSON.parse(fs.readFileSync('src/data/removed-redirects.json', 'utf-8')).removed || {};
   REMOVED_DECLARED = new Set(Object.keys(removedJson));
@@ -716,6 +728,12 @@ for (const p of people) {
     // A real page always wins: never shadow another person's URL.
     if (canonicalSlugs.has(from)) {
       MIDDLE_NAME_WITHHELD.push({ alias: from, holders: [from, p.slug], why: 'real page' });
+      continue;
+    }
+    // A declared-gone URL (removed-redirects to:null) has NO successor. Emitting
+    // an alias for it here would point a removed person's URL at a namesake.
+    if (DECLARED_GONE.has(from)) {
+      MIDDLE_NAME_WITHHELD.push({ alias: from, holders: [p.slug], why: 'declared gone (to:null) — no successor' });
       continue;
     }
     // Same first+last(+year) for two different people -> the guess is ambiguous.

@@ -22,8 +22,8 @@
       "corrections_log": "2026-10-25 \u2014 CORRECTION: Esther Naomi Lynette Telfer birth year 1983 \u2192 1993 (OCR misread, two sources agree)"
     },
     "ann-taylor-1856": {
-      "to": "john-telfer-1847",
-      "reason": "Fabricated spouse. No 'Ann Taylor' exists in any of the three gold books; her stated husband 'John Telfer (1847-1923)' does not exist either (all three books give 1847-1929 and print his marriage to Caroline Amelia Masters six times in the Supplement alone). Her nine children have no book support. Visitors land on the man her stub was wrongly attached to.",
+      "to": null,
+      "reason": "Fabricated spouse, fully withdrawn. No 'Ann Taylor' exists in any of the three gold books; her stated husband 'John Telfer (1847-1923)' does not exist either (all three books give 1847-1929 and print his marriage to Caroline Amelia Masters six times in the Supplement alone). Her nine children have no book support. She has NO successor: pointing her at john-telfer-1847 would hand a visitor the man the stub was wrongly attached to, implying a relationship the books deny. Left a 410-style gone page, matching ann-taylor.",
       "date": "2026-09-22",
       "corrections_log": "2026-09-22 \u2014 REMOVED: \"Ann Taylor (~1856\u2013?)\" and four fabricated children (books contradict the vault)"
     },

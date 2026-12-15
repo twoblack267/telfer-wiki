@@ -363,15 +363,24 @@ function main() {
   // was accounted for. Resolve the baseline slug through the redirect log first;
   // a rename is only excused when the redirect actually lands on a live profile,
   // so a genuine disappearance still fails loudly.
-  const REDIRECT_LOG = resolvePath(HERE, "redirect-log.json");
+  // generate-redirects.mjs REBUILDS redirect-log.json from current fields every
+  // run, so a slug RENAME (old slug -> corrected slug) falls out of it. The
+  // rename record that survives regeneration is redirect-log-git.json, written
+  // by emit-git-slug-redirects.mjs from the git diff. Read BOTH logs; the same
+  // rule still applies — a rename is only excused when the chain lands on a
+  // live profile.
   const redirects = new Map();
-  try {
-    const log = JSON.parse(readFileSync(REDIRECT_LOG, "utf-8"));
-    for (const r of Array.isArray(log) ? log : []) {
-      if (r && r.from && r.to) redirects.set(String(r.from), String(r.to));
+  for (const name of ["redirect-log.json", "redirect-log-git.json"]) {
+    try {
+      const log = JSON.parse(readFileSync(resolvePath(HERE, name), "utf-8"));
+      for (const r of Array.isArray(log) ? log : []) {
+        if (r && r.from && r.to && !redirects.has(String(r.from))) {
+          redirects.set(String(r.from), String(r.to));
+        }
+      }
+    } catch {
+      // Missing log — every vanished slug is judged as-is.
     }
-  } catch {
-    // No redirect log — every vanished slug is judged as-is.
   }
   const redirectTarget = (slug) => {
     let cur = slug;

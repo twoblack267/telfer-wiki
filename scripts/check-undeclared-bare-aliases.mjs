@@ -35,6 +35,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { PRIVACY_STRIP_SLUGS } from '../src/data/privacy-exclusions.mjs';
 
 const REPO = path.resolve(new URL('..', import.meta.url).pathname);
 const JSON_REL = 'src/data/people.json';
@@ -136,6 +137,72 @@ if (liveAndRemoved.length > 0) {
   console.error(`FIX — delete the stale ledger entry (the page is the canonical URL; nothing to redirect),`);
   console.error(`or if the page really is a retired one, remove it from people.json and rename the slug.`);
   console.error(`A served slug with a removed record is a contradiction: the emitter silently skips it, so the ledger is dead data.`);
+  process.exit(1);
+}
+
+// --- every withdrawn page must have a ledger entry, and vice versa -----------
+// (Steve's ask, 2026-12-15.) kelson-telfer-1946 was served as a "Record withdrawn"
+// page with a removed-redirects `to: null` entry but NO redirect-log row, so the
+// ledger and the served layer could drift apart without any gate noticing.
+// Two directions, both fail-closed:
+//   A. a withdrawn page served in dist/people/<slug>/ must be declared with
+//      `to: null` in src/data/removed-redirects.json (otherwise the emitter will
+//      stop emitting its page on the next regen and it silently becomes a 404);
+//   B. a `to: null` declaration must match what is served: either a withdrawn
+//      page (A) or a privacy-withdrawn slug that deliberately gets no page at all
+//      (PRIVACY_STRIP_SLUGS — the never-publish list; a 404 is the honest answer).
+
+let removedLedger = {};
+try {
+  removedLedger = JSON.parse(fs.readFileSync(DECL, 'utf8')).removed || {};
+} catch (e) {
+  console.error(`✋ could not read removed-redirects.json: ${e.message}. Cannot measure.`);
+  process.exit(2);
+}
+const withdrawnServed = new Set();
+const disambigServed = new Set();
+for (const entry of fs.readdirSync(DIST)) {
+  const f = path.join(DIST, entry, 'index.html');
+  try {
+    if (!fs.existsSync(f)) continue;
+    const html = fs.readFileSync(f, 'utf8');
+    if (/<title>[^<]*Record withdrawn/i.test(html)) withdrawnServed.add(entry);
+    // A disambiguation page ("John Dillon — which one?") is the other honest answer
+    // for a to:null ledger entry: the bare name fits more than one person, so the
+    // reader picks. generate-disambiguation.mjs emits these.
+    if (/<title>[^<]*— which one\?/i.test(html)) disambigServed.add(entry);
+  } catch { /* unreadable: the withdrawn-names gate reports it */ }
+}
+const nullLedger = new Set(Object.entries(removedLedger).filter(([, v]) => v && v.to === null).map(([k]) => k));
+
+const withdrawnNoLedger = [...withdrawnServed].filter((s) => !nullLedger.has(s)).sort();
+if (withdrawnNoLedger.length > 0) {
+  console.error(`\n❌ ${withdrawnNoLedger.length} withdrawn page(s) served in dist/people/ with NO ledger entry:`);
+  for (const s of withdrawnNoLedger) console.error(`   • /people/${s}/  (Record withdrawn page, but not declared in src/data/removed-redirects.json with "to": null)`);
+  console.error(`\nFIX — add "${withdrawnNoLedger[0]}": { "to": null, "reason": "<why no successor exists>", "date": "<YYYY-MM-DD>", "corrections_log": "<heading>" }`);
+  console.error(`to src/data/removed-redirects.json. A withdrawn page whose ledger entry is missing will be`);
+  console.error(`dropped on the next regen (emit-git-slug-redirects skips it) and the URL silently 404s.`);
+  process.exit(1);
+}
+
+// The never-publish list names birth-year slugs (aaron-ivory-1989); the removed
+// ledger for a privacy withdrawal holds the BARE alias (aaron-ivory). Match on
+// either form, same rule as emit-git-slug-redirects.mjs:isNeverPublishSlug.
+function isNeverPublish(slug) {
+  if (PRIVACY_STRIP_SLUGS.has(slug)) return true;
+  for (const p of PRIVACY_STRIP_SLUGS) {
+    if (p.startsWith(slug + '-')) return true;
+  }
+  return false;
+}
+
+const nullUnserved = [...nullLedger].filter((s) => !withdrawnServed.has(s) && !disambigServed.has(s) && !isNeverPublish(s)).sort();
+if (nullUnserved.length > 0) {
+  console.error(`\n❌ ${nullUnserved.length} "to": null ledger entry(ies) match NO served withdrawn page:`);
+  for (const s of nullUnserved) console.error(`   • /people/${s}/  (declared gone, but no Record-withdrawn page is served for it)`);
+  console.error(`\nFIX — a "to": null declaration must match what is served: either a Record-withdrawn page in`);
+  console.error(`dist/people/<slug>/, or a PRIVACY_STRIP_SLUGS entry (which deliberately gets NO page — a 404).`);
+  console.error(`If the page was served before and is now absent, either re-emit it or delete the stale declaration.`);
   process.exit(1);
 }
 

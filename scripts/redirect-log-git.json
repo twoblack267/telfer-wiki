@@ -99,13 +99,6 @@
     "reason": "Duplicate with a misspelled middle name. The vault profile is Angelina Ellen Telfer, b. 17 Apr 1988 Tumby Bay. This one reads 'Elen', a transcription slip, not a second child."
   },
   {
-    "from": "ann-taylor-1856",
-    "to": "john-telfer-1847",
-    "matched_by": "removed-declared",
-    "display_name": "john-telfer-1847",
-    "reason": "Fabricated spouse. No 'Ann Taylor' exists in any of the three gold books; her stated husband 'John Telfer (1847-1923)' does not exist either (all three books give 1847-1929 and print his marriage to Caroline Amelia Masters six times in the Supplement alone). Her nine children have no book support. Visitors land on the man her stub was wrongly attached to."
-  },
-  {
     "from": "ann-telfer",
     "to": "john-telfer-1847",
     "matched_by": "removed-declared",
@@ -1086,9 +1079,15 @@
   },
   {
     "from": "margaret-dougal-smith",
-    "to": "margaret-dougal-smith-1868",
+    "to": "margaret-dougal-smith-1867",
     "matched_by": "vault_file",
     "display_name": "Margaret Dougal Smith"
+  },
+  {
+    "from": "margaret-dougal-smith-1868",
+    "to": "margaret-dougal-smith-1867",
+    "matched_by": "display_name",
+    "display_name": "Margaret Dougal Smith (1867–1961)"
   },
   {
     "from": "margaret-telfer-1801",
