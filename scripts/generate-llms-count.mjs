@@ -50,6 +50,8 @@ const COUNT_LINE = /(All) (\d+) (individuals documented on the site[^\n]*)/i;
 /** The line in llms.txt that states how many pages carry robots noindex. */
 const NOINDEX_LINE = /(A small number of pages can be deliberately privacy-noindexed[^\n]*?)(?: The current noindex set[^\n]*)?$/im;
 const NOINDEX_STATE = /\*\*Currently \d+ person pages? (?:is|are),? carrying[^\n]*\n\n?/i;
+/** One "Currently N person pages ... withdrawn from publication entirely" claim. */
+const NOINDEX_CLAIMS = /\*\*Currently \d+ person pages? (?:is|are)[^*]*withdrawn[^*]*\*\*/gi;
 
 function fail(msg) {
   console.error(`❌ generate-llms-count: ${msg}`);
@@ -85,8 +87,19 @@ try {
   // publish "no person page is noindexed" while six pages carry the tag. Resolve the
   // spread against PRIVACY_STRIP_SLUGS and only use literals when it is a real list.
   const stripMatch = src.match(/export const PRIVACY_STRIP_SLUGS\s*=\s*new Set\(([\s\S]*?)\)\s*;/);
+  // Comments are NOT slugs. The list carries a quoted owner quote inside a
+  // comment ("I want their date of birth in their full names.") and the naive
+  // string-literal scan counted it as a 7th withheld person, publishing
+  // "Currently 7 person pages are withdrawn" on a list of six. Strip JS
+  // comments before harvesting literals — card itcrew-20261215-1.
+  const stripComments = (body) =>
+    body.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
   const literals = (body) =>
-    new Set([...body.matchAll(/['"]([^'"]+)['"]/g)].map((x) => x[1]));
+    new Set(
+      [...stripComments(body).matchAll(/['"]([^'"]+)['"]/g)]
+        .map((x) => x[1])
+        .filter((s) => /^[a-z0-9-]+$/i.test(s))
+    );
   const m = src.match(/export const NOINDEX_SLUGS\s*=\s*new Set\(([\s\S]*?)\)\s*;/);
   if (!m) fail(`could not parse NOINDEX_SLUGS from ${PRIVACY}`);
   if (m[1].includes("PRIVACY_STRIP_SLUGS")) {
@@ -109,9 +122,13 @@ const rewriteNoindex = (content) => {
   if (!NOINDEX_LINE.test(content)) {
     return { ok: false, detail: "no privacy-noindexed reference line found" };
   }
+  // A stale build once left THREE copies of the state sentence concatenated in
+  // the one bullet (6 / 8 / 7). The old replace() caught only the first, so the
+  // guard saw its claim present and called it clean. Collapse EVERY copy, then
+  // append the one correct sentence — card itcrew-20261215-1.
   const out = content
-    .replace(NOINDEX_STATE, "")
-    .replace(NOINDEX_LINE, (m0, base) => `${base.trim()} ${sentence}`);
+    .replace(NOINDEX_CLAIMS, "")
+    .replace(NOINDEX_LINE, (m0, base) => `${base.trim().replace(/\s+$/, "")} ${sentence}`);
   return { ok: true, out, detail: `noindex count -> ${noindexCount}` };
 };
 
@@ -162,12 +179,16 @@ const NOINDEX_CLAIM = new RegExp(
     ? "Currently no person page is noindexed"
     : `Currently ${noindexCount} person page`
 );
+// Count every "Currently N person page(s) ... withdrawn" claim in the file. A
+// substring `includes()` guard cannot see a second or third copy, which is how
+// the three-way 6/8/7 contradiction shipped unnoticed — card itcrew-20261215-1.
 for (const [path, banner] of [[DIST_LLMS, 'dist/llms.txt'], [PUBLIC_LLMS, 'public/llms.txt']]) {
   if (!existsSync(path)) continue;
   const cur = readFileSync(path, 'utf8');
   const r = rewriteNoindex(cur);
   if (!r.ok) fail(`${banner} noindex line malformed: ${r.detail}`);
-  if (NOINDEX_CLAIM.test(cur)) {
+  const claims = cur.match(NOINDEX_CLAIMS) || [];
+  if (NOINDEX_CLAIM.test(cur) && claims.length === (noindexCount === 0 ? 0 : 1)) {
     console.log(`  ✅ generate-llms-count: ${banner} noindex state correct (${noindexCount})`);
   } else {
     writeFileSync(path, r.out, 'utf8');
