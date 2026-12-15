@@ -71,3 +71,60 @@ Replied to Steve in two messages; asked him to keep hunting. Corrections Log ent
 ### CORRECTION (same day) — three of those four edits were wrong
 
 The wiki rules explicitly bless the SOURCE STATUS / UNVERIFIED-CANDIDATE banners ("load-bearing honesty") and the process-talk gate says "Filed in the vault: Family History/Records/…" IS the citation the rules want. Reverted items 2, 3, 4 in `35cec44` (vault `git checkout`, regen, build, CI both green, four URLs 200 and verified). Item 1 (Parker daughter→son) was the only genuine defect and it stands.
+
+
+## CLOSED 2026-12-16 — the three items Steve left as "evidence/Mark's call", decided under the wiki rules
+
+Mark ruled the cards are Skippy's: follow the wiki rules, escalate only if stuck. All three are
+settled with **no code or vault change** — each was already in the rules-correct state; what was
+missing was the classification on the record.
+
+### 1. William John Baker age (slug `william-john-baker-1831`)
+- The vault page and the live page agree and are honest. Header states **(aged 89)** — what the
+  death notice printed. The body carries its own block, "Age at death vs the stated birth year —
+  the arithmetic, done honestly", which works out 88 and says so plainly. Both statements sit on
+  the page; nothing is forced to agree.
+- This is the same shape the rules already bless for Edith Amelia Telfer (1908–1969), whose page
+  says "two records, one dissenting… Nothing on this page has been changed to force agreement."
+  Under HOW WE WORK, a stated age that dissents from the arithmetic is **published as the source
+  gives it**, with the difference recorded, not settled. **No edit.**
+- Site-wide sweep of the 110 pages carrying a stated `(aged N)` in the Died line: only 3 differ
+  from `death_year − birth_year` by >1 year, and each is a page that already flags its own
+  dissenting record (Edith Amelia Telfer; Ellen Jane Liebich, birth year a range; Agnes Parker).
+  Baker's gap is 1 year, inside the range the site already tolerates.
+
+### 2. The 19 privacy-excluded URL classifications
+- Source: `work/gsc-2026-12-15/not-found-404-recommend.csv`, category
+  `privacy excluded — should stay 404`. 31 rows / 13 slugs. Of those 31, **12** are the six
+  never-publish slugs' canonical pages (the already-confirmed set) and **19** are the open ones
+  Steve named.
+- **All 19 confirmed STAY 404, and all 19 live-checked 404 today (no redirect, no 200).**
+  - 8 rows — bare alias (no birth year) of a never-publish slug (`/people/joel-ivory/` etc.):
+    already in `removed-redirects.json` with `to: null` and a dated reason. Correct.
+  - 7 rows — bare-alias derived paths (`/people/aaron-ivory/family-sheet/` etc.): no derived
+    redirects exist anywhere in this repo (0 in `_redirects`, 0 in either redirect log), so 404
+    with no ledger row is the normal shape.
+  - 4 rows — derived pages of a **live exempt parent** that prints a withheld name in its
+    relationship table (`/people/paul-ivory/descendants/`, `/people/timothy-telfer/family-sheet/`):
+    the bare-slug path 404s; the canonical `/people/paul-ivory-1955/descendants/` is live 200 and
+    noindexed via `DERIVED_NOINDEX_SLUGS` (it prints "Sheryle" as plain text only). Rule 2
+    (name as plain text, no link) holds on the canonical page. No leak.
+- Cloudflare Bulk list (the served 301s) checked directly: 1,429 items, **0 privacy hits**.
+  Sitemap: 0 privacy slugs. So no redirect anywhere emits to a privacy-excluded page —
+  never-publish rule 5 holds.
+- **No edit.**
+
+### 3. Rules copies diff — resolved, the stale copy is already in the Drive trash
+- Vault `.md` = Drive `.md` (`12eVegDSUWQJIWOVhoDQYH9EHbz4NINSn`): **byte-identical**,
+  74,684 chars / 761 lines, sha256 prefix `04c402ebc558cd41`.
+- Two PDFs of the rules sat in the `Wiki Rules & Policy` folder
+  (`1VRLXf57vRDwaZ8GZ6DBi17w_RkqqJY5F`) with the **same filename**:
+  - `1SC-P_XiLPIPYZEEjAB8NJf_J6dignjHZ`, 86,760 B, modified 2026-12-15 17:56 — **current**:
+    byte-identical to a fresh `build_rules_typeset.py` render of the master (sha 927f7f19…),
+    29 pp, carries HOW WE TALK.
+  - `178SDy1CndHybEmK9snkNrxfdGLr8mBSE`, 978,394 B, dated 2026-12-04 — **stale**: 28 pp,
+    **0 hits for HOW WE TALK** (the 13 Dec addition). **Already `trashed: true`** in Drive.
+- Live folder listing (trashed excluded) now shows exactly: the current PDF, the `.md`, and the
+  drive-organisation note. Nothing points at the trashed file.
+- Under the rules the master `.md` wins and any disagreeing copy is stale — which is what
+  happened, and the trashed duplicate is the disposition. **No edit, no Drive change made by me.**
