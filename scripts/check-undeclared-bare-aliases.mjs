@@ -123,6 +123,22 @@ for (const [slug, ref] of historical) {
 
 console.log(`🔎 undeclared-alias gate: ${historical.size} slug(s) seen across ${refs.length} commit(s); build serves ${served.size}; ${declared.size} declared retirement(s)`);
 
+// --- a live canonical slug must never sit in the removed ledger ---------------
+// (Steve's ask, 2026-12-15.) A removed-redirects entry means "this URL is gone,
+// point it at a successor". If the slug is a live person page in dist/people/,
+// the ledger is stale: the emitter skips live slugs silently, so nothing catches
+// it. A served slug that is ALSO declared removed is a contradiction — fail.
+const liveAndRemoved = [...historical.keys()].filter((s) => served.has(s) && declared.has(s)).sort();
+if (liveAndRemoved.length > 0) {
+  console.error(`\n❌ ${liveAndRemoved.length} slug(s) are LIVE canonical pages AND in the removed ledger:`);
+  for (const s of liveAndRemoved) console.error(`   • /people/${s}/  (served, but listed in src/data/removed-redirects.json)`);
+  console.error(`\nA removed-redirects entry says the page is gone. A live page is not gone.`);
+  console.error(`FIX — delete the stale ledger entry (the page is the canonical URL; nothing to redirect),`);
+  console.error(`or if the page really is a retired one, remove it from people.json and rename the slug.`);
+  console.error(`A served slug with a removed record is a contradiction: the emitter silently skips it, so the ledger is dead data.`);
+  process.exit(1);
+}
+
 if (dead.length === 0) {
   console.log('✅ clean: every slug we have ever served is still served or deliberately declared.');
   process.exit(0);

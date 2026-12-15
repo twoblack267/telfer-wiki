@@ -153,12 +153,6 @@
       "date": "2026-10-25",
       "corrections_log": "2026-10-25 \u2014 RENAMED: 'Nick Telfer' \u2192 \"Nicholas Adam Telfer (b. 1988)\" (nickname in page title)"
     },
-    "kristin-stefanoff": {
-      "to": "kristin-holly-telfer-stefanoff-1985",
-      "reason": "Page title carried only the married surname and no middle name or dates. A Telfer Family Tree (2008), printed p.144 records '1. Kristin Holly TELFER, b. 26 Mar 1985 Tumby Bay, SA'; she married Ben Stefanoff. The page is now titled 'Kristin Holly (Telfer) Stefanoff (b. 1985)' so that the maiden name, middle name and birth year all resolve. This is a rename, not a removal.",
-      "date": "2026-10-25",
-      "corrections_log": "2026-10-25 \u2014 RENAMED: 'Kristin Stefanoff' \u2192 \"Kristin Holly (Telfer) Stefanoff (b. 1985)\""
-    },
     "beryl-ruth-telfer-1949": {
       "to": "miriam-ruth-telfer-1949",
       "reason": "Phantom duplicate, not a real person. 'Beryl Ruth Telfer' was produced by OCR corruption of 'Miriam Ruth Telfer, b. 5 Jul 1949' in the 2008 Supplement's scan-derived text layer. Two independent sources print Miriam Ruth: the Supplement's own Reginald/Edwin block and the Borders text layer. Miriam Ruth already has her own profile (miriam-ruth-telfer-1949), correctly parented to Edwin Roy Telfer. The phantom carried a wrong father link that was ALSO poisoning Brenda Janice and Lyndell Marie's parentage. Visitors land on the real person.",
@@ -447,12 +441,6 @@
       "reason": "Bare-name URL that once resolved. Same class as adam-murray: the undated duplicate was retired by the duplicate-identity gate (commit bd834e0) with no declared successor URL, so the bare URL 404s. The person is published at john-telfer-of-castleton-1731. A URL rename, not a removal.",
       "date": "2026-10-29",
       "corrections_log": "2026-10-29 - MAINTENANCE: undeclared bare-name alias restored (john-telfer-of-castleton)"
-    },
-    "mary-telfer": {
-      "to": "mary-telfer-living",
-      "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement.",
-      "date": "2026-10-29",
-      "corrections_log": "2026-10-29 - MAINTENANCE: undeclared URL rename restored (mary-telfer)"
     },
     "ross-kelvin-fatchen-1948": {
       "to": "ross-fatchen",
