@@ -46,8 +46,8 @@
       "corrections_log": "2026-09-22 \u2014 REMOVED: \"Ann Taylor (~1856\u2013?)\" and four fabricated children (books contradict the vault)"
     },
     "jessie-telfer": {
-      "to": "john-telfer-1847",
-      "reason": "Fabricated child of the Ann Taylor stub. No Jessie among John Telfer (1847-1929)'s children in the books. Empty 224-byte shell with no dates.",
+      "to": "jessie-kathleen-telfer-1914",
+      "reason": "Fabricated child of the Ann Taylor stub. No Jessie among John Telfer (1847-1929)'s children in the books. Empty 224-byte shell with no dates. RETARGETED 2026-12-15: the bare slug \"jessie-telfer\" is also the name of the real Jessie Kathleen Telfer (1914-1954) - the only Jessie Telfer in the tree - and the site has redirected the bare name to her all along. Visitor now lands on the real person the bare name belongs to, not john-telfer-1847.",
       "date": "2026-09-22",
       "corrections_log": "2026-09-22 \u2014 REMOVED: \"Ann Taylor (~1856\u2013?)\" and four fabricated children (books contradict the vault)"
     },
@@ -411,11 +411,6 @@
     "john-dillon": {
       "to": null,
       "reason": "Ambiguous bare name. Three John Dillons (1827, 1859, 1882) could claim this URL; the only exact-match page is the 1882 infant, and pointing a bare name at him would repeat the collision bug. Needs a disambiguation page listing all three.",
-      "date": "2026-10-28"
-    },
-    "william-telfer": {
-      "to": null,
-      "reason": "Ambiguous bare name. Four William Telfers (1802, 1811, 1841, 1847) plus William Francis Telfer (1885) could claim this URL. The page previously redirected to the 1885 man, who is not a namesake of the bare name at all. Needs a disambiguation page.",
       "date": "2026-10-28"
     },
     "carissa-telfer": {
