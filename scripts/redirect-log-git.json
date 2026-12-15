@@ -172,6 +172,13 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "carissa-telfer",
+    "to": "carissa-telfer-2023",
+    "matched_by": "removed-declared",
+    "display_name": "Carissa Telfer",
+    "reason": "Bare-name alias now unambiguous. The 2026-10-28 entry refused a redirect because two Carissa Telfers existed (1989-2023 and an infant who died 2023). The 1989 note was then found to be a duplicate identity, not a second person: it is the print-citation trail for the same woman and was merged into carissa-telfer-2023 (see carissa-telfer-1989). One person remains, so the bare name resolves to her. Corrected 2026-12-15 so the ledger matches what is served."
+  },
+  {
     "from": "carissa-telfer-1989",
     "to": "carissa-telfer-2023",
     "matched_by": "removed-declared",

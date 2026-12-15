@@ -408,9 +408,9 @@
       "date": "2026-10-28"
     },
     "carissa-telfer": {
-      "to": null,
-      "reason": "Ambiguous bare name, and a sensitive one. Two Carissa Telfers: 1989-2023 and an infant who died in 2023. The page previously redirected to the infant by blind pick. A redirect would silently choose between a woman and a baby; a disambiguation page lets the reader choose.",
-      "date": "2026-10-28"
+      "to": "carissa-telfer-2023",
+      "reason": "Bare-name alias now unambiguous. The 2026-10-28 entry refused a redirect because two Carissa Telfers existed (1989-2023 and an infant who died 2023). The 1989 note was then found to be a duplicate identity, not a second person: it is the print-citation trail for the same woman and was merged into carissa-telfer-2023 (see carissa-telfer-1989). One person remains, so the bare name resolves to her. Corrected 2026-12-15 so the ledger matches what is served.",
+      "date": "2026-12-15"
     },
     "carissa-telfer-1989": {
       "to": "carissa-telfer-2023",
