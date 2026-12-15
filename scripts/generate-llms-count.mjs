@@ -126,9 +126,25 @@ const rewriteNoindex = (content) => {
   // the one bullet (6 / 8 / 7). The old replace() caught only the first, so the
   // guard saw its claim present and called it clean. Collapse EVERY copy, then
   // append the one correct sentence — card itcrew-20261215-1.
-  const out = content
+  //
+  // 2026-12-16 (tk-review-llms-fragments-20261216): stripping NOINDEX_CLAIMS is
+  // NOT enough. When the bold "**Currently N … withdrawn**" lead-in was removed
+  // in an earlier pass, the sentence's TAIL survived as a bare orphan
+  // ("— the pages return 404 … for the list.") with no subject — and the lazy
+  // capture in NOINDEX_LINE then swallowed those orphans wholesale, so the
+  // rebuild re-emitted them. Strip the ORPHAN TAILS too, anchored on the
+  // full-width em dash the sentences are joined with, and use a GREEDY capture
+  // so the whole bullet is replaced (never re-emitted).
+  const NOINDEX_ORPHAN =
+    /(?:\s+—\s+|\s{1,2})the pages return 404, no link points at them, and none appears in the sitemap\.\s*They carry no `noindex` meta because there is no page left to carry it \(the site's 26 Oct 2026 withdrawn-slug ruling\); see `src\/data\/privacy-exclusions\.mjs` for the list\./g;
+  const stripped = content
     .replace(NOINDEX_CLAIMS, "")
-    .replace(NOINDEX_LINE, (m0, base) => `${base.trim().replace(/\s+$/, "")} ${sentence}`);
+    .replace(NOINDEX_ORPHAN, "")
+    .replace(/[ \t]{2,}/g, " ");
+  const out = stripped.replace(
+    NOINDEX_LINE,
+    (m0, base) => `${base.trim().replace(/\s+$/, "")} ${sentence}`
+  );
   return { ok: true, out, detail: `noindex count -> ${noindexCount}` };
 };
 
@@ -188,7 +204,17 @@ for (const [path, banner] of [[DIST_LLMS, 'dist/llms.txt'], [PUBLIC_LLMS, 'publi
   const r = rewriteNoindex(cur);
   if (!r.ok) fail(`${banner} noindex line malformed: ${r.detail}`);
   const claims = cur.match(NOINDEX_CLAIMS) || [];
-  if (NOINDEX_CLAIM.test(cur) && claims.length === (noindexCount === 0 ? 0 : 1)) {
+  // 2026-12-16 (tk-review-llms-fragments-20261216): the guard must also catch
+  // ORPHAN sentence tails — a stray "— the pages return 404 …" with no subject.
+  // The old guard counted only the bold claims, so four orphans sat in the
+  // bullet while it reported "correct". Count orphans too and treat any as dirty.
+  const orphanTails = (cur.match(/— the pages return 404/g) || []).length;
+  const orphansExpected = noindexCount === 0 ? 0 : 1;
+  if (
+    NOINDEX_CLAIM.test(cur) &&
+    claims.length === (noindexCount === 0 ? 0 : 1) &&
+    orphanTails === orphansExpected
+  ) {
     console.log(`  ✅ generate-llms-count: ${banner} noindex state correct (${noindexCount})`);
   } else {
     writeFileSync(path, r.out, 'utf8');
