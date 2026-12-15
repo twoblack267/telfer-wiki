@@ -391,9 +391,30 @@ for (const oldSlug of vanished) {
 // of silently 404-ing.
 const declaredGone = [];
 const stillUnresolved = [];
+
+// ⛔ NEVER-PUBLISH NAMES: a "record withdrawn" page PRINTS the person's display_name.
+// For a slug on PRIVACY_STRIP_SLUGS that is the one thing the never-publish rule exists
+// to prevent (2026-12-15: five bare alias slugs were emitted as 200 pages printing the
+// living Ivory children and their mother). A privacy-withdrawn slug therefore gets NO
+// page at all — it 404s, and the 404 template prints neither slug nor name.
+// Match on the slug OR on its birth-year alias form: the list names
+// `aaron-ivory-1989`, but the withdrawn record is the bare `aaron-ivory`.
+function isNeverPublishSlug(slug) {
+  if (PRIVACY_STRIP_SLUGS.has(slug)) return true;
+  for (const p of PRIVACY_STRIP_SLUGS) {
+    if (p.startsWith(slug + '-')) return true;   // bare alias -> birth-year slug
+  }
+  return false;
+}
+
 for (const u of unresolved) {
   const d = REMOVED[u.from];
   if (d && d.to === null) {
+    if (isNeverPublishSlug(u.from)) {
+      // NO page. No name. Stays a dead 404.
+      console.log(`   ⛔ /people/${u.from}/ — never-publish (PRIVACY_STRIP_SLUGS): NO page emitted, stays 404`);
+      continue;
+    }
     declaredGone.push({ from: u.from, display_name: u.display_name, reason: d.reason });
   } else {
     stillUnresolved.push(u);

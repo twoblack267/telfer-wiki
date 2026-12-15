@@ -211,8 +211,8 @@
   },
   {
     "from": "charles-masters",
-    "to": "charles-masters-1809",
-    "matched_by": "vault_file",
+    "to": "charles-masters-1837",
+    "matched_by": "declared-rename",
     "display_name": "Charles Masters"
   },
   {
@@ -313,8 +313,8 @@
   },
   {
     "from": "douglas-telfer",
-    "to": "douglas-telfer-1887",
-    "matched_by": "vault_file",
+    "to": "douglas-telfer-1913",
+    "matched_by": "declared-rename",
     "display_name": "Douglas Telfer"
   },
   {
@@ -1128,8 +1128,8 @@
   },
   {
     "from": "martha-masters",
-    "to": "martha-masters-1814",
-    "matched_by": "vault_file",
+    "to": "martha-masters-1839",
+    "matched_by": "declared-rename",
     "display_name": "Martha Masters"
   },
   {
@@ -1282,8 +1282,8 @@
   },
   {
     "from": "robert-telfer",
-    "to": "robert-telfer-1835",
-    "matched_by": "vault_file",
+    "to": "robert-telfer-1886",
+    "matched_by": "declared-rename",
     "display_name": "Robert Telfer"
   },
   {

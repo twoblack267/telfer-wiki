@@ -149,6 +149,29 @@ function main() {
     }
   }
 
+  // A2. No page for a BARE-ALIAS slug either (2026-12-15).
+  //     The list names the birth-year slug (`aaron-ivory-1989`); a withdrawn
+  //     record can also exist under the bare name (`aaron-ivory`). A "record
+  //     withdrawn" page PRINTS the living person's display_name — and noindex
+  //     does not hide a page from a human. So a page at ANY slug that is a
+  //     bare alias of a withdrawn slug is a hard failure, noindex or not.
+  const bareAliases = new Set(
+    [...PRIVACY_STRIP_SLUGS].flatMap((s) => {
+      const m = s.match(/^(.*)-\d{4}$/);
+      return m ? [m[1]] : [];
+    }),
+  );
+  for (const slug of bareAliases) {
+    if (PRIVACY_STRIP_SLUGS.has(slug)) continue;
+    const pageDir = join(DIST, 'people', slug);
+    if (existsSync(pageDir)) {
+      failures.push(
+        `page exists for bare-alias slug "${slug}" (alias of a withdrawn slug): ` +
+          `a withdrawn page prints the never-publish name`,
+      );
+    }
+  }
+
   // B + C. Name leakage.
   for (const file of pages) {
     const rel = relative(DIST, file).split('\\').join('/');
