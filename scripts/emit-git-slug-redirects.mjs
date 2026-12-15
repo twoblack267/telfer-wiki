@@ -132,7 +132,18 @@ try {
     console.log(`\u2139\ufe0f  comparing against the committed slug snapshot (${snap.count} slugs, generated ${snap.generated_at})`);
     // Synthesise just enough shape: the matcher only needs slug/display_name/tags/vault_file.
     const bySlug = new Map(asPeople(JSON.parse(fs.readFileSync(NEW_JSON_ABS, 'utf-8'))).map((p) => [p.slug, p]));
-    oldRaw = JSON.stringify(snap.slugs.map((s) => bySlug.get(s) || { slug: s, display_name: s, tags: [], vault_file: null }));
+    // 2026-12-15: the snapshot now carries `identities` (slug -> display_name/first/middle/last/
+    // tags/vault_file) captured from the pre-rename state, so a vanished slug can be matched by
+    // the SAME identity fallback chain as a real git diff. Without this every vanished slug
+    // synthesised to { slug, display_name: slug } and the chain matched none of them.
+    const ident = snap.identities || {};
+    // Always apply the captured identity for vanished slugs: the bySlug lookup only covers slugs
+    // that still exist, and vanished ones must carry their old name to match their successor.
+    oldRaw = JSON.stringify(snap.slugs.map((s) => {
+      const cur = bySlug.get(s);
+      if (cur) return cur;
+      return Object.assign({ slug: s, display_name: s, tags: [], vault_file: null }, ident[s] || {});
+    }));
   } else {
     oldRaw = execFileSync('git', ['-C', REPO, 'show', `${REF}:${OLD_JSON_REL}`], { encoding: 'utf-8', maxBuffer: 1 << 28 });
   }
@@ -148,6 +159,28 @@ const newBySlug = new Map();
 for (const p of NEW) if (p.slug) newBySlug.set(p.slug, p);
 
 const vanishedFromDiff = [...oldBySlug.keys()].filter((s) => !newBySlug.has(s)).sort();
+
+// --- STANDING RENAMES: the snapshot's old slugs count as vanished on every build ---------
+// Same reasoning as declared removals below: a rename is forever, not one-commit. The diff
+// only sees the last commit's changes; when a slug was renamed years ago it never appears
+// in the diff again, so its alias page is never re-emitted and the URL 404s again after a
+// rebuild. The committed snapshot carries the pre-rename slug set plus their identity fields
+// (2026-12-15), so union those vanished slugs in on every run.
+const snapshotVanished = [];
+try {
+  const snap = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts/slug-baseline.snapshot.json'), 'utf-8'));
+  for (const s of snap.slugs || []) {
+    if (!newBySlug.has(s) && !oldBySlug.has(s)) {
+      snapshotVanished.push(s);
+      if (!oldBySlug.has(s)) {
+        const ident = (snap.identities || {})[s] || {};
+        oldBySlug.set(s, Object.assign({ slug: s, display_name: s, tags: [], vault_file: null }, ident));
+      }
+    }
+  }
+} catch {
+  // No snapshot — carry on with the diff alone.
+}
 
 // Declared removals are loaded HERE (not further down) because `vanished` needs them.
 // A profile can be REMOVED from the vault on purpose — not renamed, not purged as a
@@ -186,7 +219,7 @@ const isPublished = (s) => newBySlug.has(s) && !PRIVACY_STRIP_SLUGS.has(s);
 const declaredSlugs = Object.keys(REMOVED).filter(
   (s) => !newBySlug.has(s) && !PRIVACY_STRIP_SLUGS.has(s),
 );
-const vanished = [...new Set([...vanishedFromDiff, ...declaredSlugs])]
+const vanished = [...new Set([...vanishedFromDiff, ...snapshotVanished, ...declaredSlugs])]
   .filter((s) => !PRIVACY_STRIP_SLUGS.has(s))
   .sort();
 const appeared = [...newBySlug.keys()].filter((s) => !oldBySlug.has(s)).sort();
@@ -220,6 +253,11 @@ const idx = {
 // Index ALL current slugs. A slug that exists today is a legitimate redirect target
 // whether it is brand new or pre-existing.
 for (const s of newBySlug.keys()) {
+  // 2026-12-15: never route a redirect onto a privacy-excluded page. These slugs are
+  // stripped from the build (robots noindex, page absent), so a meta-refresh pointing at
+  // them is both a dead link and a leak of a living person's existence. check-redirect-health
+  // now fails the deploy on it. A vanished slug that would have matched one is "gone".
+  if (PRIVACY_STRIP_SLUGS.has(s)) continue;
   const p = newBySlug.get(s);
   const push = (map, key) => {
     if (!key) return;

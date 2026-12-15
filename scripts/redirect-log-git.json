@@ -1,10 +1,70 @@
 [
   {
+    "from": "adam-dillon",
+    "to": "adam-dillon-1870",
+    "matched_by": "display_name",
+    "display_name": "Adam Dillon"
+  },
+  {
     "from": "adam-murray",
     "to": "adam-murray-1728",
     "matched_by": "removed-declared",
-    "display_name": "adam-murray-1728",
+    "display_name": "Adam Murray",
     "reason": "Bare-name URL that once served a 301 alias. The undated duplicate page was retired by the duplicate-identity gate (commit bd834e0) and nothing declared a successor URL, so /people/adam-murray/ went from 301 to 404 on the 29 Oct deploy. The person was never removed - he is published at adam-murray-1728. This is a URL rename, not a removal."
+  },
+  {
+    "from": "adelaide-elsie-pearl-telfer",
+    "to": "adelaide-elsie-pearl-telfer-1889",
+    "matched_by": "vault_file",
+    "display_name": "Adelaide Elsie Pearl Telfer"
+  },
+  {
+    "from": "agnes-paynter",
+    "to": "agnes-paynter-1895",
+    "matched_by": "vault_file",
+    "display_name": "Agnes Paynter"
+  },
+  {
+    "from": "alan-telfer",
+    "to": "alan-telfer-1890",
+    "matched_by": "vault_file",
+    "display_name": "Alan Dale Telfer"
+  },
+  {
+    "from": "albert-telfer",
+    "to": "albert-telfer-1881",
+    "matched_by": "vault_file",
+    "display_name": "Albert George Telfer"
+  },
+  {
+    "from": "alberta-grace-lawrie",
+    "to": "alberta-grace-lawrie-1882",
+    "matched_by": "display_name",
+    "display_name": "Alberta Grace Lawrie"
+  },
+  {
+    "from": "alfred-baker",
+    "to": "alfred-baker-1861",
+    "matched_by": "vault_file",
+    "display_name": "Alfred Baker"
+  },
+  {
+    "from": "alfred-edward-lillecrapp",
+    "to": "alfred-edward-lillecrapp-1869",
+    "matched_by": "vault_file",
+    "display_name": "Alfred Edward Lillecrapp"
+  },
+  {
+    "from": "alfred-george-stribling",
+    "to": "alfred-george-stribling-1853",
+    "matched_by": "vault_file",
+    "display_name": "Alfred George Stribling"
+  },
+  {
+    "from": "alma-ida-sporer",
+    "to": "alma-ida-sporer-1880",
+    "matched_by": "display_name",
+    "display_name": "Alma Ida Sporer"
   },
   {
     "from": "amy-erin-vickers",
@@ -12,6 +72,24 @@
     "matched_by": "removed-declared",
     "display_name": "amy-vickers",
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
+  },
+  {
+    "from": "amy-farrow-stribling",
+    "to": "amy-farrow-stribling-1868",
+    "matched_by": "vault_file",
+    "display_name": "Amy Farrow Stribling"
+  },
+  {
+    "from": "amy-telfer-nicole",
+    "to": "amy-telfer",
+    "matched_by": "display_name",
+    "display_name": "Amy Nicole Telfer"
+  },
+  {
+    "from": "andrew-kelly-parker",
+    "to": "andrew-kelly-parker-1883",
+    "matched_by": "display_name",
+    "display_name": "Andrew Kelly Parker"
   },
   {
     "from": "angelina-elen-telfer-1988",
@@ -31,7 +109,7 @@
     "from": "ann-telfer",
     "to": "john-telfer-1847",
     "matched_by": "removed-declared",
-    "display_name": "john-telfer-1847",
+    "display_name": "Ann Telfer",
     "reason": "Fabricated child of the Ann Taylor stub. No standalone daughter named Ann in this family — every 'Ann Telfer' in the books is a MIDDLE name (Susan Ann, Mary Ann, Sarah Ann, Sandra Ann). Empty 212-byte shell with no dates."
   },
   {
@@ -49,11 +127,35 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "arnold-cuthbert-lawrie",
+    "to": "arnold-cuthbert-lawrie-1895",
+    "matched_by": "display_name",
+    "display_name": "Arnold Cuthbert Lawrie"
+  },
+  {
+    "from": "arthur-clifford-stribling",
+    "to": "arthur-clifford-stribling-1890",
+    "matched_by": "vault_file",
+    "display_name": "Arthur Clifford Stribling"
+  },
+  {
+    "from": "avis-muriel-nicholls",
+    "to": "avis-muriel-nicholls-1918",
+    "matched_by": "display_name",
+    "display_name": "Avis Muriel Nicholls"
+  },
+  {
     "from": "beryl-ruth-telfer-1949",
     "to": "miriam-ruth-telfer-1949",
     "matched_by": "removed-declared",
     "display_name": "miriam-ruth-telfer-1949",
     "reason": "Phantom duplicate, not a real person. 'Beryl Ruth Telfer' was produced by OCR corruption of 'Miriam Ruth Telfer, b. 5 Jul 1949' in the 2008 Supplement's scan-derived text layer. Two independent sources print Miriam Ruth: the Supplement's own Reginald/Edwin block and the Borders text layer. Miriam Ruth already has her own profile (miriam-ruth-telfer-1949), correctly parented to Edwin Roy Telfer. The phantom carried a wrong father link that was ALSO poisoning Brenda Janice and Lyndell Marie's parentage. Visitors land on the real person."
+  },
+  {
+    "from": "beth-telfer",
+    "to": "beth-telfer-1946",
+    "matched_by": "display_name",
+    "display_name": "Beth Telfer"
   },
   {
     "from": "brenton-kym-saviour",
@@ -77,11 +179,71 @@
     "reason": "Duplicate identity, not a removal. One woman, two vault notes. The print-derived note (b. 1989) was created 28 Oct 2026 by a rebuild of the printed Supplement 2008 pages; it exists only as a citation trail for that printed line. HER OWN NOTE STATES the life record, photo and funeral details live in the (?-2023) note and that is the note to read. The (?-2023) note is therefore the surviving page and the print-citation note carries the redirect tag. Neither note previously carried the tag, so both shipped and the site published her twice with conflicting parentage. Recorded in the vault Corrections Log 2026-10-29."
   },
   {
+    "from": "caroline-edna-lawrie",
+    "to": "caroline-edna-lawrie-1890",
+    "matched_by": "display_name",
+    "display_name": "Caroline Edna Lawrie"
+  },
+  {
+    "from": "caroline-hosking",
+    "to": "caroline-hosking-1851",
+    "matched_by": "display_name",
+    "display_name": "Caroline Hosking"
+  },
+  {
+    "from": "caroline-telfer",
+    "to": "caroline-telfer-1842",
+    "matched_by": "vault_file",
+    "display_name": "Caroline Amelia Telfer"
+  },
+  {
     "from": "catherine-leah",
     "to": "catherine-lawrie",
     "matched_by": "removed-declared",
-    "display_name": "catherine-lawrie",
+    "display_name": "Catherine Leah",
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME — 'Catherine Leah' where only the last word is the surname — so the page rendered under a false name. The vault record was split into first/middle/last correctly and the dates confirmed against their father's timeline (Robert Dunlop Lawrie), which also made them properly DECEASED rather than defaulting to living. The old URL must resolve to the corrected page."
+  },
+  {
+    "from": "charles-farrow",
+    "to": "charles-farrow-1836",
+    "matched_by": "vault_file",
+    "display_name": "Charles Farrow"
+  },
+  {
+    "from": "charles-masters",
+    "to": "charles-masters-1809",
+    "matched_by": "vault_file",
+    "display_name": "Charles Masters"
+  },
+  {
+    "from": "clara-blanche-telfer",
+    "to": "clara-blanche-telfer-1883",
+    "matched_by": "vault_file",
+    "display_name": "Clara Blanche Telfer"
+  },
+  {
+    "from": "clarice-may-telfer",
+    "to": "clarice-may-telfer-1911",
+    "matched_by": "vault_file",
+    "display_name": "Clarice May Telfer"
+  },
+  {
+    "from": "colin-lindsay-beaton",
+    "to": "colin-lindsay-beaton-1915",
+    "matched_by": "vault_file",
+    "display_name": "Colin Lindsay Beaton"
+  },
+  {
+    "from": "colin-paynter",
+    "to": "colin-paynter-1919",
+    "matched_by": "vault_file",
+    "display_name": "Colin Louis Paynter"
+  },
+  {
+    "from": "colin-telfer",
+    "to": "colin-telfer-1889",
+    "matched_by": "vault_file",
+    "display_name": "Colin Roy Telfer"
   },
   {
     "from": "craig-harold-hawkins",
@@ -98,6 +260,12 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "david-mark-kenneth-telfer-merrick",
+    "to": "david-telfer-merrick-2000",
+    "matched_by": "display_name",
+    "display_name": "David Mark Kenneth Telfer-Merrick"
+  },
+  {
     "from": "david-nathan-vickers",
     "to": "david-vickers",
     "matched_by": "removed-declared",
@@ -112,11 +280,29 @@
     "reason": "Phantom name, not a second person. There is no Dennis Rowe printed; the eldest child of Albert Rowe and Doris Elma Telfer is John ROWE, b. 30 Jan 1946. The stub's name and its marriage date (14 May 1967 against the printed 11 May 1967) were both OCR slips. Visitors go to the real man's page."
   },
   {
+    "from": "dinah-flavel",
+    "to": "dinah-flavel-1821",
+    "matched_by": "vault_file",
+    "display_name": "Dinah Flavel"
+  },
+  {
+    "from": "dinah-flavel-paynter",
+    "to": "dinah-flavel-paynter-1869",
+    "matched_by": "vault_file",
+    "display_name": "Dinah Flavel Paynter"
+  },
+  {
     "from": "donald-rex-fatchen-1957",
     "to": "ronald-rex-fatchen",
     "matched_by": "removed-declared",
     "display_name": "ronald-rex-fatchen",
     "reason": "SLUG RENAME, not a removal — and the old slug carried two faults at once. (1) The GIVEN NAME was wrong: this man is Ronald Rex Fatchen, not Donald. B2 (From the Borders to the Bush) printed p.174 was read from the PAGE IMAGE by two independent engines — WeVisDoc-2B (local) and Gemini vision (cloud) — across three renders at 9x and 12x magnification; both read 'Ronald Rex Fatchen' on every render and neither ever read 'Donald'. (2) The trailing YEAR in the slug was wrong: 1957 was a marriage-era date sitting in his birth-date cell, not a birth. That date has been withdrawn rather than guessed, and the vault now states plainly that B2 prints no birth date for him at all. The person is unchanged and has his own vault note ('Ronald Rex Fatchen.md'). 'Donald' survives correctly only as the MIDDLE name of his son Bradley Donald Fatchen. Recorded in the vault Corrections Log, 2026-10-27."
+  },
+  {
+    "from": "doris-elma-telfer",
+    "to": "doris-telfer",
+    "matched_by": "namekey",
+    "display_name": "Doris Elma Telfer"
   },
   {
     "from": "doris-elma-telfer-1919",
@@ -126,11 +312,29 @@
     "reason": "SLUG RENAME, not a removal. Vault commits b9f7119 + 2ac5c8d (2026-10-26, 'Correct 4 Telfer dates against Trove + Genealogy SA sources') corrected this person's dates; the vault note was renamed to match and the derived slug changed. The person is unchanged. Birth 1919 -> 1918 per Genealogy SA birth index and marriage 420/6926, as recorded in the vault note 'Doris Elma Telfer (1918-1993).md'. The old live URL must resolve to the new page."
   },
   {
+    "from": "douglas-telfer",
+    "to": "douglas-telfer-1887",
+    "matched_by": "vault_file",
+    "display_name": "Douglas Telfer"
+  },
+  {
+    "from": "edward-albert-parker",
+    "to": "edward-albert-parker-1888",
+    "matched_by": "display_name",
+    "display_name": "Edward Albert Parker"
+  },
+  {
     "from": "edwin-telfer-1921",
     "to": "edwin-telfer",
     "matched_by": "removed-declared",
-    "display_name": "edwin-telfer",
+    "display_name": "Edwin Telfer",
     "reason": "SLUG RENAME, not a removal. Vault commits b9f7119 + 2ac5c8d (2026-10-26, 'Correct 4 Telfer dates against Trove + Genealogy SA sources') corrected this person's dates; the vault note was renamed to match and the derived slug changed. The person is unchanged. Dates 1921-2009 -> 1919-1996 per Genealogy SA birth index + cemeteries index, as recorded in the vault note 'Edwin Roy Telfer (1919-1996).md'. Edwin ROY Telfer (b.1919), distinct from Edwin Gilbert Telfer (b.1887). The old live URL must resolve to the new page."
+  },
+  {
+    "from": "effie-olive-telfer",
+    "to": "effie-telfer-1887",
+    "matched_by": "namekey",
+    "display_name": "Effie Olive Telfer"
   },
   {
     "from": "effie-olive-telfer-1886",
@@ -140,11 +344,53 @@
     "reason": "SLUG CHANGE, not a removal. The profile is Effie Olive Telfer (b. 17 Sep 1887, Tantanoola, SA) and she is still published; the pipeline re-slugified her to effie-telfer-1887. Nothing about the person changed. Declared here because generate-redirects.mjs rebuilds redirect-log.json every run, and the crown-jewel guard would otherwise judge the rename PROFILE VANISHED."
   },
   {
+    "from": "elizabeth-anne-smith",
+    "to": "elizabeth-smith",
+    "matched_by": "display_name",
+    "display_name": "Elizabeth Anne Smith"
+  },
+  {
     "from": "elizabeth-anne-smith-1878",
     "to": "elizabeth-smith",
     "matched_by": "removed-declared",
     "display_name": "elizabeth-smith",
     "reason": "Slug shape changed; the person did not. Elizabeth Anne Smith (b. 1878) is the sole match — same record, canonical slug."
+  },
+  {
+    "from": "elizabeth-hannah",
+    "to": "elizabeth-hannah-telfer-1836",
+    "matched_by": "declared-rename",
+    "display_name": "Elizabeth Hannah"
+  },
+  {
+    "from": "elizabeth-hannah-telfer",
+    "to": "elizabeth-hannah-telfer-1836",
+    "matched_by": "vault_file",
+    "display_name": "Elizabeth Hannah Telfer"
+  },
+  {
+    "from": "elizabeth-liebich",
+    "to": "elizabeth-liebich-1859",
+    "matched_by": "vault_file",
+    "display_name": "Elizabeth Liebich"
+  },
+  {
+    "from": "elizabeth-oliver",
+    "to": "elizabeth-oliver-1807",
+    "matched_by": "vault_file",
+    "display_name": "Elizabeth Oliver"
+  },
+  {
+    "from": "elizabeth-telfer-farrow",
+    "to": "elizabeth-telfer-farrow-holloway-1861",
+    "matched_by": "declared-rename",
+    "display_name": "Elizabeth Telfer Farrow"
+  },
+  {
+    "from": "elizabeth-telfer-farrow-holloway",
+    "to": "elizabeth-telfer-farrow-holloway-1861",
+    "matched_by": "vault_file",
+    "display_name": "Elizabeth Telfer Farrow Holloway"
   },
   {
     "from": "elizabeth-telfer-living",
@@ -154,11 +400,71 @@
     "reason": "SLUG CORRECTION, not a removal. Vault file renamed \"Elizabeth Telfer (Mrs Mansfield).md\" -> \"Elizabeth Telfer (1841).md\" on 2026-11-13 and birth_year: 1841 added to frontmatter. The old -living suffix was never a privacy flag: it was the bare-slug-collision disambiguator that convert-markdown.mjs appends when several people share a name and none carries a birth year. The 1841 birth year now disambiguates properly, so the suffix is retired and the person keeps her page under her own year."
   },
   {
+    "from": "elspeth-young",
+    "to": "elspeth-young-1722",
+    "matched_by": "display_name",
+    "display_name": "Elspeth Young"
+  },
+  {
+    "from": "elva-may-southwood",
+    "to": "elva-may-southwood-1896",
+    "matched_by": "vault_file",
+    "display_name": "Elva May Southwood"
+  },
+  {
+    "from": "emeline-couzens",
+    "to": "emeline-couzens-1857",
+    "matched_by": "vault_file",
+    "display_name": "Emeline Couzens"
+  },
+  {
+    "from": "emily-amelia-telfer",
+    "to": "emily-amelia-telfer-1913",
+    "matched_by": "namekey",
+    "display_name": "Emily Amelia Telfer"
+  },
+  {
     "from": "emma-louise-commane-1983",
     "to": "emma-commane",
     "matched_by": "removed-declared",
     "display_name": "emma-commane",
     "reason": "Duplicate that drops a middle name. The vault profile is Emma Louise Jayne Commane (b. 1983); this stub was generated from the same line with the 'Jayne' lost."
+  },
+  {
+    "from": "emma-masters",
+    "to": "emma-masters-1855",
+    "matched_by": "vault_file",
+    "display_name": "Emma Jane Masters"
+  },
+  {
+    "from": "ernest-telfer",
+    "to": "ernest-telfer-1878",
+    "matched_by": "vault_file",
+    "display_name": "Ernest Telfer"
+  },
+  {
+    "from": "esther-cowan",
+    "to": "esther-cowan-1783",
+    "matched_by": "vault_file",
+    "display_name": "Esther Cowan"
+  },
+  {
+    "from": "esther-farrow-latter",
+    "to": "esther-farrow-latter-1859",
+    "matched_by": "vault_file",
+    "display_name": "Esther Farrow Latter"
+  },
+  {
+    "from": "esther-jane",
+    "to": "esther-jane-telfer-1834",
+    "matched_by": "declared-rename",
+    "display_name": "Esther Jane"
+  },
+  {
+    "from": "esther-jane-telfer",
+    "to": "esther-jane-telfer-1834",
+    "matched_by": "vault_file",
+    "display_name": "Esther Jane Telfer"
   },
   {
     "from": "esther-naomi-lynette-telfer-1983",
@@ -168,11 +474,89 @@
     "reason": "Date correction, not a removal. The page was titled (b. 1983) from a bad OCR read of '6 Mar 1983' in the 2008 Supplement's scan-derived text layer. Two independent sources print 1993: the 1989 book's text layer ('b. 6 Mar 1993 Tumby Bay, SA') and a direct reading of the Supplement's printed page 145. The Supplement scan's OCR layer misread the 9 as an 8. Page retitled to 1993."
   },
   {
+    "from": "esther-telfer-smith",
+    "to": "esther-telfer-smith-1870",
+    "matched_by": "namekey",
+    "display_name": "Esther Telfer Smith"
+  },
+  {
+    "from": "ethel-edith-telfer",
+    "to": "ethel-edith-telfer-1894",
+    "matched_by": "display_name",
+    "display_name": "Ethel Edith Telfer"
+  },
+  {
+    "from": "ethel-jean-telfer",
+    "to": "ethel-jean-telfer-1915",
+    "matched_by": "namekey",
+    "display_name": "Ethel Jean Telfer"
+  },
+  {
+    "from": "eva-agnes-farrow",
+    "to": "eva-agnes-farrow-1877",
+    "matched_by": "vault_file",
+    "display_name": "Eva Agnes Farrow"
+  },
+  {
+    "from": "eva-rowena-telfer",
+    "to": "eva-rowena-telfer-1885",
+    "matched_by": "vault_file",
+    "display_name": "Eva Rowena Rowena Telfer"
+  },
+  {
+    "from": "fanny-baker",
+    "to": "fanny-baker-1863",
+    "matched_by": "vault_file",
+    "display_name": "Fanny Baker"
+  },
+  {
+    "from": "floris-telfer",
+    "to": "floris-telfer-1904",
+    "matched_by": "vault_file",
+    "display_name": "Floris Telfer"
+  },
+  {
+    "from": "francis-adam-telfer",
+    "to": "francis-adam-telfer-1875",
+    "matched_by": "vault_file",
+    "display_name": "Francis Adam Telfer"
+  },
+  {
+    "from": "francis-telfer-dillon",
+    "to": "francis-telfer-dillon-1864",
+    "matched_by": "display_name",
+    "display_name": "Francis Telfer Dillon"
+  },
+  {
+    "from": "francis-telfer-paynter",
+    "to": "francis-telfer-paynter-1862",
+    "matched_by": "namekey",
+    "display_name": "Francis Telfer Paynter"
+  },
+  {
+    "from": "francis-telfer-smith",
+    "to": "francis-telfer-smith-1874",
+    "matched_by": "vault_file",
+    "display_name": "Francis Telfer Smith"
+  },
+  {
     "from": "frank-lindsay",
     "to": "frank-lawrie",
     "matched_by": "removed-declared",
-    "display_name": "frank-lawrie",
+    "display_name": "Frank Lindsay",
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME — 'Frank Lindsay' where only the last word is the surname — so the page rendered under a false name. The vault record was split into first/middle/last correctly and the dates confirmed against their father's timeline (Robert Dunlop Lawrie), which also made them properly DECEASED rather than defaulting to living. The old URL must resolve to the corrected page."
+  },
+  {
+    "from": "frederick-masters",
+    "to": "frederick-masters-1848",
+    "matched_by": "vault_file",
+    "display_name": "Frederick Charles Masters"
+  },
+  {
+    "from": "frederick-parker",
+    "to": "frederick-parker-1848",
+    "matched_by": "declared-rename",
+    "display_name": "Frederick Parker"
   },
   {
     "from": "frederick-parker-1838",
@@ -196,6 +580,36 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "george-hope-farrow",
+    "to": "george-hope-farrow-1872",
+    "matched_by": "vault_file",
+    "display_name": "George Hope Farrow"
+  },
+  {
+    "from": "george-sidney-gilbert-stribling",
+    "to": "george-sidney-gilbert-stribling-1864",
+    "matched_by": "vault_file",
+    "display_name": "George Sidney Gilbert Stribling"
+  },
+  {
+    "from": "george-telfer",
+    "to": "george-telfer-1850",
+    "matched_by": "vault_file",
+    "display_name": "George Telfer"
+  },
+  {
+    "from": "gilbert-telfer",
+    "to": "gilbert-telfer-1908",
+    "matched_by": "declared-rename",
+    "display_name": "Gilbert Telfer"
+  },
+  {
+    "from": "gladys-merle-telfer",
+    "to": "gladys-telfer",
+    "matched_by": "display_name",
+    "display_name": "Gladys Merle Telfer"
+  },
+  {
     "from": "gladys-merle-telfer-1917",
     "to": "gladys-telfer",
     "matched_by": "removed-declared",
@@ -210,52 +624,256 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "hannah-baker",
+    "to": "hannah-baker-1855",
+    "matched_by": "display_name",
+    "display_name": "Hannah Baker"
+  },
+  {
+    "from": "hannah-peacock",
+    "to": "hannah-peacock-1862",
+    "matched_by": "namekey",
+    "display_name": "Hannah Peacock"
+  },
+  {
+    "from": "hazel-rose-telfer",
+    "to": "hazel-rose-telfer-1891",
+    "matched_by": "display_name",
+    "display_name": "Hazel Rose Telfer"
+  },
+  {
     "from": "helen-telfer",
     "to": "harriett-helen-telfer",
     "matched_by": "removed-declared",
-    "display_name": "harriett-helen-telfer",
+    "display_name": "Helen Telfer",
     "reason": "Vault-file RENAME, not a removal. The note 'Helen Telfer.md' was renamed to 'Harriett Helen Telfer (1873–1929).md' in vault commit f1463f6 (2026-10-27) when Robert Telfer (1835–1907)'s nine children were corrected. The person is unchanged; only the filename and the recorded given names were corrected to her full name. The old live URL must resolve to the renamed page."
+  },
+  {
+    "from": "henry-hatch-dillon",
+    "to": "henry-hatch-dillon-1866",
+    "matched_by": "display_name",
+    "display_name": "Henry Hatch Dillon"
+  },
+  {
+    "from": "herbert-dougal-telfer",
+    "to": "herbert-dougal-telfer-1881",
+    "matched_by": "namekey",
+    "display_name": "Herbert Dougal Telfer"
+  },
+  {
+    "from": "howard-lindsay-parker",
+    "to": "howard-lindsay-parker-1920",
+    "matched_by": "display_name",
+    "display_name": "Howard Lindsay Parker"
   },
   {
     "from": "hugh-john",
     "to": "hugh-lawrie",
     "matched_by": "removed-declared",
-    "display_name": "hugh-lawrie",
+    "display_name": "Hugh John",
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME — 'Hugh John' where only the last word is the surname — so the page rendered under a false name. The vault record was split into first/middle/last correctly and the dates confirmed against their father's timeline (Robert Dunlop Lawrie), which also made them properly DECEASED rather than defaulting to living. The old URL must resolve to the corrected page."
+  },
+  {
+    "from": "hugh-kelly-parker",
+    "to": "hugh-kelly-parker-1896",
+    "matched_by": "display_name",
+    "display_name": "Hugh Kelly Parker"
+  },
+  {
+    "from": "ian-telfer",
+    "to": "ian-telfer-1947",
+    "matched_by": "display_name",
+    "display_name": "Ian Telfer"
+  },
+  {
+    "from": "inez-dillon",
+    "to": "inez-dillon-1905",
+    "matched_by": "display_name",
+    "display_name": "Inez Dillon"
+  },
+  {
+    "from": "inez-priscilla-dillon",
+    "to": "inez-priscilla-dillon-1899",
+    "matched_by": "display_name",
+    "display_name": "Inez Priscilla Dillon"
+  },
+  {
+    "from": "isabella-kelly",
+    "to": "isabella-kelly-1825",
+    "matched_by": "display_name",
+    "display_name": "Isabella Kelly"
+  },
+  {
+    "from": "isabella-mabel-parker-carne",
+    "to": "isabella-mabel-parker-carne-1895",
+    "matched_by": "display_name",
+    "display_name": "Isabella Mabel Parker Carne"
+  },
+  {
+    "from": "isabella-telfer",
+    "to": "isabella-telfer-1880",
+    "matched_by": "vault_file",
+    "display_name": "Isabella Lucieton Telfer"
+  },
+  {
+    "from": "isobel-telfer",
+    "to": "isobel-telfer-1798",
+    "matched_by": "display_name",
+    "display_name": "Isobel Telfer"
+  },
+  {
+    "from": "james-alexander-alcorn",
+    "to": "james-alexander-alcorn-1915",
+    "matched_by": "vault_file",
+    "display_name": "James Alexander Alcorn"
+  },
+  {
+    "from": "james-baker",
+    "to": "james-baker-1859",
+    "matched_by": "vault_file",
+    "display_name": "James Baker"
+  },
+  {
+    "from": "james-dillon",
+    "to": "james-dillon-1861",
+    "matched_by": "vault_file",
+    "display_name": "James Telfer Dillon"
+  },
+  {
+    "from": "james-edgerston-telfer",
+    "to": "james-edgerston-telfer-1877",
+    "matched_by": "namekey",
+    "display_name": "James Edgerston Telfer"
+  },
+  {
+    "from": "james-masters",
+    "to": "james-masters-1846",
+    "matched_by": "vault_file",
+    "display_name": "James Masters"
+  },
+  {
+    "from": "james-robert-telfer",
+    "to": "james-robert-telfer-1866",
+    "matched_by": "namekey",
+    "display_name": "James Robert Telfer"
+  },
+  {
+    "from": "james-telfer-of-sorbietrees",
+    "to": "james-telfer-of-sorbietrees-1740",
+    "matched_by": "vault_file",
+    "display_name": "James Telfer (of Sorbietrees)"
+  },
+  {
+    "from": "jane-murray-farrow",
+    "to": "jane-murray-farrow-1857",
+    "matched_by": "vault_file",
+    "display_name": "Jane Murray Farrow"
+  },
+  {
+    "from": "jane-sophie-smith",
+    "to": "jane-sophie-smith-1866",
+    "matched_by": "display_name",
+    "display_name": "Jane Sophie Smith"
   },
   {
     "from": "janet-stevenson",
     "to": "janet-lawrie-1881",
     "matched_by": "removed-declared",
-    "display_name": "janet-lawrie-1881",
+    "display_name": "Janet Stevenson",
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME ('Janet Stevenson'), and she had NO dates at all, so the page defaulted to LIVING. Her birth (19 May 1881) and death (1959) were confirmed from her father Robert Dunlop Lawrie's timeline; the surname was corrected to Lawrie. The old URL must resolve to the corrected page."
+  },
+  {
+    "from": "janet-welsh",
+    "to": "janet-welsh-1826",
+    "matched_by": "vault_file",
+    "display_name": "Janet Welsh"
+  },
+  {
+    "from": "janet-welsh-telfer",
+    "to": "janet-welsh-telfer-1858",
+    "matched_by": "vault_file",
+    "display_name": "Janet Welsh Telfer"
+  },
+  {
+    "from": "jean-murray",
+    "to": "jean-murray-1810",
+    "matched_by": "vault_file",
+    "display_name": "Jean Murray"
+  },
+  {
+    "from": "jemima-masters",
+    "to": "jemima-masters-1850",
+    "matched_by": "vault_file",
+    "display_name": "Jemima Williams Masters"
+  },
+  {
+    "from": "jenet-telfer",
+    "to": "jenet-telfer-1770",
+    "matched_by": "vault_file",
+    "display_name": "Jenet Telfer"
+  },
+  {
+    "from": "jessie-sargent",
+    "to": "jessie-kathleen-telfer-1914",
+    "matched_by": "declared-rename",
+    "display_name": "Jessie Sargent"
   },
   {
     "from": "jessie-telfer",
     "to": "john-telfer-1847",
     "matched_by": "removed-declared",
-    "display_name": "john-telfer-1847",
+    "display_name": "Jessie Telfer",
     "reason": "Fabricated child of the Ann Taylor stub. No Jessie among John Telfer (1847-1929)'s children in the books. Empty 224-byte shell with no dates."
+  },
+  {
+    "from": "john-james-smith",
+    "to": "john-smith",
+    "matched_by": "namekey",
+    "display_name": "John James Smith"
+  },
+  {
+    "from": "john-james-telfer-farrow",
+    "to": "john-farrow",
+    "matched_by": "display_name",
+    "display_name": "John James Telfer Farrow"
+  },
+  {
+    "from": "john-koppio-telfer",
+    "to": "john-koppio-telfer-1862",
+    "matched_by": "vault_file",
+    "display_name": "John Koppio Telfer"
+  },
+  {
+    "from": "john-lawrie",
+    "to": "john-lawrie-1810",
+    "matched_by": "vault_file",
+    "display_name": "John Lawrie"
+  },
+  {
+    "from": "john-murray",
+    "to": "john-murray-1779",
+    "matched_by": "vault_file",
+    "display_name": "John Murray"
   },
   {
     "from": "john-telfer-of-castleton",
     "to": "john-telfer-of-castleton-1731",
     "matched_by": "removed-declared",
-    "display_name": "john-telfer-of-castleton-1731",
+    "display_name": "John Telfer (of Castleton)",
     "reason": "Bare-name URL that once resolved. Same class as adam-murray: the undated duplicate was retired by the duplicate-identity gate (commit bd834e0) with no declared successor URL, so the bare URL 404s. The person is published at john-telfer-of-castleton-1731. A URL rename, not a removal."
   },
   {
     "from": "johnnie-telfer",
     "to": "john-telfer-1847",
     "matched_by": "removed-declared",
-    "display_name": "john-telfer-1847",
+    "display_name": "Johnnie Telfer",
     "reason": "Fabricated child of the Ann Taylor stub. 'Johnnie' returns ZERO hits across all three book texts. Empty 228-byte shell with no dates."
   },
   {
     "from": "jono-telfer",
     "to": "jonathon-telfer",
     "matched_by": "removed-declared",
-    "display_name": "jonathon-telfer",
+    "display_name": "Jono Telfer",
     "reason": "Page had been TITLED with the family nickname rather than the printed name. A Telfer Family Tree (2008), printed p.144 records '3. Jonathon Scot TELFER, b. 31 Jan 1995'; Mark Telfer confirmed the family spelling as 'Scott' (2 t's) on 2026-10-25. The page is now named for the printed person and 'Jono' is recorded as an alias. This is a rename, not a removal — the person and their record are unchanged."
   },
   {
@@ -269,8 +887,14 @@
     "from": "joseph-francis-farrow",
     "to": "joseph-farrow",
     "matched_by": "removed-declared",
-    "display_name": "joseph-farrow",
+    "display_name": "Joseph Francis Farrow",
     "reason": "Slug shape changed; the person did not. Joseph Francis Farrow is the sole match — same record, canonical slug."
+  },
+  {
+    "from": "joseph-watson",
+    "to": "joseph-watson-1883",
+    "matched_by": "vault_file",
+    "display_name": "Joseph Watson"
   },
   {
     "from": "joy-barton-1954",
@@ -278,6 +902,18 @@
     "matched_by": "removed-declared",
     "display_name": "jennifer-barton",
     "reason": "Phantom name. 'Joy' is Jennifer Joy BARTON's middle name; the book prints Jennifer Joy BARTON, b. 30 Aug 1954 Tumby Bay SA. The stub split her name and published a person who does not exist. Visitors go to her real page."
+  },
+  {
+    "from": "joyce-telfer",
+    "to": "joyce-telfer-1912",
+    "matched_by": "vault_file",
+    "display_name": "Joyce Telfer"
+  },
+  {
+    "from": "julia-matilda-seebohm",
+    "to": "julia-matilda-seebohm-1876",
+    "matched_by": "display_name",
+    "display_name": "Julia Matilda Seebohm"
   },
   {
     "from": "julie-evelyn-rylance",
@@ -294,6 +930,12 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "kathryn-telfer",
+    "to": "kathryn-telfer-1961",
+    "matched_by": "vault_file",
+    "display_name": "Kathryn Mavis Telfer"
+  },
+  {
     "from": "keith-gordon-pedler",
     "to": "keith-pedler",
     "matched_by": "removed-declared",
@@ -301,11 +943,23 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "kenneth-gregory-virgen",
+    "to": "kenneth-gregory-virgen-1925",
+    "matched_by": "namekey",
+    "display_name": "Kenneth Gregory Virgen"
+  },
+  {
     "from": "kenneth-james-pedler",
     "to": "kenneth-pedler",
     "matched_by": "removed-declared",
     "display_name": "kenneth-pedler",
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
+  },
+  {
+    "from": "kenneth-telfer",
+    "to": "kenneth-telfer-1906",
+    "matched_by": "declared-rename",
+    "display_name": "Kenneth Telfer"
   },
   {
     "from": "kerryn-leigh-manuel",
@@ -350,11 +1004,47 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "lancelot-watson",
+    "to": "lancelot-watson-1888",
+    "matched_by": "vault_file",
+    "display_name": "Lancelot Hobart Watson"
+  },
+  {
+    "from": "leslie-james-dillon",
+    "to": "leslie-james-dillon-1916",
+    "matched_by": "vault_file",
+    "display_name": "Leslie James Dillon"
+  },
+  {
+    "from": "levi-telfer",
+    "to": "levi-telfer-2017",
+    "matched_by": "display_name",
+    "display_name": "Levi Leonard Timothy Telfer"
+  },
+  {
+    "from": "lilian-parker",
+    "to": "lilian-parker-1922",
+    "matched_by": "vault_file",
+    "display_name": "Lilian Jean Parker"
+  },
+  {
+    "from": "lillian-may-telfer",
+    "to": "lillian-telfer",
+    "matched_by": "namekey",
+    "display_name": "Lillian May Telfer"
+  },
+  {
     "from": "lillian-may-telfer-1872",
     "to": "lillian-telfer",
     "matched_by": "removed-declared",
     "display_name": "lillian-telfer",
     "reason": "Stale slug from the pre-correction state. Lillian May Telfer's birth was corrected 1872 -> 7 Aug 1873 (Corrections Log item 2; Tree pp. 287 & 291). Her current slug is derived from the NAME ('lillian-telfer'), so the old year-suffixed URL must resolve to the corrected page."
+  },
+  {
+    "from": "lindsay-telfer",
+    "to": "lindsay-telfer-1920",
+    "matched_by": "vault_file",
+    "display_name": "Lindsay Telfer"
   },
   {
     "from": "lola-may-paterson-1913",
@@ -364,11 +1054,131 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "lucy-agnes-parker",
+    "to": "lucy-agnes-parker-1881",
+    "matched_by": "display_name",
+    "display_name": "Lucy Agnes Parker"
+  },
+  {
+    "from": "mabel-winifred-parker",
+    "to": "mabel-winifred-parker-1890",
+    "matched_by": "display_name",
+    "display_name": "Mabel Winifred Parker"
+  },
+  {
+    "from": "maifie-telfer",
+    "to": "maifie-telfer-1913",
+    "matched_by": "vault_file",
+    "display_name": "Maifie Telfer"
+  },
+  {
+    "from": "margaret-armstrong",
+    "to": "margaret-armstrong-1745",
+    "matched_by": "display_name",
+    "display_name": "Margaret Armstrong"
+  },
+  {
+    "from": "margaret-dougal-smith",
+    "to": "margaret-dougal-smith-1868",
+    "matched_by": "vault_file",
+    "display_name": "Margaret Dougal Smith"
+  },
+  {
+    "from": "margaret-telfer-1801",
+    "to": "margaret-telfer",
+    "matched_by": "declared-rename",
+    "display_name": "Margaret Telfer"
+  },
+  {
+    "from": "maria-clara-telfer",
+    "to": "maria-clara-telfer-1878",
+    "matched_by": "vault_file",
+    "display_name": "Maria Clara Telfer"
+  },
+  {
+    "from": "marian-cornish",
+    "to": "marian-cornish-1896",
+    "matched_by": "declared-rename",
+    "display_name": "Marian Telfer Cornish"
+  },
+  {
     "from": "marion-vida",
     "to": "marion-lawrie-1888",
     "matched_by": "removed-declared",
-    "display_name": "marion-lawrie-1888",
+    "display_name": "Marion Vida",
     "reason": "Slug changed by a vault correction on 2026-10-23 (card itc-20261023-1). This person's given names had been stored as the SURNAME — 'Marion Vida' where only the last word is the surname — so the page rendered under a false name. The vault record was split into first/middle/last correctly and the dates confirmed against their father's timeline (Robert Dunlop Lawrie), which also made them properly DECEASED rather than defaulting to living. The old URL must resolve to the corrected page."
+  },
+  {
+    "from": "martha-allen",
+    "to": "martha-allen-1840",
+    "matched_by": "display_name",
+    "display_name": "Martha Allen"
+  },
+  {
+    "from": "martha-cameron",
+    "to": "martha-cameron-1873",
+    "matched_by": "vault_file",
+    "display_name": "Martha Telfer Cameron"
+  },
+  {
+    "from": "martha-henstridge",
+    "to": "martha-henstridge-1854",
+    "matched_by": "vault_file",
+    "display_name": "Martha Henstridge"
+  },
+  {
+    "from": "martha-masters",
+    "to": "martha-masters-1814",
+    "matched_by": "vault_file",
+    "display_name": "Martha Masters"
+  },
+  {
+    "from": "mary-anne-mcintyre",
+    "to": "mary-anne-mcintyre-1836",
+    "matched_by": "vault_file",
+    "display_name": "Mary Anne McIntyre"
+  },
+  {
+    "from": "mary-bayes-farrow",
+    "to": "mary-bayes-farrow-1875",
+    "matched_by": "namekey",
+    "display_name": "Mary Bayes Farrow"
+  },
+  {
+    "from": "mary-jane-paynter",
+    "to": "mary-jane-paynter-1861",
+    "matched_by": "vault_file",
+    "display_name": "Mary Jane Paynter"
+  },
+  {
+    "from": "mary-masters",
+    "to": "mary-masters-1852",
+    "matched_by": "vault_file",
+    "display_name": "Mary Ellen Masters"
+  },
+  {
+    "from": "melville-telfer",
+    "to": "melville-telfer-1914",
+    "matched_by": "vault_file",
+    "display_name": "Melville Bruce Telfer"
+  },
+  {
+    "from": "mina-evelyn-parker",
+    "to": "mina-evelyn-parker-1897",
+    "matched_by": "display_name",
+    "display_name": "Mina Evelyn Parker"
+  },
+  {
+    "from": "mitchell-telfer",
+    "to": "mitchell-telfer-2008",
+    "matched_by": "display_name",
+    "display_name": "Mitchell Telfer"
+  },
+  {
+    "from": "murray-telfer",
+    "to": "murray-telfer-1924",
+    "matched_by": "vault_file",
+    "display_name": "Murray John Telfer"
   },
   {
     "from": "nicholas-andre-maddern-1974",
@@ -381,8 +1191,14 @@
     "from": "nick-telfer",
     "to": "nicholas-telfer",
     "matched_by": "removed-declared",
-    "display_name": "nicholas-telfer",
+    "display_name": "Nick Telfer",
     "reason": "Page had been TITLED with the family nickname rather than the printed name. A Telfer Family Tree (2008), printed p.144 records '2. Nicholas Adam TELFER, b. 11 Apr 1988 Tumby Bay, SA'. The page is now named for the printed person and 'Nick' is recorded as an alias. This is a rename, not a removal — the person and their record are unchanged."
+  },
+  {
+    "from": "noela-pauline-virgen",
+    "to": "noela-pauline-virgen-1921",
+    "matched_by": "namekey",
+    "display_name": "Noela Pauline Virgen"
   },
   {
     "from": "nola-elizabeth-nicholson-1959",
@@ -392,6 +1208,24 @@
     "reason": "Phantom name from the book's OCR text layer. Printed Supplement p.145 reads Helen Elizabeth NICHOLSON, b. 8 Oct 1959 Mt Gambier SA. The stub's 'Nola', her husband's birth year (1957 against 1967) and the marriage year (1980 against 1997) were all OCR errors, now retracted."
   },
   {
+    "from": "olive-mary-lillecrapp",
+    "to": "olive-mary-lillecrapp-1899",
+    "matched_by": "vault_file",
+    "display_name": "Olive Mary Lillecrapp"
+  },
+  {
+    "from": "paul-ivory",
+    "to": "paul-ivory-1955",
+    "matched_by": "display_name",
+    "display_name": "Paul Ivory"
+  },
+  {
+    "from": "penny-telfer",
+    "to": "penny-telfer-1960",
+    "matched_by": "vault_file",
+    "display_name": "Penny Telfer"
+  },
+  {
     "from": "phillip-andrew-fatchen",
     "to": "phillip-fatchen",
     "matched_by": "removed-declared",
@@ -399,11 +1233,77 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "phineas-baker",
+    "to": "phineas-baker-1870",
+    "matched_by": "vault_file",
+    "display_name": "Phineas Baker"
+  },
+  {
+    "from": "ralph-drummond",
+    "to": "ralph-drummond-1792",
+    "matched_by": "vault_file",
+    "display_name": "Ralph Drummond"
+  },
+  {
+    "from": "reginald-telfer",
+    "to": "reginald-masters-telfer-1922",
+    "matched_by": "declared-rename",
+    "display_name": "Reginald Telfer"
+  },
+  {
+    "from": "richard-paynter",
+    "to": "richard-paynter-1838",
+    "matched_by": "vault_file",
+    "display_name": "Richard Paynter"
+  },
+  {
+    "from": "richard-watson",
+    "to": "richard-watson-1910",
+    "matched_by": "vault_file",
+    "display_name": "Richard Lancelot Watson"
+  },
+  {
+    "from": "rita-telfer",
+    "to": "rita-telfer-1909",
+    "matched_by": "vault_file",
+    "display_name": "Rita Joyce Telfer"
+  },
+  {
+    "from": "robert-dunlop-lawrie",
+    "to": "robert-dunlop-lawrie-1850",
+    "matched_by": "display_name",
+    "display_name": "Robert Dunlop Lawrie"
+  },
+  {
+    "from": "robert-haining",
+    "to": "robert-haining-1802",
+    "matched_by": "vault_file",
+    "display_name": "Robert Haining"
+  },
+  {
+    "from": "robert-telfer",
+    "to": "robert-telfer-1835",
+    "matched_by": "vault_file",
+    "display_name": "Robert Telfer"
+  },
+  {
+    "from": "robert-telfer-dillon",
+    "to": "robert-telfer-dillon-1862",
+    "matched_by": "vault_file",
+    "display_name": "Robert Telfer Dillon"
+  },
+  {
     "from": "robina-telfer",
     "to": "john-telfer-1847",
     "matched_by": "removed-declared",
-    "display_name": "john-telfer-1847",
+    "display_name": "Robina Telfer",
     "reason": "Fabricated child of the Ann Taylor stub. The only 'Robina' in the books belongs to the Scottish Newcastleton branch (Borders p.361), not the South Australian 1847 line. Empty 224-byte shell with no dates."
+  },
+  {
+    "from": "rose-rankin",
+    "to": "rose-rankin-1900",
+    "matched_by": "vault_file",
+    "display_name": "Rose Isabel Margaret Paynter (Rankin)"
   },
   {
     "from": "ross-kelvin-fatchen-1948",
@@ -413,11 +1313,35 @@
     "reason": "URL rename only: the person is unchanged and still published, the slug moved to the canonical form (full Christian names dropped to given+family, or a living-person disambiguator added). Nothing was removed from the tree, so this is a redirect, not a retirement."
   },
   {
+    "from": "ruth-penna",
+    "to": "ruth-penna-1863",
+    "matched_by": "vault_file",
+    "display_name": "Ruth Penna"
+  },
+  {
+    "from": "ruth-telfer",
+    "to": "ruth-telfer-1931",
+    "matched_by": "display_name",
+    "display_name": "Ruth Telfer"
+  },
+  {
+    "from": "sarah-jacobs",
+    "to": "sarah-jacobs-1763",
+    "matched_by": "vault_file",
+    "display_name": "Sarah Jacobs"
+  },
+  {
     "from": "sarah-nicholson",
     "to": "sarah-nicholson-1984",
     "matched_by": "removed-declared",
     "display_name": "sarah-nicholson-1984",
     "reason": "Duplicate stub for Sarah Jane Nicholson (b. 11 Nov 1984), daughter of Gerald Nicholson and Kaye Lorraine Meyers. This record carried the bare slug /people/sarah-nicholson/ and her middle name was lost; the vault profile now publishes /people/sarah-nicholson-1984/. One child, one page."
+  },
+  {
+    "from": "septimus-dillon",
+    "to": "septimus-dillon-1871",
+    "matched_by": "display_name",
+    "display_name": "Septimus Dillon"
   },
   {
     "from": "shane-daniel-pedler",
@@ -448,11 +1372,59 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "shirley-telfer",
+    "to": "shirley-telfer-1929",
+    "matched_by": "vault_file",
+    "display_name": "Shirley Edna Telfer"
+  },
+  {
+    "from": "sophia-baker",
+    "to": "sophia-baker-1829",
+    "matched_by": "vault_file",
+    "display_name": "Sophia Baker"
+  },
+  {
+    "from": "sophia-harriett-ridgway",
+    "to": "sophia-harriett-ridgway-1868",
+    "matched_by": "vault_file",
+    "display_name": "Sophia Harriett Ridgway"
+  },
+  {
+    "from": "sophia-march",
+    "to": "sophia-march-1803",
+    "matched_by": "vault_file",
+    "display_name": "Sophia March"
+  },
+  {
+    "from": "sophia-parker",
+    "to": "sophia-parker-lawrie-1886",
+    "matched_by": "declared-rename",
+    "display_name": "Sophia Parker"
+  },
+  {
+    "from": "sophia-parker-lawrie",
+    "to": "sophia-parker-lawrie-1886",
+    "matched_by": "display_name",
+    "display_name": "Sophia Parker Lawrie"
+  },
+  {
+    "from": "sophia-webster",
+    "to": "sophia-march-1803",
+    "matched_by": "tagset",
+    "display_name": "Sophia Webster"
+  },
+  {
     "from": "stanley-lawrence-pedler-1948",
     "to": "allan-pedler",
     "matched_by": "removed-declared",
     "display_name": "allan-pedler",
     "reason": "Phantom, not a person. Created from the 2008 Supplement OCR line 'stan Laweonce PEDLER, b. 20 Dec 1948', which is 'Allan Lawrence PEDLER, b. 20 Dec 1946'. Gladys own chapter in From the Borders to the Bush names four children (Stanley James, Mary Ellen, Shirley Irene, Allan Lawrence) and states 'On 20th December, 1946, our next baby boy, Allan Lawrence, was born.'"
+  },
+  {
+    "from": "stella-winifred-parker",
+    "to": "stella-winifred-parker-1899",
+    "matched_by": "display_name",
+    "display_name": "Stella Winifred Parker"
   },
   {
     "from": "susan-irene-pedler",
@@ -462,6 +1434,60 @@
     "reason": "Duplicate profile created 2026-10-26 when a vault note was written for the same person who already had a record without a vault_file. The pipeline keys on the full-name slug, producing a second, year-less profile alongside the real one. Two records for one living person is a worse fault than a missing record. The surviving profile has the vault note, the birth year and every incoming reference."
   },
   {
+    "from": "sydney-parker",
+    "to": "sydney-parker-1922",
+    "matched_by": "vault_file",
+    "display_name": "Sydney Hugh Parker"
+  },
+  {
+    "from": "thelma-ellen-parker",
+    "to": "thelma-ellen-parker-1924",
+    "matched_by": "display_name",
+    "display_name": "Thelma Ellen Parker"
+  },
+  {
+    "from": "thomas-cleveland-dillon",
+    "to": "thomas-cleveland-dillon-1900",
+    "matched_by": "display_name",
+    "display_name": "Thomas Cleveland Dillon"
+  },
+  {
+    "from": "timothy-telfer",
+    "to": "timothy-telfer-1959",
+    "matched_by": "display_name",
+    "display_name": "Timothy Neil Telfer"
+  },
+  {
+    "from": "trevor-andrew-thomson",
+    "to": "trevor-andrew-thomson-1914",
+    "matched_by": "vault_file",
+    "display_name": "Trevor Andrew Thomson"
+  },
+  {
+    "from": "vera-dillon",
+    "to": "vera-dillon-1905",
+    "matched_by": "display_name",
+    "display_name": "Vera Dillon"
+  },
+  {
+    "from": "vernon-ray-st-clair-telfer",
+    "to": "vernon-ray-st-clair-telfer-1879",
+    "matched_by": "vault_file",
+    "display_name": "Vernon Ray St. Clair Telfer"
+  },
+  {
+    "from": "vida-telfer",
+    "to": "vida-telfer-1919",
+    "matched_by": "vault_file",
+    "display_name": "Vida Telfer"
+  },
+  {
+    "from": "violet-hope-telfer",
+    "to": "violet-hope-telfer-1883",
+    "matched_by": "vault_file",
+    "display_name": "Violet Hope Telfer"
+  },
+  {
     "from": "vonda-joy-telfer",
     "to": "vonda-joy-telfer-1948",
     "matched_by": "removed-declared",
@@ -469,10 +1495,64 @@
     "reason": "URL rename, not a removal. The profile gained its birth-year suffix in commit 2ade6f6, which renamed the page without declaring a redirect, so the old bare URL silently 404'd. Same person, same vault note (Vonda Joy Telfer (b. 1948).md)."
   },
   {
+    "from": "walter-baker",
+    "to": "walter-baker-1865",
+    "matched_by": "vault_file",
+    "display_name": "Walter Baker"
+  },
+  {
+    "from": "walter-telfer",
+    "to": "walter-telfer-1884",
+    "matched_by": "vault_file",
+    "display_name": "Walter Telfer"
+  },
+  {
     "from": "wendy-lynette-saviour",
     "to": "wendy-siviour",
     "matched_by": "removed-declared",
     "display_name": "wendy-siviour",
     "reason": "Duplicate under a misspelled surname. The page reads SIVIOUR; this record's 'Saviour' is an OCR slip, and the stub's marriage date also disagreed with the page. The vault profile is Wendy Lynette Siviour, b. 10 Dec 1969 Pt Lincoln SA."
+  },
+  {
+    "from": "wilhelm-seebohm",
+    "to": "wilhelm-seebohm-1833",
+    "matched_by": "vault_file",
+    "display_name": "Wilhelm Seebohm"
+  },
+  {
+    "from": "william-baker",
+    "to": "william-baker-1853",
+    "matched_by": "vault_file",
+    "display_name": "William Baker"
+  },
+  {
+    "from": "william-henry-parker",
+    "to": "william-henry-parker-1893",
+    "matched_by": "display_name",
+    "display_name": "William Henry Parker"
+  },
+  {
+    "from": "william-john-baker",
+    "to": "william-john-baker-1831",
+    "matched_by": "vault_file",
+    "display_name": "William John Baker"
+  },
+  {
+    "from": "william-john-dillon",
+    "to": "william-dillon",
+    "matched_by": "display_name",
+    "display_name": "William John Dillon"
+  },
+  {
+    "from": "william-masters",
+    "to": "william-masters-1838",
+    "matched_by": "vault_file",
+    "display_name": "William Williams Masters"
+  },
+  {
+    "from": "zabella-telfer",
+    "to": "zabella-telfer-2019",
+    "matched_by": "display_name",
+    "display_name": "Zabella Violet Zelda Telfer"
   }
 ]

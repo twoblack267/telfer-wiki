@@ -1,382 +1,4931 @@
 {
- "generated_at": "2026-09-22",
- "note": "Slug baseline for emit-git-slug-redirects.mjs. The CI runner gets a SHALLOW clone, so `git log -2 -- src/data/people.json` can return only one commit even with fetch-depth 2 (a commit that changed workflows does not count). This committed snapshot is the fallback comparison base: the slug set as at the last state whose pages were actually deployed. Refreshed by regenerate-data.sh after a successful publish.",
- "count": 375,
- "slugs": [
-  "aaron-ivory-1989",
-  "adam-dillon-1870",
-  "adam-murray-1728",
-  "adam-telfer-1771",
-  "adam-telfer-1799",
-  "adam-telfer-1842",
-  "adelaide-elsie-pearl-telfer-1889",
-  "agnes-paynter-1895",
-  "agnes-telfer-1848",
-  "alan-downs",
-  "alan-telfer-1890",
-  "albert-telfer-1881",
-  "alberta-grace-lawrie-1882",
-  "alexa-telfer",
-  "alexander-brown-thomson",
-  "alexander-lawrie-1776",
-  "alfred-baker-1861",
-  "alfred-edward-lillecrapp-1869",
-  "alfred-george-stribling-1853",
-  "allan-telfer",
-  "allen-merrick",
-  "alma-ida-sporer-1880",
-  "amanda-lawrie",
-  "amy-farrow-stribling-1868",
-  "amy-telfer",
-  "amy-telfer-1884",
-  "andrew-kelly-parker-1883",
-  "andrew-telfer-1798",
-  "angela-telfer",
-  "ann-taylor-1856",
-  "ann-telfer",
-  "arnold-cuthbert-lawrie-1895",
-  "arthur-clifford-stribling-1890",
-  "avis-muriel-nicholls-1918",
-  "beatrice-mary-murray-1919",
-  "beatrice-telfer-1877",
-  "beatrice-telfer-1911",
-  "ben-stefanoff",
-  "bertha-telfer",
-  "beth-telfer-1946",
-  "carissa-telfer",
-  "caroline-edna-lawrie-1890",
-  "caroline-hosking-1851",
-  "caroline-telfer-1842",
-  "catherine-leah",
-  "charles-farrow-1836",
-  "charles-farrow-jr",
-  "charles-masters-1809",
-  "charles-masters-1837",
-  "charles-telfer-1875",
-  "charlotte-beven-1906",
-  "clara-ann-millicent-telfer-1878",
-  "clara-blanche-telfer-1883",
-  "clarice-may-telfer-1911",
-  "colin-lindsay-beaton-1915",
-  "colin-paynter-1919",
-  "colin-telfer-1889",
-  "crystal-rose-mcdonald",
-  "daisy-vera-latter-1886",
-  "dale-telfer",
-  "daryll-telfer",
-  "david-parker-1822",
-  "david-telfer-merrick-2000",
-  "dinah-flavel-1821",
-  "dinah-flavel-paynter-1869",
-  "donald-jack-hookings-1916",
-  "doris-elma-telfer-1919",
-  "dorothy-dillon",
-  "douglas-telfer-1887",
-  "douglas-telfer-1913",
-  "edith-farrow",
-  "edith-mary-kathleen-telfer",
-  "edward-albert-parker-1888",
-  "edward-telfer",
-  "edwin-ernest-clarke",
-  "edwin-telfer-1887",
-  "edwin-telfer-1921",
-  "effie-olive-telfer-1886",
-  "elisabeth-telfer-1806",
-  "elizabeth-anne-smith-1878",
-  "elizabeth-beattie-1741",
-  "elizabeth-beattie-1802",
-  "elizabeth-beattie-telfer-1832",
-  "elizabeth-beattie-telfer-1871",
-  "elizabeth-farrow",
-  "elizabeth-hannah-telfer-1836",
-  "elizabeth-liebich-1859",
-  "elizabeth-oliver-1807",
-  "elizabeth-parker-1879",
-  "elizabeth-paynter-1864",
-  "elizabeth-telfer-1774",
-  "elizabeth-telfer-1868",
-  "elizabeth-telfer-farrow-holloway-1861",
-  "elspeth-young-1722",
-  "elva-may-southwood-1896",
-  "emeline-couzens-1857",
-  "emily-amelia-telfer-1913",
-  "emily-ellen-thorpe",
-  "emily-goodwin",
-  "emma-masters-1855",
-  "emma-turner-1888",
-  "eric-john-telfer",
-  "ernest-telfer-1878",
-  "esther-cowan-1783",
-  "esther-farrow",
-  "esther-farrow-latter-1859",
-  "esther-hannah-farrow",
-  "esther-jane-telfer-1834",
-  "esther-telfer-smith-1870",
-  "ethel-edith-telfer-1894",
-  "ethel-jean-telfer-1915",
-  "eva-agnes-farrow-1877",
-  "eva-rowena-telfer-1885",
-  "fanny-baker-1863",
-  "florence-nicholas",
-  "floris-telfer-1904",
-  "frances-margaret-oswald-1861",
-  "francis-adam-telfer-1875",
-  "francis-bosanquet",
-  "francis-telfer-1768",
-  "francis-telfer-1809",
-  "francis-telfer-1875",
-  "francis-telfer-1910",
-  "francis-telfer-dillon-1864",
-  "francis-telfer-paynter-1862",
-  "francis-telfer-smith-1874",
-  "frank-lindsay",
-  "frederick-masters-1848",
-  "frederick-parker-1838",
-  "george-holloway",
-  "george-hope-farrow-1872",
-  "george-hucks-1875",
-  "george-masters-1841",
-  "george-masters-1844",
-  "george-parker",
-  "george-provis",
-  "george-sidney-gilbert-stribling-1864",
-  "george-telfer-1850",
-  "gilbert-telfer-1908",
-  "gladys-merle-telfer-1917",
-  "grantley-telfer",
-  "gwendoline-victoria-telfer-1910",
-  "gwinfred-hucks-1908",
-  "hannah-baker-1855",
-  "hannah-peacock-1862",
-  "harold-peryman-wishart-1888",
-  "harry-bunston",
-  "hazel-rose-telfer-1891",
-  "helen-telfer",
-  "henry-hatch-dillon-1866",
-  "herbert-clifford-holloway-1887",
-  "herbert-dougal-telfer-1881",
-  "howard-lindsay-parker-1920",
-  "hugh-john",
-  "hugh-kelly-parker-1896",
-  "hugh-parker-1859",
-  "hugh-parker-1864",
-  "ian-telfer-1947",
-  "inez-dillon-1905",
-  "inez-priscilla-dillon-1899",
-  "isabella-kelly-1825",
-  "isabella-mabel-parker-carne-1895",
-  "isabella-telfer-1837",
-  "isabella-telfer-1880",
-  "isobel-telfer-1798",
-  "ivan-frank-lillecrapp-1917",
-  "james-alexander-alcorn-1915",
-  "james-baker-1859",
-  "james-dillon-1861",
-  "james-edgerston-telfer-1877",
-  "james-farrow",
-  "james-gordon-steele-1892",
-  "james-masters-1846",
-  "james-robert-telfer-1866",
-  "james-telfer-1761",
-  "james-telfer-1762",
-  "james-telfer-1796",
-  "james-telfer-1829",
-  "james-telfer-1832",
-  "james-telfer-1858",
-  "james-telfer-1866",
-  "james-telfer-of-sorbietrees-1740",
-  "jane-murray-farrow-1857",
-  "jane-sophie-smith-1866",
-  "janet-dunlop-1811",
-  "janet-nichol",
-  "janet-stevenson",
-  "janet-welsh-1826",
-  "janet-welsh-telfer-1858",
-  "jared-ivory-1993",
-  "jean-murray-1810",
-  "jean-telfer-1764",
-  "jean-telfer-1840",
-  "jean-telfer-1910",
-  "jemima-masters-1850",
-  "jenet-telfer-1770",
-  "jennifer-bunston",
-  "jessie-allan",
-  "jessie-kathleen-telfer-1914",
-  "jessie-telfer",
-  "joel-ivory-1986",
-  "john-dillon",
-  "john-dillon-1827",
-  "john-farrow",
-  "john-koppio-telfer-1862",
-  "john-lawrie-1810",
-  "john-lindsay-cameron-1907",
-  "john-murray-1779",
-  "john-paynter-1921",
-  "john-smith",
-  "john-smith-1827",
-  "john-telfer-1791",
-  "john-telfer-1805",
-  "john-telfer-1840",
-  "john-telfer-1847",
-  "john-telfer-1877",
-  "john-telfer-1882",
-  "john-telfer-alick-ralph",
-  "john-telfer-of-castleton-1731",
-  "john-telfer-robert",
-  "john-watson-1851",
-  "john-watson-1916",
-  "johnnie-telfer",
-  "jono-telfer",
-  "joseph-farrow-1814",
-  "joseph-francis-farrow",
-  "joseph-march-1767",
-  "joseph-march-1797",
-  "joseph-masters-1841",
-  "joseph-masters-1853",
-  "joseph-watson-1883",
-  "joyce-telfer-1912",
-  "julia-matilda-seebohm-1876",
-  "karina-ivory",
-  "kathryn-telfer-1961",
-  "kenneth-cornish",
-  "kenneth-gregory-virgen-1925",
-  "kenneth-harry-latter-1888",
-  "kenneth-telfer-1906",
-  "kristin-stefanoff",
-  "kylie-telfer-1982",
-  "lancelot-watson-1888",
-  "laurel-bosanquet",
-  "lauren-ivory-1994",
-  "leonard-arthur-dance",
-  "lesley-thomas-telfer-1891",
-  "leslie-frank-dillon",
-  "leslie-james-dillon-1916",
-  "leslie-robert-telfer",
-  "levi-telfer-2017",
-  "lilian-daisy-dawson",
-  "lilian-parker-1922",
-  "lillian-may-telfer-1872",
-  "lindsay-telfer-1920",
-  "lloyd-wilbur-telfer-1913",
-  "lucy-agnes-parker-1881",
-  "mabel-winifred-parker-1890",
-  "maifie-telfer-1913",
-  "malcolm-duncan-cameron",
-  "malcolm-murray-cameron",
-  "margaret-armstrong-1745",
-  "margaret-dougal-smith-1868",
-  "margaret-farrow",
-  "margaret-telfer-1801",
-  "margaret-telfer-1810",
-  "margaret-telfer-1829",
-  "margaret-telfer-1849",
-  "margaret-telfer-1869",
-  "maria-clara-telfer-1878",
-  "marian-cornish-1896",
-  "marion-vida",
-  "mark-telfer-1877",
-  "mark-telfer-1986",
-  "martha-allen-1840",
-  "martha-cameron-1873",
-  "martha-henstridge-1854",
-  "martha-masters-1814",
-  "martha-masters-1839",
-  "mary-ann-dillon-1887",
-  "mary-anne-mcintyre-1836",
-  "mary-bayes-farrow-1875",
-  "mary-jane-paynter-1861",
-  "mary-masters-1852",
-  "may-foy",
-  "melville-telfer-1914",
-  "mina-evelyn-parker-1897",
-  "mitchell-telfer-2008",
-  "murray-telfer-1920",
-  "murray-telfer-1924",
-  "nick-telfer",
-  "nita-mutton",
-  "noela-pauline-virgen-1921",
-  "norman-thomas-patten-1917",
-  "olive-mary-lillecrapp-1899",
-  "paul-ivory-1955",
-  "penny-telfer-1960",
-  "peter-farrow",
-  "peter-telfer",
-  "phineas-baker-1870",
-  "ralph-drummond-1792",
-  "rebecca-telfer",
-  "reginald-masters-telfer-1922",
-  "rex-lawrie",
-  "richard-paynter-1838",
-  "richard-paynter-of-calstock",
-  "richard-pelling-latter-1860",
-  "richard-watson-1910",
-  "rita-telfer-1909",
-  "robert-agnew",
-  "robert-campbell",
-  "robert-dunlop",
-  "robert-dunlop-lawrie-1850",
-  "robert-farrow",
-  "robert-haining-1802",
-  "robert-lawrie",
-  "robert-telfer-1803",
-  "robert-telfer-1835",
-  "robert-telfer-1886",
-  "robert-telfer-dillon-1862",
-  "robina-telfer",
-  "robyn-telfer",
-  "rodger-peryman-wishart-1920",
-  "rose-rankin-1900",
-  "rosemary-curtis",
-  "rosemary-telfer-miriam",
-  "ruth-penna-1863",
-  "ruth-telfer-1931",
-  "sabina-dillon",
-  "sandra-lee-smith",
-  "sarah-farrow",
-  "sarah-jacobs-1763",
-  "septimus-dillon-1871",
-  "sheryle-telfer-1961",
-  "shirley-telfer-1929",
-  "sophia-baker-1829",
-  "sophia-harriett-ridgway-1868",
-  "sophia-march-1803",
-  "sophia-parker-lawrie-1886",
-  "sophia-telfer",
-  "stella-winifred-parker-1899",
-  "susan-lawrie",
-  "susan-telfer-1844",
-  "susan-telfer-1871",
-  "sydney-parker-1922",
-  "thelma-ellen-parker-1924",
-  "thirza-paynter",
-  "thomas-cleveland-dillon-1900",
-  "thomas-paynter-1859",
-  "thomas-telfer",
-  "timothy-telfer-1959",
-  "trevor-andrew-thomson-1914",
-  "vera-dillon-1905",
-  "vernon-ray-st-clair-telfer-1879",
-  "vida-telfer-1919",
-  "violet-hope-telfer-1883",
-  "walter-baker-1865",
-  "walter-john-hookings-1881",
-  "walter-telfer-1884",
-  "wilhelm-seebohm-1833",
-  "william-baker-1853",
-  "william-dillon",
-  "william-farrow",
-  "william-francis-telfer-1885",
-  "william-henry-parker-1893",
-  "william-humphrey-parker-1850",
-  "william-humphrey-parker-1926",
-  "william-john-baker-1831",
-  "william-masters-1838",
-  "william-telfer",
-  "william-telfer-1802",
-  "william-telfer-1811",
-  "william-telfer-1841",
-  "william-telfer-1880",
-  "william-telfer-shepherd",
-  "zabella-telfer-2019"
- ]
+  "generated_at": "2026-12-15",
+  "note": "Slug baseline for emit-git-slug-redirects.mjs. The CI runner gets a SHALLOW clone, so `git log -2 -- src/data/people.json` can return only one commit even with fetch-depth 2 (a commit that changed workflows does not count). This committed snapshot is the fallback comparison base: the slug set as at the last state whose pages were actually deployed. Refreshed by regenerate-data.sh after a successful publish. Refreshed 2026-12-15 to include the pre-rename slug set (a947011) so the git-diff emitter keeps the renamed URLs alive on every build.",
+  "count": 946,
+  "slugs": [
+    "aaron-ivory",
+    "aaron-ivory-1989",
+    "abbi-may-manuel",
+    "ada-rose-donovan",
+    "ada-satchell",
+    "adam-dillon",
+    "adam-dillon-1870",
+    "adam-murray",
+    "adam-murray-1728",
+    "adam-telfer-1771",
+    "adam-telfer-1799",
+    "adam-telfer-1842",
+    "adelaide-elsie-pearl-telfer",
+    "adelaide-elsie-pearl-telfer-1889",
+    "adelaide-telfer",
+    "adrian-james-commane-1977",
+    "adrian-light",
+    "agnes-parker",
+    "agnes-paynter",
+    "agnes-paynter-1895",
+    "agnes-telfer-1848",
+    "aimee-welch",
+    "alan-downs",
+    "alan-telfer",
+    "alan-telfer-1890",
+    "albert-campbell",
+    "albert-telfer",
+    "albert-telfer-1881",
+    "alberta-grace-lawrie",
+    "alberta-grace-lawrie-1882",
+    "alexa-telfer",
+    "alexander-brown-thomson",
+    "alexander-lawrie",
+    "alexander-lawrie-1776",
+    "alexander-telfer",
+    "alexander-telfer-1841",
+    "alfred-baker",
+    "alfred-baker-1861",
+    "alfred-edward-lillecrapp",
+    "alfred-edward-lillecrapp-1869",
+    "alfred-george-stribling",
+    "alfred-george-stribling-1853",
+    "alison-hooper",
+    "allan-pedler",
+    "allan-smith",
+    "allan-telfer",
+    "allen-merrick",
+    "alma-ida-sporer",
+    "alma-ida-sporer-1880",
+    "alma-stribling",
+    "alma-telfer",
+    "amanda-lawrie",
+    "amelia-kathleen-lucas",
+    "amie-goodson",
+    "amy-farrow-stribling",
+    "amy-farrow-stribling-1868",
+    "amy-marie-bennett",
+    "amy-telfer",
+    "amy-telfer-1884",
+    "amy-telfer-nicole",
+    "amy-vickers",
+    "andrew-david-kelly-1979",
+    "andrew-david-story",
+    "andrew-goodson",
+    "andrew-hooper",
+    "andrew-kelly-parker",
+    "andrew-kelly-parker-1883",
+    "andrew-nicholson-1956",
+    "andrew-telfer",
+    "andrew-telfer-1798",
+    "angela-telfer",
+    "angelina-telfer",
+    "ann-taylor",
+    "ann-telfer",
+    "anna-nicholson",
+    "anneliese-telfer",
+    "annie-parker",
+    "anthony-fatchen",
+    "anthony-hooper",
+    "april-telfer",
+    "arnold-cuthbert-lawrie",
+    "arnold-cuthbert-lawrie-1895",
+    "arthur-clifford-stribling",
+    "arthur-clifford-stribling-1890",
+    "arya-telfer",
+    "avis-muriel-nicholls",
+    "avis-muriel-nicholls-1918",
+    "basil-telfer",
+    "beatrice-mary-murray-1919",
+    "beatrice-telfer-1877",
+    "beatrice-telfer-1911",
+    "belinda-hooper",
+    "ben-stefanoff",
+    "benjamin-william-donovan",
+    "bernard-merchant",
+    "bertha-telfer",
+    "beth-telfer",
+    "beth-telfer-1946",
+    "bethany-lyn-vickers-1988",
+    "bradley-donald-fatchen-1968",
+    "bradley-telfer",
+    "brenda-janice-telfer-1949",
+    "brenton-siviour",
+    "brett-rylance",
+    "bronwyn-tracy-lawrie-1972",
+    "bruce-morris",
+    "bruce-telfer",
+    "byril-paynter",
+    "cameron-bates",
+    "carissa-telfer",
+    "carissa-telfer-2023",
+    "carol-petith",
+    "caroline-edna-lawrie",
+    "caroline-edna-lawrie-1890",
+    "caroline-hosking",
+    "caroline-hosking-1851",
+    "caroline-scriven",
+    "caroline-telfer",
+    "caroline-telfer-1842",
+    "carolyn-marie-lawrie-1970",
+    "carolyn-veronica-cook",
+    "catherine-lawrie",
+    "catherine-leah",
+    "catherine-walsh",
+    "charles-farrow",
+    "charles-farrow-1836",
+    "charles-farrow-jr",
+    "charles-masters",
+    "charles-masters-1809",
+    "charles-masters-1837",
+    "charles-telfer",
+    "charles-telfer-1875",
+    "charlotte-beven-1906",
+    "charlotte-hooper",
+    "christine-hunter",
+    "christine-tsim",
+    "clara-ann-millicent-telfer-1878",
+    "clara-blanche-telfer",
+    "clara-blanche-telfer-1883",
+    "clarice-may-telfer",
+    "clarice-may-telfer-1911",
+    "clayton-brodie-manuel",
+    "clayton-telfer",
+    "colin-burdon",
+    "colin-lindsay-beaton",
+    "colin-lindsay-beaton-1915",
+    "colin-paynter",
+    "colin-paynter-1919",
+    "colin-telfer",
+    "colin-telfer-1889",
+    "connor-mclaughlin",
+    "craig-hawkins",
+    "crystal-rose-mcdonald",
+    "daisy-vera-latter-1886",
+    "dalby-dennis",
+    "dale-telfer",
+    "daniel-colin-dingwall",
+    "daniel-nicholson",
+    "daryll-telfer",
+    "david-grant-kelly",
+    "david-mark-kenneth-telfer-merrick",
+    "david-murray-telfer-1961",
+    "david-parker",
+    "david-parker-1822",
+    "david-telfer-1957",
+    "david-telfer-1970",
+    "david-telfer-merrick-2000",
+    "david-vickers",
+    "dean-ronald-bassett-1958",
+    "dhurri-thiagarajah",
+    "dinah-flavel",
+    "dinah-flavel-1821",
+    "dinah-flavel-paynter",
+    "dinah-flavel-paynter-1869",
+    "doljin-anastovski",
+    "donald-fatchen",
+    "donald-jack-hookings-1916",
+    "donald-simpson",
+    "donna-felicity-biddle-1971",
+    "doris-elma-telfer",
+    "doris-telfer",
+    "dorothy-alice-donovan",
+    "dorothy-dillon",
+    "douglas-telfer",
+    "douglas-telfer-1887",
+    "douglas-telfer-1913",
+    "edith-farrow",
+    "edith-mary-kathleen-telfer",
+    "edith-telfer",
+    "edward-albert-parker",
+    "edward-albert-parker-1888",
+    "edward-cameron",
+    "edward-light",
+    "edward-telfer",
+    "edwin-ernest-clarke",
+    "edwin-telfer",
+    "edwin-telfer-1887",
+    "edwin-telfer-1921",
+    "effie-olive-telfer",
+    "effie-telfer-1887",
+    "effie-telfer-1914",
+    "elaine-telfer",
+    "elissa-bustard",
+    "elizabeth-anne-smith",
+    "elizabeth-beattie-1741",
+    "elizabeth-beattie-1802",
+    "elizabeth-beattie-telfer-1832",
+    "elizabeth-beattie-telfer-1871",
+    "elizabeth-farrow",
+    "elizabeth-hannah",
+    "elizabeth-hannah-telfer",
+    "elizabeth-hannah-telfer-1836",
+    "elizabeth-lawrie",
+    "elizabeth-liebich",
+    "elizabeth-liebich-1859",
+    "elizabeth-oliver",
+    "elizabeth-oliver-1807",
+    "elizabeth-parker",
+    "elizabeth-parker-1879",
+    "elizabeth-paynter",
+    "elizabeth-paynter-1864",
+    "elizabeth-rowbotham",
+    "elizabeth-smith",
+    "elizabeth-smith-farrow",
+    "elizabeth-telfer-1774",
+    "elizabeth-telfer-1841",
+    "elizabeth-telfer-1868",
+    "elizabeth-telfer-1896",
+    "elizabeth-telfer-farrow",
+    "elizabeth-telfer-farrow-holloway",
+    "elizabeth-telfer-farrow-holloway-1861",
+    "ella-lee-manuel",
+    "ella-paynter",
+    "ella-stribling",
+    "ellen-liebich",
+    "ellen-paynter",
+    "ellie-browne",
+    "ellie-smith",
+    "elma-ellen-martina-pugsley",
+    "elsie-marie-maddern",
+    "elspeth-young",
+    "elspeth-young-1722",
+    "elva-may-southwood",
+    "elva-may-southwood-1896",
+    "emeline-couzens",
+    "emeline-couzens-1857",
+    "emily-amelia-telfer",
+    "emily-amelia-telfer-1913",
+    "emily-ellen-thorpe",
+    "emily-goodwin",
+    "emily-michell",
+    "emily-paynter",
+    "emma-commane",
+    "emma-masters",
+    "emma-masters-1855",
+    "emma-turner-1888",
+    "ena-simpson",
+    "eric-john-telfer",
+    "eric-telfer",
+    "ernest-telfer",
+    "ernest-telfer-1878",
+    "esther-cowan",
+    "esther-cowan-1783",
+    "esther-farrow",
+    "esther-farrow-latter",
+    "esther-farrow-latter-1859",
+    "esther-hannah-farrow",
+    "esther-jane",
+    "esther-jane-telfer",
+    "esther-jane-telfer-1834",
+    "esther-naomi-lynette-telfer",
+    "esther-telfer-smith",
+    "esther-telfer-smith-1870",
+    "ethel-edith-telfer",
+    "ethel-edith-telfer-1894",
+    "ethel-jean-telfer",
+    "ethel-jean-telfer-1915",
+    "ethel-parker",
+    "eva-agnes-farrow",
+    "eva-agnes-farrow-1877",
+    "eva-rowena-telfer",
+    "eva-rowena-telfer-1885",
+    "fanny-baker",
+    "fanny-baker-1863",
+    "florence-nicholas",
+    "floris-telfer",
+    "floris-telfer-1904",
+    "florrie-paynter",
+    "frances-margaret-oswald-1861",
+    "francis-adam-telfer",
+    "francis-adam-telfer-1875",
+    "francis-bosanquet",
+    "francis-john-burton-telfer",
+    "francis-paynter",
+    "francis-telfer-1768",
+    "francis-telfer-1809",
+    "francis-telfer-1875",
+    "francis-telfer-1910",
+    "francis-telfer-dillon",
+    "francis-telfer-dillon-1864",
+    "francis-telfer-paynter",
+    "francis-telfer-paynter-1862",
+    "francis-telfer-smith",
+    "francis-telfer-smith-1874",
+    "frank-hooper",
+    "frank-lawrie",
+    "frank-lindsay",
+    "frederick-albert-paynter",
+    "frederick-masters",
+    "frederick-masters-1848",
+    "frederick-parker",
+    "frederick-parker-1848",
+    "frederick-parker-1874",
+    "garry-mclaughlin",
+    "gavin-fatchen",
+    "gaylene-hawkins",
+    "geoffrey-donald-bassett-1960",
+    "geoffrey-goodson",
+    "geoffrey-telfer-1914",
+    "geoffrey-telfer-1964",
+    "george-holloway",
+    "george-hope-farrow",
+    "george-hope-farrow-1872",
+    "george-hucks",
+    "george-hucks-1875",
+    "george-masters-1841",
+    "george-masters-1844",
+    "george-parker",
+    "george-provis",
+    "george-sidney-gilbert-stribling",
+    "george-sidney-gilbert-stribling-1864",
+    "george-stribling",
+    "george-telfer",
+    "george-telfer-1850",
+    "gerald-nicholson-1958",
+    "gilbert-telfer",
+    "gilbert-telfer-1908",
+    "gladys-merle-telfer",
+    "gladys-telfer",
+    "gordon-dennis",
+    "gordon-rylance",
+    "gordon-telfer",
+    "grantley-telfer",
+    "gwen-lillecrapp",
+    "gwenda-barton",
+    "gwendoline-hinder",
+    "gwendoline-telfer",
+    "gwendoline-victoria-telfer-1910",
+    "gwenyth-telfer",
+    "gwinfred-hucks-1908",
+    "hannah-baker",
+    "hannah-baker-1855",
+    "hannah-jones",
+    "hannah-peacock",
+    "hannah-peacock-1862",
+    "harold-peryman-wishart-1888",
+    "harriett-helen-telfer",
+    "harry-bunston",
+    "hazel-rose-telfer",
+    "hazel-rose-telfer-1891",
+    "hazel-stribling",
+    "heather-mcmurtrie",
+    "helen-king",
+    "helen-nicholson",
+    "helen-telfer",
+    "henry-hatch-dillon",
+    "henry-hatch-dillon-1866",
+    "henry-parker",
+    "herbert-clifford-holloway-1887",
+    "herbert-dougal-telfer",
+    "herbert-dougal-telfer-1881",
+    "horace-lewis-mahar",
+    "howard-holloway",
+    "howard-kennett",
+    "howard-lindsay-parker",
+    "howard-lindsay-parker-1920",
+    "hugh-john",
+    "hugh-kelly-parker",
+    "hugh-kelly-parker-1896",
+    "hugh-lawrie",
+    "hugh-parker-1859",
+    "hugh-parker-1864",
+    "ian-cameron",
+    "ian-donald-mcmurtrie-1954",
+    "ian-telfer",
+    "ian-telfer-1947",
+    "ida-latter",
+    "idona-murray",
+    "inez-dillon",
+    "inez-dillon-1905",
+    "inez-priscilla-dillon",
+    "inez-priscilla-dillon-1899",
+    "iris-hooper",
+    "isa-stribling",
+    "isaac-nathaniel-telfer",
+    "isabella-kelly",
+    "isabella-kelly-1825",
+    "isabella-mabel-parker-carne",
+    "isabella-mabel-parker-carne-1895",
+    "isabella-telfer",
+    "isabella-telfer-1837",
+    "isabella-telfer-1880",
+    "isobel-telfer",
+    "isobel-telfer-1798",
+    "ivan-frank-lillecrapp-1917",
+    "ivan-hooper",
+    "jack-cameron",
+    "james-alexander-alcorn",
+    "james-alexander-alcorn-1915",
+    "james-baker",
+    "james-baker-1859",
+    "james-cowan",
+    "james-dillon",
+    "james-dillon-1861",
+    "james-edgerston-telfer",
+    "james-edgerston-telfer-1877",
+    "james-farrow",
+    "james-gordon-steele-1892",
+    "james-light",
+    "james-masters",
+    "james-masters-1846",
+    "james-robert-telfer",
+    "james-robert-telfer-1866",
+    "james-sara",
+    "james-shakespeare-mahar",
+    "james-telfer",
+    "james-telfer-1761",
+    "james-telfer-1762",
+    "james-telfer-1796",
+    "james-telfer-1829",
+    "james-telfer-1832",
+    "james-telfer-1858",
+    "james-telfer-1866",
+    "james-telfer-1978",
+    "james-telfer-living",
+    "james-telfer-of-sorbietrees",
+    "james-telfer-of-sorbietrees-1740",
+    "james-william-donovan",
+    "jane-goodson",
+    "jane-murray-farrow",
+    "jane-murray-farrow-1857",
+    "jane-sophie-smith",
+    "jane-sophie-smith-1866",
+    "jane-telfer",
+    "janet-dunlop-1811",
+    "janet-lawrie-1842",
+    "janet-lawrie-1881",
+    "janet-nichol",
+    "janet-stevenson",
+    "janet-telfer",
+    "janet-welsh",
+    "janet-welsh-1826",
+    "janet-welsh-telfer",
+    "janet-welsh-telfer-1858",
+    "jared-ivory",
+    "jared-ivory-1993",
+    "jean-hinshelwood",
+    "jean-lawrie",
+    "jean-murray",
+    "jean-murray-1810",
+    "jean-telfer",
+    "jean-telfer-1764",
+    "jean-telfer-1840",
+    "jean-telfer-1910",
+    "jemima-masters",
+    "jemima-masters-1850",
+    "jenet-telfer",
+    "jenet-telfer-1770",
+    "jennifer-barton",
+    "jennifer-bunston",
+    "jennifer-dearden",
+    "jennifer-fox",
+    "jessica-hanson",
+    "jessica-telfer",
+    "jessie-allan",
+    "jessie-kathleen-telfer-1914",
+    "jessie-sargent",
+    "jessie-smith",
+    "jessie-telfer",
+    "joanna-parker",
+    "joanna-welch",
+    "joel-ivory",
+    "joel-ivory-1986",
+    "john-dillon",
+    "john-dillon-1827",
+    "john-dillon-1859",
+    "john-dillon-1882",
+    "john-ernest-telfer",
+    "john-farrow",
+    "john-james-smith",
+    "john-james-telfer-farrow",
+    "john-koppio-telfer",
+    "john-koppio-telfer-1862",
+    "john-lawrie",
+    "john-lawrie-1810",
+    "john-lawrie-1840",
+    "john-lawrie-1845",
+    "john-lindsay-cameron-1907",
+    "john-mahar",
+    "john-michell",
+    "john-murray",
+    "john-murray-1779",
+    "john-paynter",
+    "john-paynter-1921",
+    "john-ross-bassett-1963",
+    "john-rowe",
+    "john-smith",
+    "john-smith-1827",
+    "john-telfer-1805",
+    "john-telfer-1840",
+    "john-telfer-1847",
+    "john-telfer-1877",
+    "john-telfer-1882",
+    "john-telfer-alick-ralph",
+    "john-telfer-of-castleton",
+    "john-telfer-of-castleton-1731",
+    "john-telfer-robert",
+    "john-watson-1851",
+    "john-watson-1916",
+    "johnnie-telfer",
+    "jonathan-telfer",
+    "jonathon-andrew-story",
+    "jonathon-telfer",
+    "jono-telfer",
+    "jonty-tyler-manuel",
+    "jordon-telfer",
+    "joseph-farrow",
+    "joseph-farrow-1814",
+    "joseph-flavel",
+    "joseph-francis-farrow",
+    "joseph-march-1767",
+    "joseph-march-1797",
+    "joseph-masters-1841",
+    "joseph-masters-1853",
+    "joseph-watson",
+    "joseph-watson-1883",
+    "joshua-morris",
+    "joshua-paul-telfer",
+    "joy-lorraine-telfer-1952",
+    "joy-meridith-rowe-1956",
+    "joyce-telfer",
+    "joyce-telfer-1912",
+    "judith-dawn-telfer-1944",
+    "julia-matilda-seebohm",
+    "julia-matilda-seebohm-1876",
+    "julie-rylance",
+    "justin-andrew-biddle-1973",
+    "justin-mcallister",
+    "kaitlyn-paige-story",
+    "karen-michelle-fatchen-1967",
+    "karina-ivory",
+    "karla-telfer",
+    "kathleen-hancock",
+    "kathryn-telfer",
+    "kathryn-telfer-1961",
+    "kathryn-whymark",
+    "keith-pedler",
+    "keith-telfer",
+    "kelly-bates",
+    "kenneth-cornish",
+    "kenneth-gregory-virgen",
+    "kenneth-gregory-virgen-1925",
+    "kenneth-harry-latter-1888",
+    "kenneth-paynter",
+    "kenneth-pedler",
+    "kenneth-telfer",
+    "kenneth-telfer-1906",
+    "kerryn-leigh-manuel-1975",
+    "kirrilee-pedler",
+    "kirrily-sharee-maddern",
+    "kisani-elisabeth-wesseling",
+    "kristin-stefanoff",
+    "kristy-mcallister",
+    "kyla-nicholson-1980",
+    "kylie-telfer",
+    "kylie-telfer-1982",
+    "kym-jotham-commane-1981",
+    "lachlan-simpson-1901",
+    "lachlan-simpson-1935",
+    "lance-hawkins",
+    "lancelot-watson",
+    "lancelot-watson-1888",
+    "laura-smith",
+    "laurel-bosanquet",
+    "laurel-telfer",
+    "lauren-ivory",
+    "lauren-ivory-1994",
+    "lawrence-pedler",
+    "leanne-telfer",
+    "leanne-thomson",
+    "leonard-arthur-dance",
+    "lesley-thomas-telfer-1891",
+    "leslie-frank-dillon",
+    "leslie-james-dillon",
+    "leslie-james-dillon-1916",
+    "leslie-pedler",
+    "leslie-robert-telfer",
+    "levi-telfer",
+    "levi-telfer-2017",
+    "lianna-kay-hayes",
+    "lilian-daisy-dawson",
+    "lilian-parker",
+    "lilian-parker-1922",
+    "lillian-may-telfer",
+    "lillian-telfer",
+    "lincoln-joel-commane-1979",
+    "lindsay-burton-telfer",
+    "lindsay-rowe-1954",
+    "lindsay-stribling",
+    "lindsay-telfer",
+    "lindsay-telfer-1920",
+    "lloyd-wilbur-telfer-1913",
+    "lola-paterson",
+    "lorna-paynter",
+    "lucy-agnes-parker",
+    "lucy-agnes-parker-1881",
+    "luke-caleb-telfer",
+    "lyall-telfer",
+    "lyndell-marie-telfer-1951",
+    "lyndy-trevaskis",
+    "lynette-large",
+    "lynette-ruth-gordge",
+    "lynton-brett-manuel-1973",
+    "mabel-winifred-parker",
+    "mabel-winifred-parker-1890",
+    "maifie-telfer",
+    "maifie-telfer-1913",
+    "malcolm-duncan-cameron",
+    "malcolm-geoffrey-fatchen-1942",
+    "malcolm-george-telfer",
+    "malcolm-lawrie",
+    "malcolm-murray-cameron",
+    "malvern-reginald-telfer",
+    "margaret-armstrong",
+    "margaret-armstrong-1745",
+    "margaret-brown",
+    "margaret-dillon",
+    "margaret-dougal-smith",
+    "margaret-dougal-smith-1868",
+    "margaret-dunn",
+    "margaret-farrow",
+    "margaret-parker-1857",
+    "margaret-parker-1872",
+    "margaret-richardson",
+    "margaret-telfer",
+    "margaret-telfer-1801",
+    "margaret-telfer-1810",
+    "margaret-telfer-1829",
+    "margaret-telfer-1849",
+    "margaret-telfer-1869",
+    "margaret-telfer-1962",
+    "margaret-telfer-living",
+    "margaret-telfer-rutherford",
+    "maria-clara-telfer",
+    "maria-clara-telfer-1878",
+    "marian-cornish",
+    "marian-cornish-1896",
+    "marion-lawrie-1838",
+    "marion-lawrie-1888",
+    "marion-vida",
+    "marjory-evelyn-barton-1942",
+    "mark-david-bassett-1962",
+    "mark-hanson",
+    "mark-telfer",
+    "mark-telfer-1877",
+    "mark-telfer-1986",
+    "mark-telfer-living",
+    "mark-welch",
+    "martha-allen",
+    "martha-allen-1840",
+    "martha-cameron",
+    "martha-cameron-1873",
+    "martha-henstridge",
+    "martha-henstridge-1854",
+    "martha-masters",
+    "martha-masters-1814",
+    "martha-masters-1839",
+    "martha-parker",
+    "martha-telfer",
+    "martin-telfer",
+    "mary-ann-dillon-1887",
+    "mary-anne-mcintyre",
+    "mary-anne-mcintyre-1836",
+    "mary-bayes-farrow",
+    "mary-bayes-farrow-1875",
+    "mary-ellen-pedler-1940",
+    "mary-jane-liebich",
+    "mary-jane-mansfield",
+    "mary-jane-paynter",
+    "mary-jane-paynter-1861",
+    "mary-masters",
+    "mary-masters-1852",
+    "mary-paynter",
+    "mary-telfer",
+    "mary-telfer-1893",
+    "mary-telfer-living",
+    "matthew-blake-kelly-1977",
+    "matthew-john-commane-1975",
+    "maud-jean-holloway",
+    "may-foy",
+    "megan-jane-portlock",
+    "melinda-walsh",
+    "melville-telfer",
+    "melville-telfer-1914",
+    "michael-hooper",
+    "michael-scott-telfer-1986",
+    "michaela-jayne-story",
+    "michelle-elizabeth-bassett-1973",
+    "michelle-spratt",
+    "mildred-mary-mahar",
+    "millicent-telfer",
+    "mina-evelyn-parker",
+    "mina-evelyn-parker-1897",
+    "miriam-ruth-telfer-1949",
+    "mitchell-telfer",
+    "mitchell-telfer-2008",
+    "monica-paynter",
+    "morris-telfer",
+    "muriel-crespin",
+    "murray-telfer",
+    "murray-telfer-1920",
+    "murray-telfer-1924",
+    "nancy-telfer",
+    "narelle-telfer",
+    "natasha-hanson",
+    "neil-telfer",
+    "nicholas-andre-maddern",
+    "nicholas-telfer",
+    "nick-telfer",
+    "nicole-welch",
+    "nita-mutton",
+    "noela-pauline-virgen",
+    "noela-pauline-virgen-1921",
+    "norman-thomas-patten-1917",
+    "olive-mary-lillecrapp",
+    "olive-mary-lillecrapp-1899",
+    "oliver-paynter",
+    "paul-ivory",
+    "paul-ivory-1955",
+    "penny-telfer",
+    "penny-telfer-1960",
+    "peter-farrow",
+    "peter-goodson",
+    "peter-james-manuel",
+    "peter-telfer",
+    "petrea-elizabeth-fatchen-1972",
+    "phillip-fatchen",
+    "phillip-simpson",
+    "phineas-baker",
+    "phineas-baker-1870",
+    "phyllis-marjorie-fatchen-1934",
+    "rachel-veronika-lakos",
+    "ralph-drummond",
+    "ralph-drummond-1792",
+    "raymond-hawkins",
+    "rebecca-jayne-kelly-1975",
+    "rebecca-telfer",
+    "reginald-masters-telfer-1922",
+    "reginald-telfer",
+    "rex-lawrie",
+    "rex-nicholson-1961",
+    "rhodes-telfer",
+    "richard-hooper",
+    "richard-paynter",
+    "richard-paynter-1838",
+    "richard-paynter-of-calstock",
+    "richard-pelling-latter-1860",
+    "richard-walsh",
+    "richard-watson",
+    "richard-watson-1910",
+    "rita-telfer",
+    "rita-telfer-1909",
+    "robert-agnew",
+    "robert-allan-burton-telfer",
+    "robert-campbell",
+    "robert-dunlop",
+    "robert-dunlop-lawrie",
+    "robert-dunlop-lawrie-1850",
+    "robert-farrow",
+    "robert-godfrey",
+    "robert-haining",
+    "robert-haining-1802",
+    "robert-lawrie",
+    "robert-norman-maddern",
+    "robert-telfer",
+    "robert-telfer-1803",
+    "robert-telfer-1835",
+    "robert-telfer-1886",
+    "robert-telfer-dillon",
+    "robert-telfer-dillon-1862",
+    "robin-healey",
+    "robina-telfer",
+    "robyn-telfer",
+    "rodger-peryman-wishart-1920",
+    "roger-graham-fatchen-1961",
+    "roger-hooper",
+    "roland-telfer",
+    "ronald-faller",
+    "ronald-rex-fatchen",
+    "ronald-simpson",
+    "ronald-smith",
+    "ronald-telfer",
+    "rose-rankin",
+    "rose-rankin-1900",
+    "rose-telfer",
+    "rosemary-curtis",
+    "rosemary-telfer-miriam",
+    "roslyn-white",
+    "ross-fatchen",
+    "roxanne-kay-lawrie-1968",
+    "roy-rowe-1960",
+    "ruby-telfer",
+    "ruth-carson",
+    "ruth-littlejohn",
+    "ruth-penna",
+    "ruth-penna-1863",
+    "ruth-telfer",
+    "ruth-telfer-1931",
+    "ryan-telfer-1982",
+    "ryan-telfer-2001",
+    "sabina-dillon",
+    "sally-walsh",
+    "samantha-walsh",
+    "samuel-joel-telfer",
+    "sandra-lee-smith",
+    "sandra-philpott",
+    "sarah-farrow",
+    "sarah-jacobs",
+    "sarah-jacobs-1763",
+    "sarah-morris",
+    "sarah-nicholson-1984",
+    "septimus-dillon",
+    "septimus-dillon-1871",
+    "shane-pedler",
+    "shannon-telfer",
+    "sharon-fatchen",
+    "sharon-pedler",
+    "sheryle-telfer",
+    "sheryle-telfer-1961",
+    "shirley-rene-pedler-1942",
+    "shirley-telfer",
+    "shirley-telfer-1929",
+    "simeon-david-telfer-1983",
+    "simon-james-vickers-1985",
+    "simon-telfer",
+    "simon-trent-maddern-1978",
+    "sophia-baker",
+    "sophia-baker-1829",
+    "sophia-harriett-ridgway",
+    "sophia-harriett-ridgway-1868",
+    "sophia-march",
+    "sophia-march-1803",
+    "sophia-parker",
+    "sophia-parker-lawrie",
+    "sophia-parker-lawrie-1886",
+    "sophia-telfer",
+    "sophia-webster",
+    "stanley-james-pedler-1938",
+    "stella-winifred-parker",
+    "stella-winifred-parker-1899",
+    "stephen-bates",
+    "stephen-craig-lawrie-1966",
+    "steven-telfer",
+    "sukanya-lee",
+    "susan-lawrie",
+    "susan-lucas",
+    "susan-pedler",
+    "susan-telfer-1844",
+    "susan-telfer-1871",
+    "susan-telfer-of-german-creek",
+    "sydney-parker",
+    "sydney-parker-1922",
+    "sylvia-kennett",
+    "tahlia-morris",
+    "tara-mclaughlin",
+    "terence-hooper",
+    "terence-simpson",
+    "thelma-ellen-parker",
+    "thelma-ellen-parker-1924",
+    "thirza-paynter",
+    "thomas-cleveland-dillon",
+    "thomas-cleveland-dillon-1900",
+    "thomas-dennis",
+    "thomas-holloway",
+    "thomas-paynter",
+    "thomas-paynter-1859",
+    "timothy-hooper",
+    "timothy-telfer",
+    "timothy-telfer-1959",
+    "trevor-andrew-thomson",
+    "trevor-andrew-thomson-1914",
+    "vera-dillon",
+    "vera-dillon-1905",
+    "vera-lillecrapp",
+    "vernon-ray-st-clair-telfer",
+    "vernon-ray-st-clair-telfer-1879",
+    "vida-telfer",
+    "vida-telfer-1919",
+    "violet-hope-telfer",
+    "violet-hope-telfer-1883",
+    "viva-paynter",
+    "vivonne-joy-fatchen-1966",
+    "vonda-joy-telfer-1948",
+    "wade-peter-manuel-1975",
+    "walter-baker",
+    "walter-baker-1865",
+    "walter-gregurke",
+    "walter-john-hookings-1881",
+    "walter-paynter",
+    "walter-telfer",
+    "walter-telfer-1884",
+    "walter-vale",
+    "wendy-godfrey",
+    "wendy-siviour",
+    "wilhelm-seebohm",
+    "wilhelm-seebohm-1833",
+    "william-baker",
+    "william-baker-1853",
+    "william-dillon",
+    "william-dunn",
+    "william-farrow",
+    "william-flavel",
+    "william-francis-telfer-1885",
+    "william-henry-parker",
+    "william-henry-parker-1893",
+    "william-humphrey-parker-1850",
+    "william-humphrey-parker-1926",
+    "william-john-baker",
+    "william-john-baker-1831",
+    "william-john-dillon",
+    "william-masters",
+    "william-masters-1838",
+    "william-paynter",
+    "william-simpson",
+    "william-telfer",
+    "william-telfer-1802",
+    "william-telfer-1811",
+    "william-telfer-1841",
+    "william-telfer-1847",
+    "william-telfer-1869",
+    "william-telfer-1880",
+    "william-telfer-shepherd",
+    "zabella-telfer",
+    "zabella-telfer-2019",
+    "zachary-david-story",
+    "zachary-hanson"
+  ],
+  "identities": {
+    "aaron-ivory": {
+      "display_name": "Aaron Paul Ivory",
+      "first_name": "Aaron",
+      "middle_name": "Paul",
+      "last_name": "Ivory",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Aaron Paul Ivory (1989\u2013?).md"
+    },
+    "adam-dillon": {
+      "display_name": "Adam Dillon",
+      "first_name": "Adam",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Adam Dillon.md"
+    },
+    "adam-telfer-1842": {
+      "display_name": "Adam Francis Telfer",
+      "first_name": "Adam",
+      "middle_name": "Francis",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Adam Francis Telfer (1842\u20131925).md"
+    },
+    "adam-murray": {
+      "display_name": "Adam Murray",
+      "first_name": "Adam",
+      "middle_name": null,
+      "last_name": "Murray",
+      "tags": [
+        "bio",
+        "person",
+        "murray",
+        "scottish",
+        "stub"
+      ],
+      "vault_file": "Adam Murray (1728\u20131816).md"
+    },
+    "adam-telfer-1771": {
+      "display_name": "Adam Telfer",
+      "first_name": "Adam",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Adam Telfer (1771\u20131846).md"
+    },
+    "adam-telfer-1799": {
+      "display_name": "Adam Telfer",
+      "first_name": "Adam",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Adam Telfer (1799\u2013?).md"
+    },
+    "adelaide-elsie-pearl-telfer": {
+      "display_name": "Adelaide Elsie Pearl Telfer",
+      "first_name": "Adelaide Elsie Pearl",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Adelaide Elsie Pearl Telfer (1889\u20131976).md"
+    },
+    "alan-telfer": {
+      "display_name": "Alan Dale Telfer",
+      "first_name": "Alan",
+      "middle_name": "Dale",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor",
+        "mystery-resolved"
+      ],
+      "vault_file": "Alan Dale Telfer (1890\u20131937).md"
+    },
+    "albert-telfer": {
+      "display_name": "Albert George Telfer",
+      "first_name": "Albert",
+      "middle_name": "George",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Albert George Telfer (1881\u20131970).md"
+    },
+    "alberta-grace-lawrie": {
+      "display_name": "Alberta Grace Lawrie",
+      "first_name": "Alberta Grace",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "lawrie",
+        "carslake"
+      ],
+      "vault_file": "Alberta Grace Lawrie (1882\u20131953).md"
+    },
+    "alexander-brown-thomson": {
+      "display_name": "Alexander Brown Thomson",
+      "first_name": "Alexander",
+      "middle_name": null,
+      "last_name": "Brown Thomson",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Alexander Brown Thomson.md"
+    },
+    "alexander-lawrie": {
+      "display_name": "Alexander Lawrie",
+      "first_name": "Alexander",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "lawrie"
+      ],
+      "vault_file": "Alexander Lawrie (1776\u20131847).md"
+    },
+    "alfred-baker": {
+      "display_name": "Alfred Baker",
+      "first_name": "Alfred",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Alfred Baker (1861\u20131946).md"
+    },
+    "alfred-george-stribling": {
+      "display_name": "Alfred George Stribling",
+      "first_name": "Alfred George",
+      "middle_name": null,
+      "last_name": "Stribling",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Alfred George Stribling (c.1853\u20131928).md"
+    },
+    "allan-telfer": {
+      "display_name": "Allan Telfer",
+      "first_name": "Allan",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Allan Telfer.md"
+    },
+    "alma-ida-sporer": {
+      "display_name": "Alma Ida Sporer",
+      "first_name": "Alma",
+      "middle_name": null,
+      "last_name": "Ida Sporer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Alma Ida Sporer.md"
+    },
+    "amy-telfer-1884": {
+      "display_name": "Amy Ellen Telfer",
+      "first_name": "Amy",
+      "middle_name": "Ellen",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Amy Ellen Telfer (1884\u20131951).md"
+    },
+    "amy-farrow-stribling": {
+      "display_name": "Amy Farrow Stribling",
+      "first_name": "Amy Farrow",
+      "middle_name": null,
+      "last_name": "Stribling",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Amy Farrow Stribling (1868\u20131945).md"
+    },
+    "amy-telfer-nicole": {
+      "display_name": "Amy Nicole Telfer",
+      "first_name": "Amy",
+      "middle_name": "Nicole",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Amy Nicole Telfer.md"
+    },
+    "andrew-kelly-parker": {
+      "display_name": "Andrew Kelly Parker",
+      "first_name": "Andrew Kelly",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Andrew Kelly Parker (1883\u20131952).md"
+    },
+    "andrew-telfer": {
+      "display_name": "Andrew Telfer",
+      "first_name": "Andrew",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Andrew Telfer.md"
+    },
+    "angela-telfer": {
+      "display_name": "Angela Telfer",
+      "first_name": "Angela",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Angela Telfer.md"
+    },
+    "ann-taylor": {
+      "display_name": "Ann Taylor",
+      "first_name": "Ann",
+      "middle_name": null,
+      "last_name": "Taylor",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "taylor",
+        "in-law"
+      ],
+      "vault_file": "Ann Taylor (~1856\u2013?).md"
+    },
+    "ann-telfer": {
+      "display_name": "Ann Telfer",
+      "first_name": "Ann",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Ann Telfer.md"
+    },
+    "arnold-cuthbert-lawrie": {
+      "display_name": "Arnold Cuthbert Lawrie",
+      "first_name": "Arnold Cuthbert",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "person",
+        "lawrie"
+      ],
+      "vault_file": "Arnold Cuthbert Lawrie.md"
+    },
+    "arthur-clifford-stribling": {
+      "display_name": "Arthur Clifford Stribling",
+      "first_name": "Arthur Clifford",
+      "middle_name": null,
+      "last_name": "Stribling",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Arthur Clifford Stribling (1890\u20131918).md"
+    },
+    "avis-muriel-nicholls": {
+      "display_name": "Avis Muriel Nicholls",
+      "first_name": "Avis Muriel",
+      "middle_name": null,
+      "last_name": "Nicholls",
+      "tags": [
+        "bio",
+        "person",
+        "parker",
+        "nicholls"
+      ],
+      "vault_file": "Avis Muriel Parker Nicholls (1918\u20132009).md"
+    },
+    "ben-stefanoff": {
+      "display_name": "Ben Stefanoff",
+      "first_name": "Ben",
+      "middle_name": null,
+      "last_name": "Stefanoff",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Ben Stefanoff.md"
+    },
+    "bertha-telfer": {
+      "display_name": "Bertha Telfer",
+      "first_name": "Bertha",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Bertha Telfer.md"
+    },
+    "beth-telfer": {
+      "display_name": "Beth Telfer",
+      "first_name": "Beth",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Beth Telfer.md"
+    },
+    "carissa-telfer": {
+      "display_name": "Carissa Telfer",
+      "first_name": "Carissa",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Carissa Telfer (?\u20132023).md"
+    },
+    "caroline-telfer": {
+      "display_name": "Caroline Amelia Telfer",
+      "first_name": "Caroline",
+      "middle_name": "Amelia",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Caroline Amelia Telfer (1842\u20131929).md"
+    },
+    "caroline-edna-lawrie": {
+      "display_name": "Caroline Edna Lawrie",
+      "first_name": "Caroline Edna",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Caroline Edna Lawrie (1890\u20131957).md"
+    },
+    "caroline-hosking": {
+      "display_name": "Caroline Hosking",
+      "first_name": "Caroline",
+      "middle_name": null,
+      "last_name": "Hosking",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "hosking",
+        "lawrie"
+      ],
+      "vault_file": "Caroline Hosking (1851\u20131920).md"
+    },
+    "catherine-leah": {
+      "display_name": "Catherine Leah",
+      "first_name": "Catherine",
+      "middle_name": null,
+      "last_name": "Leah",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Catherine Leah.md"
+    },
+    "charles-farrow": {
+      "display_name": "Charles Farrow",
+      "first_name": "Charles",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "farrow",
+        "in-law"
+      ],
+      "vault_file": "Charles Farrow (~1836\u20131884).md"
+    },
+    "charles-farrow-jr": {
+      "display_name": "Charles Farrow Jr",
+      "first_name": "Charles",
+      "middle_name": null,
+      "last_name": "Farrow Jr",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Charles Farrow Jr.md"
+    },
+    "clarice-may-telfer": {
+      "display_name": "Clarice May Telfer",
+      "first_name": "Clarice May",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Clarice May Telfer (1911\u20131997).md"
+    },
+    "colin-telfer": {
+      "display_name": "Colin Roy Telfer",
+      "first_name": "Colin",
+      "middle_name": "Roy",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "tree"
+      ],
+      "vault_file": "Colin Roy Telfer (1889\u20131964).md"
+    },
+    "crystal-rose-mcdonald": {
+      "display_name": "Crystal Rose McDonald",
+      "first_name": "Crystal",
+      "middle_name": null,
+      "last_name": "Rose McDonald",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Crystal Rose McDonald.md"
+    },
+    "daryll-telfer": {
+      "display_name": "Daryll William Telfer",
+      "first_name": "Daryll",
+      "middle_name": "William",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Daryll William Telfer.md"
+    },
+    "david-parker": {
+      "display_name": "David Parker",
+      "first_name": "David",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "scottish",
+        "immigrant"
+      ],
+      "vault_file": "David Parker (1822\u20131888).md"
+    },
+    "dinah-flavel": {
+      "display_name": "Dinah Flavel",
+      "first_name": "Dinah",
+      "middle_name": null,
+      "last_name": "Flavel",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor",
+        "immigrant"
+      ],
+      "vault_file": "Dinah Flavel (1821\u20131844).md"
+    },
+    "dinah-flavel-paynter": {
+      "display_name": "Dinah Flavel Paynter",
+      "first_name": "Dinah",
+      "middle_name": null,
+      "last_name": "Flavel Paynter",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Dinah Flavel Paynter (1869\u20131958).md"
+    },
+    "doris-elma-telfer": {
+      "display_name": "Doris Elma Telfer",
+      "first_name": "Doris Elma",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Doris Elma Telfer (1919\u2013living).md"
+    },
+    "dorothy-dillon": {
+      "display_name": "Dorothy Dillon",
+      "first_name": "Dorothy",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Dorothy Dillon.md"
+    },
+    "douglas-telfer": {
+      "display_name": "Douglas Telfer",
+      "first_name": "Douglas",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Douglas Telfer (1887\u20131956).md"
+    },
+    "edith-farrow": {
+      "display_name": "Edith Farrow",
+      "first_name": "Edith",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Edith Farrow.md"
+    },
+    "edith-mary-kathleen-telfer": {
+      "display_name": "Edith Mary Kathleen Telfer",
+      "first_name": "Edith",
+      "middle_name": null,
+      "last_name": "Mary Kathleen Telfer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Edith Mary Kathleen Telfer.md"
+    },
+    "edward-albert-parker": {
+      "display_name": "Edward Albert Parker",
+      "first_name": "Edward Albert",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Edward Albert Parker (1888\u20131939).md"
+    },
+    "edward-telfer": {
+      "display_name": "Edward Telfer",
+      "first_name": "Edward",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Edward Telfer.md"
+    },
+    "edwin-ernest-clarke": {
+      "display_name": "Edwin Ernest Clarke",
+      "first_name": "Edwin",
+      "middle_name": null,
+      "last_name": "Ernest Clarke",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Edwin Ernest Clarke.md"
+    },
+    "edwin-telfer-1921": {
+      "display_name": "Edwin Telfer",
+      "first_name": "Edwin",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Edwin Roy Telfer (1921\u20132009).md"
+    },
+    "effie-olive-telfer": {
+      "display_name": "Effie Olive Telfer",
+      "first_name": "Effie Olive",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Effie Olive Telfer (1886\u20131969).md"
+    },
+    "elizabeth-anne-smith": {
+      "display_name": "Elizabeth Anne Smith",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Anne Smith",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Elizabeth Anne Smith (1878\u2013?).md"
+    },
+    "elizabeth-beattie-1741": {
+      "display_name": "Elizabeth Beattie",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Beattie",
+      "tags": [
+        "bio",
+        "person",
+        "beattie",
+        "scottish",
+        "stub"
+      ],
+      "vault_file": "Elizabeth Beattie (1741\u20131819).md"
+    },
+    "elizabeth-beattie-1802": {
+      "display_name": "Elizabeth Beattie",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Beattie",
+      "tags": [
+        "person",
+        "beattie",
+        "telfer"
+      ],
+      "vault_file": "Elizabeth Beattie (1802\u20131891).md"
+    },
+    "elizabeth-beattie-telfer-1871": {
+      "display_name": "Elizabeth Beattie Telfer",
+      "first_name": "Elizabeth Beattie",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer",
+        "beaton"
+      ],
+      "vault_file": "Elizabeth Beattie Bessie Telfer (1871\u20131948).md"
+    },
+    "elizabeth-beattie-telfer-1832": {
+      "display_name": "Elizabeth Beattie Telfer",
+      "first_name": "Elizabeth Beattie",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "Elizabeth Beattie Telfer (1832\u20131896).md"
+    },
+    "elizabeth-farrow": {
+      "display_name": "Elizabeth Farrow",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Elizabeth Farrow.md"
+    },
+    "elizabeth-hannah": {
+      "display_name": "Elizabeth Hannah",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Hannah",
+      "tags": [
+        "redirect"
+      ],
+      "vault_file": "Elizabeth Hannah (1836\u20131916).md"
+    },
+    "elizabeth-hannah-telfer": {
+      "display_name": "Elizabeth Hannah Telfer",
+      "first_name": "Elizabeth Hannah",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Elizabeth Hannah Telfer (1836\u20131916).md"
+    },
+    "elizabeth-telfer-1774": {
+      "display_name": "Elizabeth Hutton Telfer",
+      "first_name": "Elizabeth",
+      "middle_name": "Hutton",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "ancestor",
+        "hutton"
+      ],
+      "vault_file": "Elizabeth Hutton Telfer (1774\u20131853).md"
+    },
+    "elizabeth-oliver": {
+      "display_name": "Elizabeth Oliver",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Oliver",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "oliver",
+        "in-law"
+      ],
+      "vault_file": "Elizabeth Oliver (1807\u20131846).md"
+    },
+    "elizabeth-parker": {
+      "display_name": "Elizabeth Parker",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Elizabeth Parker (1879\u20131957).md"
+    },
+    "elizabeth-paynter": {
+      "display_name": "Elizabeth Paynter",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Paynter",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Elizabeth Paynter (1864\u20131928).md"
+    },
+    "elizabeth-telfer-1868": {
+      "display_name": "Elizabeth Telfer",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Elizabeth Telfer (1868\u20131950).md"
+    },
+    "elizabeth-telfer-farrow-holloway": {
+      "display_name": "Elizabeth Telfer Farrow Holloway",
+      "first_name": "Elizabeth Telfer",
+      "middle_name": null,
+      "last_name": "Farrow Holloway",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "farrow",
+        "ancestor"
+      ],
+      "vault_file": "Elizabeth Telfer Farrow Holloway (1861\u20131946).md"
+    },
+    "elizabeth-telfer-farrow": {
+      "display_name": "Elizabeth Telfer Farrow",
+      "first_name": "Elizabeth Telfer",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "redirect"
+      ],
+      "vault_file": "Elizabeth Telfer Farrow.md"
+    },
+    "elspeth-young": {
+      "display_name": "Elspeth Young",
+      "first_name": "Elspeth",
+      "middle_name": null,
+      "last_name": "Young",
+      "tags": [
+        "young",
+        "castleton",
+        "roxburghshire",
+        "scotland"
+      ],
+      "vault_file": "Elspeth Young (1722\u2013?).md"
+    },
+    "emeline-couzens": {
+      "display_name": "Emeline Couzens",
+      "first_name": "Emeline",
+      "middle_name": null,
+      "last_name": "Couzens",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Emeline Couzens (1857\u20131949).md"
+    },
+    "emily-amelia-telfer": {
+      "display_name": "Emily Amelia Telfer",
+      "first_name": "Emily Amelia",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Emily Amelia Telfer (1913\u2013living).md"
+    },
+    "emily-ellen-thorpe": {
+      "display_name": "Emily Ellen Thorpe",
+      "first_name": "Emily",
+      "middle_name": null,
+      "last_name": "Ellen Thorpe",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Emily Ellen Thorpe.md"
+    },
+    "eric-john-telfer": {
+      "display_name": "Eric John Telfer",
+      "first_name": "Eric",
+      "middle_name": null,
+      "last_name": "John Telfer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Eric John Telfer.md"
+    },
+    "ernest-telfer": {
+      "display_name": "Ernest Telfer",
+      "first_name": "Ernest",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Ernest John Telfer (1878\u20131953).md"
+    },
+    "esther-cowan": {
+      "display_name": "Esther Cowan",
+      "first_name": "Esther",
+      "middle_name": null,
+      "last_name": "Cowan",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "cowan",
+        "scottish"
+      ],
+      "vault_file": "Esther Cowan (1783\u20131856).md"
+    },
+    "esther-farrow-latter": {
+      "display_name": "Esther Farrow Latter",
+      "first_name": "Esther",
+      "middle_name": null,
+      "last_name": "Farrow Latter",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "farrow",
+        "ancestor"
+      ],
+      "vault_file": "Esther Farrow Latter (1859\u20131951).md"
+    },
+    "esther-farrow": {
+      "display_name": "Esther Farrow",
+      "first_name": "Esther",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Esther Farrow.md"
+    },
+    "esther-hannah-farrow": {
+      "display_name": "Esther Hannah Farrow",
+      "first_name": "Esther",
+      "middle_name": null,
+      "last_name": "Hannah Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Esther Hannah Farrow.md"
+    },
+    "esther-jane": {
+      "display_name": "Esther Jane",
+      "first_name": "Esther",
+      "middle_name": null,
+      "last_name": "Jane",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Esther Jane (1834\u20131909).md"
+    },
+    "esther-jane-telfer": {
+      "display_name": "Esther Jane Telfer",
+      "first_name": "Esther Jane",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Esther Jane Telfer (1834\u20131909).md"
+    },
+    "esther-telfer-smith": {
+      "display_name": "Esther Telfer Smith",
+      "first_name": "Esther Telfer",
+      "middle_name": null,
+      "last_name": "Smith",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Esther Telfer Smith (1870\u20131896).md"
+    },
+    "ethel-edith-telfer": {
+      "display_name": "Ethel Edith Telfer",
+      "first_name": "Ethel",
+      "middle_name": null,
+      "last_name": "Edith Telfer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Ethel Edith Telfer.md"
+    },
+    "ethel-jean-telfer": {
+      "display_name": "Ethel Jean Telfer",
+      "first_name": "Ethel Jean",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Ethel Jean Telfer (1915\u2013living).md"
+    },
+    "eva-agnes-farrow": {
+      "display_name": "Eva Agnes Farrow",
+      "first_name": "Eva",
+      "middle_name": null,
+      "last_name": "Agnes Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Eva Agnes Farrow.md"
+    },
+    "eva-rowena-telfer": {
+      "display_name": "Eva Rowena Rowena Telfer",
+      "first_name": "Eva Rowena",
+      "middle_name": "Rowena",
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Eva Rowena Telfer (1885\u20131974).md"
+    },
+    "fanny-baker": {
+      "display_name": "Fanny Baker",
+      "first_name": "Fanny",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Fanny Baker (1863\u20131955).md"
+    },
+    "florence-nicholas": {
+      "display_name": "Florence Nicholas",
+      "first_name": "Florence",
+      "middle_name": null,
+      "last_name": "Nicholas",
+      "tags": [
+        "bio",
+        "person"
+      ],
+      "vault_file": "Florence Nicholas Telfer.md"
+    },
+    "floris-telfer": {
+      "display_name": "Floris Telfer",
+      "first_name": "Floris",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer",
+        "bunston"
+      ],
+      "vault_file": "Floris Ethel Victoria Telfer (1904\u20131951).md"
+    },
+    "francis-adam-telfer": {
+      "display_name": "Francis Adam Telfer",
+      "first_name": "Francis Adam",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Francis Adam Telfer (1875\u20131955).md"
+    },
+    "francis-telfer-1875": {
+      "display_name": "Francis Charles Telfer",
+      "first_name": "Francis",
+      "middle_name": "Charles",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Francis Charles Telfer (1875\u20131954).md"
+    },
+    "francis-telfer-1910": {
+      "display_name": "Francis Telfer",
+      "first_name": "Francis",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Francis Kelson Telfer (1910\u20131987).md"
+    },
+    "francis-telfer-1768": {
+      "display_name": "Francis Telfer",
+      "first_name": "Francis",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Francis Telfer (1768\u20131836).md"
+    },
+    "francis-telfer-1809": {
+      "display_name": "Francis Telfer",
+      "first_name": "Francis",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor",
+        "immigrant"
+      ],
+      "vault_file": "Francis Telfer (1809\u20131895).md"
+    },
+    "francis-telfer-dillon": {
+      "display_name": "Francis Telfer Dillon",
+      "first_name": "Francis Telfer",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Francis Telfer Dillon.md"
+    },
+    "francis-telfer-paynter": {
+      "display_name": "Francis Telfer Paynter",
+      "first_name": "Francis",
+      "middle_name": null,
+      "last_name": "Telfer Paynter",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Francis Telfer Paynter (1862\u2013?).md"
+    },
+    "francis-telfer-smith": {
+      "display_name": "Francis Telfer Smith",
+      "first_name": "Francis Telfer",
+      "middle_name": null,
+      "last_name": "Smith",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Francis Telfer Smith (1874\u20131945).md"
+    },
+    "frank-lindsay": {
+      "display_name": "Frank Lindsay",
+      "first_name": "Frank",
+      "middle_name": null,
+      "last_name": "Lindsay",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Frank Lindsay.md"
+    },
+    "frederick-parker": {
+      "display_name": "Frederick Parker",
+      "first_name": "Frederick",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "in-law"
+      ],
+      "vault_file": "Frederick Parker (~1838\u20131928).md"
+    },
+    "george-hope-farrow": {
+      "display_name": "George Hope Farrow",
+      "first_name": "George Hope",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "George Hope Farrow (1872\u20131919).md"
+    },
+    "george-parker": {
+      "display_name": "George Parker",
+      "first_name": "George",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "George Parker.md"
+    },
+    "george-provis": {
+      "display_name": "George Provis",
+      "first_name": "George",
+      "middle_name": null,
+      "last_name": "Provis",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "George Provis.md"
+    },
+    "george-sidney-gilbert-stribling": {
+      "display_name": "George Sidney Gilbert Stribling",
+      "first_name": "George Sidney Gilbert",
+      "middle_name": null,
+      "last_name": "Stribling",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "George Sidney Gilbert Stribling (1864\u20131901).md"
+    },
+    "george-telfer": {
+      "display_name": "George Telfer",
+      "first_name": "George",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "George Wright Telfer (1850\u20131913).md"
+    },
+    "gilbert-telfer": {
+      "display_name": "Gilbert Telfer",
+      "first_name": "Gilbert",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Gilbert Melville Telfer (1911\u20131978).md"
+    },
+    "gladys-merle-telfer": {
+      "display_name": "Gladys Merle Telfer",
+      "first_name": "Gladys Merle",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Gladys Merle Telfer (1917\u2013living).md"
+    },
+    "grantley-telfer": {
+      "display_name": "Grantley Keith Telfer",
+      "first_name": "Grantley",
+      "middle_name": "Keith",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Grantley Keith Telfer.md"
+    },
+    "hannah-baker": {
+      "display_name": "Hannah Baker",
+      "first_name": "Hannah",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "baker"
+      ],
+      "vault_file": "Hannah Baker (1855\u20131948).md"
+    },
+    "hannah-peacock": {
+      "display_name": "Hannah Peacock",
+      "first_name": "Hannah",
+      "middle_name": null,
+      "last_name": "Peacock",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Hannah Peacock (1840\u20131915).md"
+    },
+    "harry-bunston": {
+      "display_name": "Harry Bunston",
+      "first_name": "Harry",
+      "middle_name": null,
+      "last_name": "Bunston",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Harry Bunston.md"
+    },
+    "hazel-rose-telfer": {
+      "display_name": "Hazel Rose Telfer",
+      "first_name": "Hazel Rose",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Hazel Rose Telfer (1891\u20131939).md"
+    },
+    "helen-telfer": {
+      "display_name": "Helen Telfer",
+      "first_name": "Helen",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Helen Telfer.md"
+    },
+    "henry-hatch-dillon": {
+      "display_name": "Henry Hatch Dillon",
+      "first_name": "Henry",
+      "middle_name": null,
+      "last_name": "Hatch Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Henry Hatch Dillon.md"
+    },
+    "herbert-dougal-telfer": {
+      "display_name": "Herbert Dougal Telfer",
+      "first_name": "Herbert Dougal",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Herbert Dougal Telfer (1881\u20131974).md"
+    },
+    "howard-lindsay-parker": {
+      "display_name": "Howard Lindsay Parker",
+      "first_name": "Howard Lindsay",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Howard Lindsay Parker (1920\u20132003).md"
+    },
+    "hugh-john": {
+      "display_name": "Hugh John",
+      "first_name": "Hugh",
+      "middle_name": null,
+      "last_name": "John",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Hugh John.md"
+    },
+    "hugh-kelly-parker": {
+      "display_name": "Hugh Kelly Parker",
+      "first_name": "Hugh Kelly",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "correction"
+      ],
+      "vault_file": "Hugh Kelly Parker.md"
+    },
+    "ian-telfer": {
+      "display_name": "Ian Telfer",
+      "first_name": "Ian",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Ian Telfer.md"
+    },
+    "inez-dillon": {
+      "display_name": "Inez Dillon",
+      "first_name": "Inez",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Inez Dillon.md"
+    },
+    "inez-priscilla-dillon": {
+      "display_name": "Inez Priscilla Dillon",
+      "first_name": "Inez Priscilla",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Inez Priscilla Dillon.md"
+    },
+    "isabella-kelly": {
+      "display_name": "Isabella Kelly",
+      "first_name": "Isabella",
+      "middle_name": null,
+      "last_name": "Kelly",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "kelly",
+        "scottish"
+      ],
+      "vault_file": "Isabella Kelly (~1825\u20131867).md"
+    },
+    "isabella-telfer": {
+      "display_name": "Isabella Lucieton Telfer",
+      "first_name": "Isabella",
+      "middle_name": "Lucieton",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Isabella Lucieton Telfer (1880\u20131964).md"
+    },
+    "isabella-mabel-parker-carne": {
+      "display_name": "Isabella Mabel Parker Carne",
+      "first_name": "Isabella Mabel",
+      "middle_name": null,
+      "last_name": "Parker Carne",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "carne"
+      ],
+      "vault_file": "Isabella Mabel Parker Carne (1895\u20131954).md"
+    },
+    "isobel-telfer": {
+      "display_name": "Isobel Telfer",
+      "first_name": "Isobel",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Isobel Telfer (1798\u2013?).md"
+    },
+    "james-baker": {
+      "display_name": "James Baker",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "James Baker (1859\u20131927).md"
+    },
+    "james-edgerston-telfer": {
+      "display_name": "James Edgerston Telfer",
+      "first_name": "James Edgerston",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "James Edgerston Telfer (1878\u20131959).md"
+    },
+    "james-farrow": {
+      "display_name": "James Farrow",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "James Farrow.md"
+    },
+    "james-robert-telfer": {
+      "display_name": "James Robert Telfer",
+      "first_name": "James Robert",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "James Robert Telfer (~1866\u2013?).md"
+    },
+    "james-telfer-1761": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "James Telfer (1761\u20131845).md"
+    },
+    "james-telfer-1796": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "James Telfer (1796\u20131863).md"
+    },
+    "james-telfer-1829": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "James Telfer (1829\u20131913).md"
+    },
+    "james-telfer-1832": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "James Telfer (1832\u20131845).md"
+    },
+    "james-telfer-1866": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "James Telfer (1866\u20131946).md"
+    },
+    "james-telfer-1762": {
+      "display_name": "James Telfer",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "sorbietrees",
+        "scotland",
+        "stub"
+      ],
+      "vault_file": "James Telfer (bap.1762).md"
+    },
+    "james-telfer-of-sorbietrees": {
+      "display_name": "James Telfer (of Sorbietrees)",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Telfer (of Sorbietrees)",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor",
+        "sorbietrees",
+        "scotland"
+      ],
+      "vault_file": "James Telfer (of Sorbietrees) (~1740\u2013?).md"
+    },
+    "james-dillon": {
+      "display_name": "James Telfer Dillon",
+      "first_name": "James",
+      "middle_name": "Telfer",
+      "last_name": "Dillon",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "James Telfer Dillon (1861\u20131951).md"
+    },
+    "jane-murray-farrow": {
+      "display_name": "Jane Murray Farrow",
+      "first_name": "Jane Murray",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Jane Murray Farrow (1857\u20131934).md"
+    },
+    "jane-sophie-smith": {
+      "display_name": "Jane Sophie Smith",
+      "first_name": "Jane Sophie",
+      "middle_name": null,
+      "last_name": "Smith",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Jane Sophie Smith.md"
+    },
+    "janet-dunlop-1811": {
+      "display_name": "Janet Dunlop",
+      "first_name": "Janet",
+      "middle_name": null,
+      "last_name": "Dunlop",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "lawrie"
+      ],
+      "vault_file": "Janet Dunlop Lawrie (1811\u20131902).md"
+    },
+    "janet-nichol": {
+      "display_name": "Janet Nichol",
+      "first_name": "Janet",
+      "middle_name": null,
+      "last_name": "Nichol",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Janet Nichol.md"
+    },
+    "janet-stevenson": {
+      "display_name": "Janet Stevenson",
+      "first_name": "Janet",
+      "middle_name": null,
+      "last_name": "Stevenson",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Janet Stevenson.md"
+    },
+    "janet-welsh": {
+      "display_name": "Janet Welsh",
+      "first_name": "Janet",
+      "middle_name": null,
+      "last_name": "Welsh",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "welsh",
+        "in-law"
+      ],
+      "vault_file": "Janet Welsh (1826\u20131885).md"
+    },
+    "jared-ivory": {
+      "display_name": "Jared Mitchell Ivory",
+      "first_name": "Jared",
+      "middle_name": "Mitchell",
+      "last_name": "Ivory",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Jared Ivory.md"
+    },
+    "jean-telfer-1910": {
+      "display_name": "Jean Telfer",
+      "first_name": "Jean",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Jean Maryann Martha Telfer (1910\u20131984).md"
+    },
+    "jean-murray": {
+      "display_name": "Jean Murray",
+      "first_name": "Jean",
+      "middle_name": null,
+      "last_name": "Murray",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor",
+        "immigrant"
+      ],
+      "vault_file": "Jean Murray (1810\u20131839).md"
+    },
+    "jean-telfer-1764": {
+      "display_name": "Jean Telfer",
+      "first_name": "Jean",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "sorbietrees",
+        "scotland"
+      ],
+      "vault_file": "Jean Telfer (1764\u2013?).md"
+    },
+    "jean-telfer-1840": {
+      "display_name": "Jean Telfer",
+      "first_name": "Jean",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Jean Telfer (1840\u20131892).md"
+    },
+    "jenet-telfer": {
+      "display_name": "Jenet Telfer",
+      "first_name": "Jenet",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Jenet Telfer (1770\u20131842).md"
+    },
+    "jennifer-bunston": {
+      "display_name": "Jennifer Bunston",
+      "first_name": "Jennifer",
+      "middle_name": null,
+      "last_name": "Bunston",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Jennifer Bunston.md"
+    },
+    "jessie-allan": {
+      "display_name": "Jessie Allan",
+      "first_name": "Jessie",
+      "middle_name": null,
+      "last_name": "Allan",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Jessie Allan.md"
+    },
+    "jessie-sargent": {
+      "display_name": "Jessie Sargent",
+      "first_name": "Jessie",
+      "middle_name": null,
+      "last_name": "Sargent",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Jessie Sargent.md"
+    },
+    "jessie-telfer": {
+      "display_name": "Jessie Telfer",
+      "first_name": "Jessie",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Jessie Telfer.md"
+    },
+    "joel-ivory": {
+      "display_name": "Joel Matthew Ivory",
+      "first_name": "Joel",
+      "middle_name": "Matthew",
+      "last_name": "Ivory",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Joel Matthew Ivory (1986\u2013?).md"
+    },
+    "john-dillon": {
+      "display_name": "John Charles Dillon",
+      "first_name": "John",
+      "middle_name": "Charles",
+      "last_name": "Dillon",
+      "tags": [
+        "person",
+        "other"
+      ],
+      "vault_file": "John Charles Dillon (1827\u20131906).md"
+    },
+    "john-telfer-1877": {
+      "display_name": "John Telfer",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "John Ernest Telfer (1877\u20131877).md"
+    },
+    "john-farrow": {
+      "display_name": "John Farrow",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "John Farrow.md"
+    },
+    "john-james-smith": {
+      "display_name": "John James Smith",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "James Smith",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "John James Smith (1871\u2013?).md"
+    },
+    "john-james-telfer-farrow": {
+      "display_name": "John James Telfer Farrow",
+      "first_name": "John James Telfer",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "John James Telfer Farrow.md"
+    },
+    "john-lawrie": {
+      "display_name": "John Lawrie",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "lawrie"
+      ],
+      "vault_file": "John Lawrie (1810\u20131888).md"
+    },
+    "john-murray": {
+      "display_name": "John Murray",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Murray",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "murray",
+        "scottish"
+      ],
+      "vault_file": "John Murray (1779\u20131849).md"
+    },
+    "john-telfer-robert": {
+      "display_name": "John Robert Telfer",
+      "first_name": "John",
+      "middle_name": "Robert",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer",
+        "adoptive"
+      ],
+      "vault_file": "John Robert Telfer.md"
+    },
+    "john-telfer-1882": {
+      "display_name": "John Roland Telfer",
+      "first_name": "John",
+      "middle_name": "Roland",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "tree"
+      ],
+      "vault_file": "John Roland Telfer (1882\u20131975).md"
+    },
+    "john-smith": {
+      "display_name": "John Smith",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Smith",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "smith",
+        "in-law"
+      ],
+      "vault_file": "John Smith (~1827\u20131895).md"
+    },
+    "john-telfer-1805": {
+      "display_name": "John Telfer",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "John Telfer (1805\u20131839).md"
+    },
+    "john-telfer-1840": {
+      "display_name": "John Telfer",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "John Telfer (1840\u20131913).md"
+    },
+    "john-telfer-1847": {
+      "display_name": "John Telfer",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "John Telfer (1847\u20131929).md"
+    },
+    "john-telfer-of-castleton": {
+      "display_name": "John Telfer (of Castleton)",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Telfer (of Castleton)",
+      "tags": [
+        "telfer",
+        "castleton",
+        "roxburghshire",
+        "scotland"
+      ],
+      "vault_file": "John Telfer (of Castleton) (1731\u2013?).md"
+    },
+    "johnnie-telfer": {
+      "display_name": "Johnnie Telfer",
+      "first_name": "Johnnie",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Johnnie Telfer.md"
+    },
+    "jono-telfer": {
+      "display_name": "Jono Telfer",
+      "first_name": "Jono",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "descendant"
+      ],
+      "vault_file": "Jono Telfer.md"
+    },
+    "joseph-farrow": {
+      "display_name": "Joseph Farrow",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "farrow",
+        "in-law"
+      ],
+      "vault_file": "Joseph Farrow (1814\u20131899).md"
+    },
+    "joseph-francis-farrow": {
+      "display_name": "Joseph Francis Farrow",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "Francis Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Joseph Francis Farrow.md"
+    },
+    "joseph-march-1767": {
+      "display_name": "Joseph March",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "March",
+      "tags": [
+        "person",
+        "ancestor",
+        "march",
+        "branch-english",
+        "brick-wall"
+      ],
+      "vault_file": "Joseph March (1767\u20131831).md"
+    },
+    "joseph-march-1797": {
+      "display_name": "Joseph March",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "March",
+      "tags": [
+        "person",
+        "ancestor",
+        "march",
+        "brick-wall",
+        "australian-immigrant"
+      ],
+      "vault_file": "Joseph March (1797\u20131883).md"
+    },
+    "joyce-telfer": {
+      "display_name": "Joyce Telfer",
+      "first_name": "Joyce",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Joyce Elizabeth Telfer (1912\u20132012).md"
+    },
+    "julia-matilda-seebohm": {
+      "display_name": "Julia Matilda Seebohm",
+      "first_name": "Julia Matilda",
+      "middle_name": null,
+      "last_name": "Seebohm",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Julia Matilda Seebohm (1876\u20131939).md"
+    },
+    "karina-ivory": {
+      "display_name": "Karina Ivory",
+      "first_name": "Karina",
+      "middle_name": null,
+      "last_name": "Ivory",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Karina Ivory.md"
+    },
+    "kathryn-telfer": {
+      "display_name": "Kathryn Mavis Telfer",
+      "first_name": "Kathryn",
+      "middle_name": "Mavis",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Kathryn Mavis Telfer (1961\u20131965).md"
+    },
+    "kenneth-telfer": {
+      "display_name": "Kenneth Telfer",
+      "first_name": "Kenneth",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Kenneth William John Telfer (1904\u2013?).md"
+    },
+    "kenneth-cornish": {
+      "display_name": "Kenneth Cornish",
+      "first_name": "Kenneth",
+      "middle_name": null,
+      "last_name": "Cornish",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Kenneth Cornish.md"
+    },
+    "kristin-stefanoff": {
+      "display_name": "Kristin Stefanoff",
+      "first_name": "Kristin",
+      "middle_name": null,
+      "last_name": "Stefanoff",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Kristin Stefanoff.md"
+    },
+    "kylie-telfer": {
+      "display_name": "Kylie Isabella Telfer",
+      "first_name": "Kylie",
+      "middle_name": "Isabella",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Kylie Isabella Telfer (1982\u2013?).md"
+    },
+    "lauren-ivory": {
+      "display_name": "Lauren Maree Ivory",
+      "first_name": "Lauren",
+      "middle_name": "Maree",
+      "last_name": "Ivory",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Lauren Maree Ivory (1994\u2013?).md"
+    },
+    "leonard-arthur-dance": {
+      "display_name": "Leonard Arthur Dance",
+      "first_name": "Leonard",
+      "middle_name": null,
+      "last_name": "Arthur Dance",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Leonard Arthur Dance.md"
+    },
+    "leslie-robert-telfer": {
+      "display_name": "Leslie Robert Telfer",
+      "first_name": "Leslie",
+      "middle_name": null,
+      "last_name": "Robert Telfer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Leslie Robert Telfer.md"
+    },
+    "levi-telfer": {
+      "display_name": "Levi Leonard Timothy Telfer",
+      "first_name": "Levi",
+      "middle_name": "Leonard Timothy",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Levi Leonard Timothy Telfer (2017\u2013?).md"
+    },
+    "lilian-daisy-dawson": {
+      "display_name": "Lilian Daisy Dawson",
+      "first_name": "Lilian",
+      "middle_name": null,
+      "last_name": "Daisy Dawson",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Lilian Daisy Dawson.md"
+    },
+    "lilian-parker": {
+      "display_name": "Lilian Jean Parker",
+      "first_name": "Lilian",
+      "middle_name": "Jean",
+      "last_name": "Parker",
+      "tags": [
+        "person",
+        "parker",
+        "kelly"
+      ],
+      "vault_file": "Lilian Jean Parker (1922\u20132001).md"
+    },
+    "lillian-may-telfer": {
+      "display_name": "Lillian May Telfer",
+      "first_name": "Lillian May",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Lillian May Telfer (1872\u20131951).md"
+    },
+    "lindsay-telfer": {
+      "display_name": "Lindsay Telfer",
+      "first_name": "Lindsay",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Lindsay Roland Telfer (1920\u20131976).md"
+    },
+    "lucy-agnes-parker": {
+      "display_name": "Lucy Agnes Parker",
+      "first_name": "Lucy Agnes",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Lucy Agnes Parker (1881\u20131903).md"
+    },
+    "mabel-winifred-parker": {
+      "display_name": "Mabel Winifred Parker",
+      "first_name": "Mabel Winifred",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Mabel Winifred Parker (1890\u20131895).md"
+    },
+    "maifie-telfer": {
+      "display_name": "Maifie Telfer",
+      "first_name": "Maifie",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Maifie Beryl Telfer (1913\u20131948).md"
+    },
+    "malcolm-duncan-cameron": {
+      "display_name": "Malcolm Duncan Cameron",
+      "first_name": "Malcolm",
+      "middle_name": null,
+      "last_name": "Duncan Cameron",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Malcolm Duncan Cameron.md"
+    },
+    "malcolm-george-telfer": {
+      "display_name": "Malcolm George Telfer",
+      "first_name": "Malcolm",
+      "middle_name": null,
+      "last_name": "George Telfer",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Malcolm George Telfer.md"
+    },
+    "malcolm-murray-cameron": {
+      "display_name": "Malcolm Murray Cameron",
+      "first_name": "Malcolm",
+      "middle_name": null,
+      "last_name": "Murray Cameron",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Malcolm Murray Cameron.md"
+    },
+    "margaret-armstrong": {
+      "display_name": "Margaret Armstrong",
+      "first_name": "Margaret",
+      "middle_name": null,
+      "last_name": "Armstrong",
+      "tags": [
+        "person",
+        "armstrong",
+        "spouse",
+        "sorbietrees",
+        "scotland"
+      ],
+      "vault_file": "Margaret Armstrong (~1745\u2013?).md"
+    },
+    "margaret-dougal-smith": {
+      "display_name": "Margaret Dougal Smith",
+      "first_name": "Margaret Dougal",
+      "middle_name": null,
+      "last_name": "Smith",
+      "tags": [
+        "family",
+        "person",
+        "descendant",
+        "photo"
+      ],
+      "vault_file": "Margaret Dougal Smith.md"
+    },
+    "margaret-telfer-1849": {
+      "display_name": "Margaret Dougal Telfer",
+      "first_name": "Margaret",
+      "middle_name": "Dougal",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Margaret Dougal Telfer (1849\u20131936).md"
+    },
+    "margaret-farrow": {
+      "display_name": "Margaret Farrow",
+      "first_name": "Margaret",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Margaret Farrow.md"
+    },
+    "margaret-telfer-1810": {
+      "display_name": "Margaret Wright Telfer",
+      "first_name": "Margaret",
+      "middle_name": "Wright",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Margaret Wright Telfer (1810\u20131892).md"
+    },
+    "maria-clara-telfer": {
+      "display_name": "Maria Clara Telfer",
+      "first_name": "Maria Clara",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Maria Clara Telfer (1878\u20131903).md"
+    },
+    "marian-cornish": {
+      "display_name": "Marian Telfer Cornish",
+      "first_name": "Marian",
+      "middle_name": "Telfer",
+      "last_name": "Cornish",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Marian Telfer Cornish (1896\u20131977).md"
+    },
+    "marion-vida": {
+      "display_name": "Marion Vida",
+      "first_name": "Marion",
+      "middle_name": null,
+      "last_name": "Vida",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Marion Vida.md"
+    },
+    "mark-telfer-1986": {
+      "display_name": "Mark Kenneth Telfer",
+      "first_name": "Mark",
+      "middle_name": "Kenneth",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Mark Kenneth Telfer (1986\u2013?).md"
+    },
+    "mark-telfer-1877": {
+      "display_name": "Mark Telfer",
+      "first_name": "Mark",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Mark Telfer (1877\u20131946).md"
+    },
+    "martha-allen": {
+      "display_name": "Martha Allen",
+      "first_name": "Martha",
+      "middle_name": null,
+      "last_name": "Allen",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Martha Allen (1840\u20131876).md"
+    },
+    "martha-henstridge": {
+      "display_name": "Martha Henstridge",
+      "first_name": "Martha",
+      "middle_name": null,
+      "last_name": "Henstridge",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "henstridge",
+        "in-law"
+      ],
+      "vault_file": "Martha Henstridge (~1854\u20131921).md"
+    },
+    "martha-cameron": {
+      "display_name": "Martha Telfer Cameron",
+      "first_name": "Martha",
+      "middle_name": "Telfer",
+      "last_name": "Cameron",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Martha Telfer Cameron (1873\u20131964).md"
+    },
+    "mary-anne-mcintyre": {
+      "display_name": "Mary Anne McIntyre",
+      "first_name": "Mary Anne",
+      "middle_name": null,
+      "last_name": "McIntyre",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Mary Anne McIntyre (1836\u20131913).md"
+    },
+    "mary-bayes-farrow": {
+      "display_name": "Mary Bayes Farrow",
+      "first_name": "Mary",
+      "middle_name": null,
+      "last_name": "Bayes Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Mary Bayes Farrow.md"
+    },
+    "mary-jane-paynter": {
+      "display_name": "Mary Jane Paynter",
+      "first_name": "Mary",
+      "middle_name": null,
+      "last_name": "Jane Paynter",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Mary Jane Paynter (1861\u20131945).md"
+    },
+    "may-foy": {
+      "display_name": "May Foy",
+      "first_name": "May",
+      "middle_name": null,
+      "last_name": "Foy",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "May Foy.md"
+    },
+    "mina-evelyn-parker": {
+      "display_name": "Mina Evelyn Parker",
+      "first_name": "Mina Evelyn",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Mina Evelyn Parker (1897\u20131982).md"
+    },
+    "mitchell-telfer": {
+      "display_name": "Mitchell Telfer",
+      "first_name": "Mitchell",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Mitchell Telfer (2008\u2013?).md"
+    },
+    "murray-telfer": {
+      "display_name": "Murray John Telfer",
+      "first_name": "Murray",
+      "middle_name": "John",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Murray John Telfer (1924\u20132009).md"
+    },
+    "nick-telfer": {
+      "display_name": "Nick Telfer",
+      "first_name": "Nick",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Nick Telfer.md"
+    },
+    "paul-ivory": {
+      "display_name": "Paul Ivory",
+      "first_name": "Paul",
+      "middle_name": null,
+      "last_name": "Ivory",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Paul Ivory (1955\u20131996).md"
+    },
+    "penny-telfer": {
+      "display_name": "Penny Telfer",
+      "first_name": "Penny",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Penny Telfer.md"
+    },
+    "peter-farrow": {
+      "display_name": "Peter Farrow",
+      "first_name": "Peter",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Peter Farrow.md"
+    },
+    "peter-telfer": {
+      "display_name": "Peter Telfer",
+      "first_name": "Peter",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Peter Telfer.md"
+    },
+    "phineas-baker": {
+      "display_name": "Phineas Baker",
+      "first_name": "Phineas",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Phineas Baker (1870\u20131959).md"
+    },
+    "reginald-telfer": {
+      "display_name": "Reginald Telfer",
+      "first_name": "Reginald",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Reginald Masters Telfer (1923\u2013living).md"
+    },
+    "ralph-drummond": {
+      "display_name": "Ralph Drummond",
+      "first_name": "Ralph",
+      "middle_name": null,
+      "last_name": "Drummond",
+      "tags": [
+        "bio",
+        "clergy",
+        "person",
+        "context"
+      ],
+      "vault_file": "Rev. Ralph Drummond (1792\u20131872).md"
+    },
+    "robert-haining": {
+      "display_name": "Robert Haining",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Haining",
+      "tags": [
+        "bio",
+        "clergy",
+        "person",
+        "context"
+      ],
+      "vault_file": "Rev. Robert Haining (1802\u20131874).md"
+    },
+    "richard-paynter": {
+      "display_name": "Richard Paynter",
+      "first_name": "Richard",
+      "middle_name": null,
+      "last_name": "Paynter",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "paynter",
+        "in-law"
+      ],
+      "vault_file": "Richard Paynter (1838\u20131869).md"
+    },
+    "richard-paynter-of-calstock": {
+      "display_name": "Richard Paynter (of Calstock",
+      "first_name": "Richard",
+      "middle_name": null,
+      "last_name": "Paynter (of Calstock",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Richard Paynter (of Calstock).md"
+    },
+    "robert-agnew": {
+      "display_name": "Robert Agnew",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Agnew",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Robert Agnew.md"
+    },
+    "robert-dunlop-lawrie": {
+      "display_name": "Robert Dunlop Lawrie",
+      "first_name": "Robert Dunlop",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "lawrie"
+      ],
+      "vault_file": "Robert Dunlop Lawrie (1850\u20131917).md"
+    },
+    "robert-dunlop": {
+      "display_name": "Robert Dunlop",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Dunlop",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Robert Dunlop.md"
+    },
+    "robert-farrow": {
+      "display_name": "Robert Farrow",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Robert Farrow.md"
+    },
+    "robert-telfer-1886": {
+      "display_name": "Robert Freddy Telfer",
+      "first_name": "Robert",
+      "middle_name": "Freddy",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Robert Freddy Telfer (1886\u20131949).md"
+    },
+    "robert-telfer-1803": {
+      "display_name": "Robert Telfer",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "scotland",
+        "robert-telfer-son-of-james"
+      ],
+      "vault_file": "Robert Telfer (1803\u20131878).md"
+    },
+    "robina-telfer": {
+      "display_name": "Robina Telfer",
+      "first_name": "Robina",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "family",
+        "ancestor"
+      ],
+      "vault_file": "Robina Telfer.md"
+    },
+    "robyn-telfer": {
+      "display_name": "Robyn Telfer",
+      "first_name": "Robyn",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Robyn Telfer.md"
+    },
+    "ruth-penna": {
+      "display_name": "Ruth Penna",
+      "first_name": "Ruth",
+      "middle_name": null,
+      "last_name": "Penna",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "penna",
+        "in-law"
+      ],
+      "vault_file": "Ruth Penna (1863\u20131908).md"
+    },
+    "ruth-telfer": {
+      "display_name": "Ruth Telfer",
+      "first_name": "Ruth",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Ruth Telfer (1931\u2013?).md"
+    },
+    "sandra-lee-smith": {
+      "display_name": "Sandra Lee Smith",
+      "first_name": "Sandra",
+      "middle_name": null,
+      "last_name": "Lee Smith",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Sandra Lee Smith.md"
+    },
+    "sarah-farrow": {
+      "display_name": "Sarah Farrow",
+      "first_name": "Sarah",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Sarah Farrow.md"
+    },
+    "sarah-jacobs": {
+      "display_name": "Sarah Jacobs",
+      "first_name": "Sarah",
+      "middle_name": null,
+      "last_name": "Jacobs",
+      "tags": [
+        "person",
+        "jacobs",
+        "march",
+        "england",
+        "stub"
+      ],
+      "vault_file": "Sarah Jacobs (~1763\u20131811).md"
+    },
+    "septimus-dillon": {
+      "display_name": "Septimus Dillon",
+      "first_name": "Septimus",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Septimus Dillon.md"
+    },
+    "sheryle-telfer": {
+      "display_name": "Sheryle Telfer",
+      "first_name": "Sheryle",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Sheryle Telfer (1961\u2013?).md"
+    },
+    "shirley-telfer": {
+      "display_name": "Shirley Edna Telfer",
+      "first_name": "Shirley",
+      "middle_name": "Edna",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "parker",
+        "lawrie"
+      ],
+      "vault_file": "Shirley Edna Telfer (1929\u20132017).md"
+    },
+    "sophia-march": {
+      "display_name": "Sophia March",
+      "first_name": "Sophia",
+      "middle_name": null,
+      "last_name": "March",
+      "tags": [
+        "person",
+        "ancestor",
+        "march",
+        "webster",
+        "australian-immigrant"
+      ],
+      "vault_file": "Sophia (Webster) March (1803\u20131892).md"
+    },
+    "sophia-baker": {
+      "display_name": "Sophia Baker",
+      "first_name": "Sophia",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker",
+        "march",
+        "australian-immigrant"
+      ],
+      "vault_file": "Sophia Baker (1829\u20131901).md"
+    },
+    "sophia-harriett-ridgway": {
+      "display_name": "Sophia Harriett Ridgway",
+      "first_name": "Sophia Harriett",
+      "middle_name": null,
+      "last_name": "Ridgway",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Sophia Harriett Ridgway (1868\u20131956).md"
+    },
+    "sophia-parker-lawrie": {
+      "display_name": "Sophia Parker Lawrie",
+      "first_name": "Sophia",
+      "middle_name": null,
+      "last_name": "Parker Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "lawrie"
+      ],
+      "vault_file": "Sophia Parker Lawrie (1886\u20131918).md"
+    },
+    "sophia-parker": {
+      "display_name": "Sophia Parker",
+      "first_name": "Sophia",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "person",
+        "parker",
+        "redirect"
+      ],
+      "vault_file": "Sophia Parker.md"
+    },
+    "sophia-webster": {
+      "display_name": "Sophia Webster",
+      "first_name": "Sophia",
+      "middle_name": null,
+      "last_name": "Webster",
+      "tags": [
+        "person",
+        "ancestor",
+        "webster",
+        "brick-wall",
+        "march",
+        "australian-immigrant"
+      ],
+      "vault_file": "Sophia Webster (~1800\u2013?).md"
+    },
+    "stella-winifred-parker": {
+      "display_name": "Stella Winifred Parker",
+      "first_name": "Stella Winifred",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Stella Winifred Parker (1899\u20131974).md"
+    },
+    "susan-telfer-1844": {
+      "display_name": "Susan Burton Telfer",
+      "first_name": "Susan",
+      "middle_name": "Burton",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Susan Burton Telfer (1844\u20131924).md"
+    },
+    "susan-lawrie": {
+      "display_name": "Susan Lawrie",
+      "first_name": "Susan",
+      "middle_name": null,
+      "last_name": "Lawrie",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Susan Shirley Lawrie (?\u2013living).md"
+    },
+    "susan-telfer-1871": {
+      "display_name": "Susan Telfer",
+      "first_name": "Susan",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Susan Telfer (1871\u20131952).md"
+    },
+    "sydney-parker": {
+      "display_name": "Sydney Hugh Parker",
+      "first_name": "Sydney",
+      "middle_name": "Hugh",
+      "last_name": "Parker",
+      "tags": [
+        "person",
+        "parker",
+        "lawrie"
+      ],
+      "vault_file": "Sydney Hugh Parker (1922\u20131964).md"
+    },
+    "thelma-ellen-parker": {
+      "display_name": "Thelma Ellen Parker",
+      "first_name": "Thelma Ellen",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "person",
+        "parker",
+        "kennett"
+      ],
+      "vault_file": "Thelma Ellen Parker (1924\u20132002).md"
+    },
+    "thomas-cleveland-dillon": {
+      "display_name": "Thomas Cleveland Dillon",
+      "first_name": "Thomas",
+      "middle_name": null,
+      "last_name": "Cleveland Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Thomas Cleveland Dillon.md"
+    },
+    "thomas-paynter": {
+      "display_name": "Thomas Paynter",
+      "first_name": "Thomas",
+      "middle_name": null,
+      "last_name": "Paynter",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Thomas Paynter (1859\u20131946).md"
+    },
+    "timothy-telfer": {
+      "display_name": "Timothy Neil Telfer",
+      "first_name": "Timothy",
+      "middle_name": "Neil",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Timothy Neil Telfer (1959\u2013?).md"
+    },
+    "vera-dillon": {
+      "display_name": "Vera Dillon",
+      "first_name": "Vera",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Vera Dillon.md"
+    },
+    "vernon-ray-st-clair-telfer": {
+      "display_name": "Vernon Ray St. Clair Telfer",
+      "first_name": "Vernon Ray St. Clair",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Vernon Ray St. Clair Telfer (1879\u20131960).md"
+    },
+    "vida-telfer": {
+      "display_name": "Vida Telfer",
+      "first_name": "Vida",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Vida Telfer (1919\u20132021).md"
+    },
+    "violet-hope-telfer": {
+      "display_name": "Violet Hope Telfer",
+      "first_name": "Violet Hope",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Violet Hope Telfer (1883\u20131967).md"
+    },
+    "walter-baker": {
+      "display_name": "Walter Baker",
+      "first_name": "Walter",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "Walter Baker (1865\u20131937).md"
+    },
+    "walter-telfer": {
+      "display_name": "Walter Telfer",
+      "first_name": "Walter",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Walter William Telfer (1884\u20131966).md"
+    },
+    "wilhelm-seebohm": {
+      "display_name": "Wilhelm Seebohm",
+      "first_name": "Wilhelm",
+      "middle_name": null,
+      "last_name": "Seebohm",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Wilhelm Seebohm (1833\u20131907).md"
+    },
+    "william-baker": {
+      "display_name": "William Baker",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker"
+      ],
+      "vault_file": "William Baker (1853\u20131933).md"
+    },
+    "william-farrow": {
+      "display_name": "William Farrow",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Farrow",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "William Farrow.md"
+    },
+    "william-henry-parker": {
+      "display_name": "William Henry Parker",
+      "first_name": "William Henry",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "William Henry Parker (1893\u20131968).md"
+    },
+    "william-humphrey-parker-1850": {
+      "display_name": "William Humphrey Parker",
+      "first_name": "William Humphrey",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker",
+        "scottish"
+      ],
+      "vault_file": "William Humphrey Parker (1850\u20131926).md"
+    },
+    "william-humphrey-parker-1926": {
+      "display_name": "William Humphrey Parker",
+      "first_name": "William Humphrey",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "person",
+        "parker"
+      ],
+      "vault_file": "William Humphrey Parker (1926\u20131976).md"
+    },
+    "william-telfer-1880": {
+      "display_name": "William James Telfer",
+      "first_name": "William",
+      "middle_name": "James",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "William James Telfer (1880\u20131880).md"
+    },
+    "william-john-baker": {
+      "display_name": "William John Baker",
+      "first_name": "William John",
+      "middle_name": null,
+      "last_name": "Baker",
+      "tags": [
+        "person",
+        "ancestor",
+        "baker",
+        "australian-immigrant"
+      ],
+      "vault_file": "William John Baker (1831\u20131919).md"
+    },
+    "william-john-dillon": {
+      "display_name": "William John Dillon",
+      "first_name": "William John",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "William John Dillon.md"
+    },
+    "william-telfer-1802": {
+      "display_name": "William Telfer",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "William Telfer (1802\u20131850).md"
+    },
+    "william-telfer-1811": {
+      "display_name": "William Telfer",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "William Telfer (1811\u2013?).md"
+    },
+    "william-telfer-1841": {
+      "display_name": "William Telfer",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "australian",
+        "stub"
+      ],
+      "vault_file": "William Telfer (1841\u2013?).md"
+    },
+    "zabella-telfer": {
+      "display_name": "Zabella Violet Zelda Telfer",
+      "first_name": "Zabella",
+      "middle_name": "Violet Zelda",
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Zabella Violet Zelda Telfer (2019\u2013?).md"
+    },
+    "charles-masters": {
+      "display_name": "Charles Masters",
+      "first_name": "Charles",
+      "middle_name": null,
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Charles Masters (1809\u20131866).md"
+    },
+    "martha-masters": {
+      "display_name": "Martha Masters",
+      "first_name": "Martha",
+      "middle_name": null,
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Martha Williams Masters (1814\u20131896).md"
+    },
+    "emma-masters": {
+      "display_name": "Emma Jane Masters",
+      "first_name": "Emma",
+      "middle_name": "Jane",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Emma Jane Masters Tuck (1855\u20131922).md"
+    },
+    "frederick-masters": {
+      "display_name": "Frederick Charles Masters",
+      "first_name": "Frederick",
+      "middle_name": "Charles",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Frederick Charles Masters (1848\u20131939).md"
+    },
+    "george-masters-1844": {
+      "display_name": "George Edward Masters",
+      "first_name": "George",
+      "middle_name": "Edward",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "George Edward Masters (1844\u20131912).md"
+    },
+    "george-masters-1841": {
+      "display_name": "George Masters",
+      "first_name": "George",
+      "middle_name": null,
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "George Masters (1841\u20131841).md"
+    },
+    "james-masters": {
+      "display_name": "James Masters",
+      "first_name": "James",
+      "middle_name": null,
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "James Masters (1846\u20131847).md"
+    },
+    "jemima-masters": {
+      "display_name": "Jemima Williams Masters",
+      "first_name": "Jemima",
+      "middle_name": "Williams",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Jemima Williams Masters Grant (1850\u20131919).md"
+    },
+    "joseph-masters-1841": {
+      "display_name": "Joseph Masters",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Joseph Masters (1841\u20131841).md"
+    },
+    "joseph-masters-1853": {
+      "display_name": "Joseph Robert Masters",
+      "first_name": "Joseph",
+      "middle_name": "Robert",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Joseph Robert Masters (1853\u20131922).md"
+    },
+    "mary-masters": {
+      "display_name": "Mary Ellen Masters",
+      "first_name": "Mary",
+      "middle_name": "Ellen",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Mary Ellen Masters Roach (1852\u20131935).md"
+    },
+    "william-masters": {
+      "display_name": "William Williams Masters",
+      "first_name": "William",
+      "middle_name": "Williams",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "William Williams Masters (1838\u20131927).md"
+    },
+    "charles-masters-1837": {
+      "display_name": "Charles Frederick Masters",
+      "first_name": "Charles",
+      "middle_name": "Frederick",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Charles Frederick Masters (1837\u20131845).md"
+    },
+    "martha-masters-1839": {
+      "display_name": "Martha Ann Masters",
+      "first_name": "Martha",
+      "middle_name": "Ann",
+      "last_name": "Masters",
+      "tags": [
+        "person",
+        "masters"
+      ],
+      "vault_file": "Martha Ann Masters Radford (1839\u20131912).md"
+    },
+    "beatrice-telfer-1877": {
+      "display_name": "Beatrice Rowe Telfer",
+      "first_name": "Beatrice",
+      "middle_name": "Rowe",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Beatrice Rowe Telfer (1877\u20131951).md"
+    },
+    "beatrice-telfer-1911": {
+      "display_name": "Beatrice Sylvia Telfer",
+      "first_name": "Beatrice",
+      "middle_name": "Sylvia",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Beatrice Sylvia Telfer (1911\u20131999).md"
+    },
+    "douglas-telfer-1913": {
+      "display_name": "Douglas Ivan Telfer",
+      "first_name": "Douglas",
+      "middle_name": "Ivan",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Douglas Ivan Telfer (1913\u20131993).md"
+    },
+    "murray-telfer-1920": {
+      "display_name": "Murray Keith Telfer",
+      "first_name": "Murray",
+      "middle_name": "Keith",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Murray Keith Telfer (1920\u20132005).md"
+    },
+    "melville-telfer": {
+      "display_name": "Melville Bruce Telfer",
+      "first_name": "Melville",
+      "middle_name": "Bruce",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Melville Bruce Telfer (1914\u20131997).md"
+    },
+    "rita-telfer": {
+      "display_name": "Rita Joyce Telfer",
+      "first_name": "Rita",
+      "middle_name": "Joyce",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "Rita Joyce Telfer (1909\u20131990).md"
+    },
+    "john-telfer-alick-ralph": {
+      "display_name": "John Alick Ralph Telfer",
+      "first_name": "John",
+      "middle_name": "Alick Ralph",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer"
+      ],
+      "vault_file": "John Alick Ralph Telfer.md"
+    },
+    "edwin-telfer": {
+      "display_name": "Edwin Telfer",
+      "first_name": "Edwin",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "descendant"
+      ],
+      "vault_file": "Edwin Gilbert Telfer (1887\u20131958).md"
+    },
+    "james-alexander-alcorn": {
+      "display_name": "James Alexander Alcorn",
+      "first_name": "James Alexander",
+      "middle_name": null,
+      "last_name": "Alcorn",
+      "tags": [
+        "person",
+        "alcorn",
+        "war-casualty"
+      ],
+      "vault_file": "James Alexander Alcorn (1915\u20131942).md"
+    },
+    "leslie-frank-dillon": {
+      "display_name": "Leslie Frank Dillon",
+      "first_name": "Leslie Frank",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "person",
+        "dillon",
+        "war-casualty"
+      ],
+      "vault_file": "Leslie Frank Dillon (~1892\u20131915).md"
+    },
+    "leslie-james-dillon": {
+      "display_name": "Leslie James Dillon",
+      "first_name": "Leslie James",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "person",
+        "dillon",
+        "war-casualty"
+      ],
+      "vault_file": "Leslie James Dillon (1916\u20131941).md"
+    },
+    "john-koppio-telfer": {
+      "display_name": "John Koppio Telfer",
+      "first_name": "John Koppio",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "John Koppio Telfer (1862\u20131922).md"
+    },
+    "trevor-andrew-thomson": {
+      "display_name": "Trevor Andrew Thomson",
+      "first_name": "Trevor Andrew",
+      "middle_name": null,
+      "last_name": "Thomson",
+      "tags": [
+        "person",
+        "telfer",
+        "thomson",
+        "war-casualty"
+      ],
+      "vault_file": "Trevor Andrew Thomson (1914\u20131945).md"
+    },
+    "colin-lindsay-beaton": {
+      "display_name": "Colin Lindsay Beaton",
+      "first_name": "Colin Lindsay",
+      "middle_name": null,
+      "last_name": "Beaton",
+      "tags": [
+        "person",
+        "telfer",
+        "beaton",
+        "ww2",
+        "ancestor"
+      ],
+      "vault_file": "Colin Lindsay Beaton (1915\u20131944).md"
+    },
+    "david-mark-kenneth-telfer-merrick": {
+      "display_name": "David Mark Kenneth Telfer-Merrick",
+      "first_name": "David Mark Kenneth",
+      "middle_name": null,
+      "last_name": "Telfer-Merrick",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "David Telfer-Merrick.md"
+    },
+    "robert-telfer": {
+      "display_name": "Robert Telfer",
+      "first_name": "Robert",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "Robert Telfer (1835\u20131907).md"
+    },
+    "colin-paynter": {
+      "display_name": "Colin Louis Paynter",
+      "first_name": "Colin",
+      "middle_name": "Louis",
+      "last_name": "Paynter",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "paynter",
+        "war"
+      ],
+      "vault_file": "Colin Louis Paynter (1919\u20131942).md"
+    },
+    "john-paynter": {
+      "display_name": "John Ralph Paynter",
+      "first_name": "John",
+      "middle_name": "Ralph",
+      "last_name": "Paynter",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "paynter",
+        "war"
+      ],
+      "vault_file": "John Ralph Paynter (1921\u20131941).md"
+    },
+    "clara-blanche-telfer": {
+      "display_name": "Clara Blanche Telfer",
+      "first_name": "Clara Blanche",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Clara Blanche Telfer (1883\u20131974).md"
+    },
+    "john-watson-1851": {
+      "display_name": "John Watson",
+      "first_name": "John",
+      "middle_name": null,
+      "last_name": "Watson",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "watson",
+        "in-law"
+      ],
+      "vault_file": "John Watson (1851\u20131929).md"
+    },
+    "joseph-watson": {
+      "display_name": "Joseph Watson",
+      "first_name": "Joseph",
+      "middle_name": null,
+      "last_name": "Watson",
+      "tags": [
+        "family",
+        "person",
+        "watson",
+        "non-telfer"
+      ],
+      "vault_file": "Joseph Watson (1883\u20131948).md"
+    },
+    "lancelot-watson": {
+      "display_name": "Lancelot Hobart Watson",
+      "first_name": "Lancelot",
+      "middle_name": "Hobart",
+      "last_name": "Watson",
+      "tags": [
+        "family",
+        "person",
+        "watson",
+        "non-telfer"
+      ],
+      "vault_file": "Lancelot Hobart Watson (1888\u20131960).md"
+    },
+    "richard-watson": {
+      "display_name": "Richard Lancelot Watson",
+      "first_name": "Richard",
+      "middle_name": "Lancelot",
+      "last_name": "Watson",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "watson",
+        "war"
+      ],
+      "vault_file": "Richard Lancelot Watson (1910\u20131942).md"
+    },
+    "charles-telfer": {
+      "display_name": "Charles Telfer",
+      "first_name": "Charles",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person"
+      ],
+      "vault_file": "Charles Telfer (1875\u20131954).md"
+    },
+    "kenneth-gregory-virgen": {
+      "display_name": "Kenneth Gregory Virgen",
+      "first_name": "Kenneth Gregory",
+      "middle_name": null,
+      "last_name": "Virgen",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Kenneth Gregory Virgen (1926\u20132003).md"
+    },
+    "noela-pauline-virgen": {
+      "display_name": "Noela Pauline Virgen",
+      "first_name": "Noela Pauline",
+      "middle_name": null,
+      "last_name": "Virgen",
+      "tags": [
+        "family",
+        "person"
+      ],
+      "vault_file": "Noela Pauline Virgen (1922\u20132015).md"
+    },
+    "elva-may-southwood": {
+      "display_name": "Elva May Southwood",
+      "first_name": "Elva May",
+      "middle_name": null,
+      "last_name": "Southwood",
+      "tags": [
+        "person",
+        "telfer",
+        "descendant"
+      ],
+      "vault_file": "Elva May Southwood (1896\u20131982).md"
+    },
+    "janet-welsh-telfer": {
+      "display_name": "Janet Welsh Telfer",
+      "first_name": "Janet Welsh",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "Janet Welsh Telfer (1858\u20131921).md"
+    },
+    "robert-telfer-dillon": {
+      "display_name": "Robert Telfer Dillon",
+      "first_name": "Robert Telfer",
+      "middle_name": null,
+      "last_name": "Dillon",
+      "tags": [
+        "person",
+        "telfer",
+        "descendant"
+      ],
+      "vault_file": "Robert Telfer Dillon (1862\u20131942).md"
+    },
+    "hugh-parker-1859": {
+      "display_name": "Hugh Parker",
+      "first_name": "Hugh",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Hugh Parker (1859\u20131861).md"
+    },
+    "hugh-parker-1864": {
+      "display_name": "Hugh Parker",
+      "first_name": "Hugh",
+      "middle_name": null,
+      "last_name": "Parker",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "parker"
+      ],
+      "vault_file": "Hugh Parker (1864\u20131891).md"
+    },
+    "william-telfer-shepherd": {
+      "display_name": "William Telfer (shepherd)",
+      "first_name": "William",
+      "middle_name": null,
+      "last_name": "Telfer (shepherd)",
+      "tags": [
+        "person",
+        "telfer",
+        "shepherd",
+        "scotland",
+        "stub"
+      ],
+      "vault_file": "William Telfer (shepherd).md"
+    },
+    "agnes-paynter": {
+      "display_name": "Agnes Paynter",
+      "first_name": "Agnes",
+      "middle_name": null,
+      "last_name": "Paynter",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Agnes Letitia May Rose Paynter-Hucks (1895\u20131952).md"
+    },
+    "elizabeth-liebich": {
+      "display_name": "Elizabeth Liebich",
+      "first_name": "Elizabeth",
+      "middle_name": null,
+      "last_name": "Liebich",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "Elizabeth Jane Liebich (1859\u20131919).md"
+    },
+    "george-hucks": {
+      "display_name": "George Hucks",
+      "first_name": "George",
+      "middle_name": null,
+      "last_name": "Hucks",
+      "tags": [
+        "family",
+        "non-telfer"
+      ],
+      "vault_file": "George Herbert Hucks (1875\u20131947).md"
+    },
+    "olive-mary-lillecrapp": {
+      "display_name": "Olive Mary Lillecrapp",
+      "first_name": "Olive Mary",
+      "middle_name": null,
+      "last_name": "Lillecrapp",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Olive Mary Lillecrapp (1899\u20131993).md"
+    },
+    "rose-rankin": {
+      "display_name": "Rose Isabel Margaret Paynter (Rankin)",
+      "first_name": "Rose",
+      "middle_name": "Isabel Margaret Paynter",
+      "last_name": "(Rankin)",
+      "tags": [
+        "family",
+        "paynter",
+        "non-telfer"
+      ],
+      "vault_file": "Rose Isabel Margaret Paynter (Rankin) (1900\u20131988).md"
+    },
+    "john-watson-1916": {
+      "display_name": "John Hobart Watson",
+      "first_name": "John",
+      "middle_name": "Hobart",
+      "last_name": "Watson",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "watson",
+        "war"
+      ],
+      "vault_file": "John Hobart (Jack) Watson (1916\u20131943).md"
+    },
+    "margaret-telfer-1869": {
+      "display_name": "Margaret Wright Telfer",
+      "first_name": "Margaret",
+      "middle_name": "Wright",
+      "last_name": "Telfer",
+      "tags": [
+        "person",
+        "telfer",
+        "ancestor"
+      ],
+      "vault_file": "Margaret Wright Telfer (1869\u20131890).md"
+    },
+    "alfred-edward-lillecrapp": {
+      "display_name": "Alfred Edward Lillecrapp",
+      "first_name": "Alfred Edward",
+      "middle_name": null,
+      "last_name": "Lillecrapp",
+      "tags": [
+        "person"
+      ],
+      "vault_file": "Alfred Edward Lillecrapp (1869\u20131934).md"
+    },
+    "margaret-telfer-1801": {
+      "display_name": "Margaret Telfer",
+      "first_name": "Margaret",
+      "middle_name": null,
+      "last_name": "Telfer",
+      "tags": [
+        "bio",
+        "family",
+        "person",
+        "ancestor"
+      ],
+      "vault_file": "Margaret Telfer (1801\u2013?).md"
+    }
+  },
+  "identities_note": "Identity fields for the pre-rename slug set (from commit a947011) so the emitter can match vanished slugs when git history is shallow."
 }
