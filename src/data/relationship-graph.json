@@ -872,7 +872,7 @@
     },
     {
       "slug": "john-farrow",
-      "id": "John James Telfer Farrow",
+      "id": "John James Telfer Farrow (d.1948)",
       "generation": 5
     },
     {
@@ -3177,7 +3177,7 @@
     },
     {
       "slug": "joseph-farrow",
-      "id": "Joseph Francis Farrow",
+      "id": "Joseph Francis Farrow (d.1949)",
       "generation": 5
     },
     {
@@ -3649,6 +3649,16 @@
       "slug": "william-flavel",
       "id": "William Flavel (1825)",
       "generation": 4
+    },
+    {
+      "slug": "benjamin-harper",
+      "id": "Benjamin Harper (1862)",
+      "generation": 5
+    },
+    {
+      "slug": "william-easter",
+      "id": "William Richard Easter (1885)",
+      "generation": 5
     }
   ],
   "edges": {
@@ -7752,6 +7762,10 @@
         "to": "walter-john-hookings-1881"
       },
       {
+        "from": "eva-rowena-telfer-1885",
+        "to": "william-easter"
+      },
+      {
         "from": "floris-telfer-1904",
         "to": "harry-bunston"
       },
@@ -8174,6 +8188,10 @@
       {
         "from": "colin-burdon",
         "to": "gwendoline-telfer"
+      },
+      {
+        "from": "benjamin-harper",
+        "to": "jane-sophie-smith-1866"
       }
     ],
     "siblingOf": [

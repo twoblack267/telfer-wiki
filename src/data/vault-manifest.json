@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T07:27:34+10:00",
+  "generated_at": "2026-12-16T09:42:51+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
-  "count": 748,
+  "count": 750,
   "kinds": {
-    "real": 730,
+    "real": 732,
     "redirect": 18,
     "empty": 0
   },
@@ -376,6 +376,11 @@
     "Ben Stefanoff.md": {
       "sha256": "9a321e87c279fae3d4fbe9cdf1e9e740939c85d166dca3efa884708cf364d280",
       "sha256_whole": "41f74c3aafe423575675d4835b776271c9cff754290742a01d58fc02eaeca261",
+      "kind": "real"
+    },
+    "Benjamin Harper.md": {
+      "sha256": "60485555be717ebda5d26e3e3d245890ae425e62394a8a51b1154ab298c26ea7",
+      "sha256_whole": "c661b62ef21b20ce88513cd1d49d82d6f04ae9feda311f08eff0afa92817fa12",
       "kind": "real"
     },
     "Benjamin William Donovan (1913\u20131940).md": {
@@ -1119,8 +1124,8 @@
       "kind": "real"
     },
     "Eva Rowena Telfer (1885\u20131974).md": {
-      "sha256": "e8433204a3e8162a7b6b1f1c0848ea9c202a6ad8fc9bd3423528181b0b1928c6",
-      "sha256_whole": "efd7faab2717224952ed8bfc2aaf2b05e20b0bcd7933c662f48484edcff44bcf",
+      "sha256": "e6b6dce14aaa65615b6371244386b20c9df0940081d927828f3555c0fabf8203",
+      "sha256_whole": "f6420390fe21437a06fb7c53c0d465cc45258a019b3df16f80bdb158e937cb18",
       "kind": "real"
     },
     "Fanny Baker (1863\u20131955).md": {
@@ -1204,8 +1209,8 @@
       "kind": "real"
     },
     "Frank Lindsay Lawrie (1886\u20131920).md": {
-      "sha256": "ef2fe66713d0f493db1a58cb018089c1267c98e9bf178dc768b956b28d4da976",
-      "sha256_whole": "6acc344c9a12b51625cfd3b3616469eb44dcedaf6f18fe2a82c3786c45da687a",
+      "sha256": "0e25131184ba0ef2e90f73ffaffe2a0d101df51b0d80191c65daad86b5a2a5b5",
+      "sha256_whole": "a043b1ba0a71a507fe2f4bf85d8410822ac245eaa927c66585a2b0ccd295f06f",
       "kind": "real"
     },
     "Frank Lionel Hooper (1904\u2013).md": {
@@ -1739,8 +1744,8 @@
       "kind": "real"
     },
     "Jane Sophie Smith.md": {
-      "sha256": "f79fcc7c146c8630e3fbc56e4c6a53cc7c73e3c8eda662433b003c019c99332e",
-      "sha256_whole": "453bca92d4ef7313822ebcadd2fc40087a7e96217abc2c4d26bce198524b8a29",
+      "sha256": "68e1241178866cc2064ba14abbed222733995e0057ebeee1dd1890868a3aa21d",
+      "sha256_whole": "230807b0e8af39a5136cb57404bf264eeb24899b176cac2ca442f2a3e26d394e",
       "kind": "real"
     },
     "Janet Dunlop Lawrie (1811\u20131902).md": {
@@ -1934,8 +1939,8 @@
       "kind": "real"
     },
     "John James Telfer Farrow.md": {
-      "sha256": "6952f49facc53974491c69bce373af9f1bdd258fbcbd85a1c11d358385256b8e",
-      "sha256_whole": "309f76ac22e8ba418adcfaf9136ff6ea9918b30d7e0055077f7fb8458ca4cd4a",
+      "sha256": "ae756bcf88fbd5146d6908db350aff115feb988cc489995c69d1b0e01dfba781",
+      "sha256_whole": "5ee96c15f520b92c4fadbf2c9beb33d54db3461e1046f6be3d57e28ebdb42103",
       "kind": "real"
     },
     "John Koppio Telfer (1862\u20131922).md": {
@@ -2079,8 +2084,8 @@
       "kind": "real"
     },
     "Joseph Francis Farrow.md": {
-      "sha256": "6813493fc068e8132ecad9f64e2a914ece3c78617576b85afacad363b97e7cbb",
-      "sha256_whole": "0d3cd0177b5055771d91d7548d15e906c65cf3885c54d361d09118d4a3ba2d47",
+      "sha256": "6250cff829bb78173de083bc6c7117199c96e89376ca56cd4e2e933a1bfecb93",
+      "sha256_whole": "16b690de1c941af168858f88b703ff28352ad2b87c50de6b6410f630b89efd0d",
       "kind": "real"
     },
     "Joseph March (1767\u20131831).md": {
@@ -3384,8 +3389,8 @@
       "kind": "real"
     },
     "Sophia Parker Lawrie (1886\u20131918).md": {
-      "sha256": "a6fa48f7026bcaf9ac5251cfc6e44923183e8c83a7daa5d5d7019a14dd0b6084",
-      "sha256_whole": "14da6e3640e9475553b338f8241abcb4447c0d291db7bb71f1affe3401b1f2a5",
+      "sha256": "599d804f8d634a4379e450082642b421865a854d5bf39ce135e5f5e69629ef42",
+      "sha256_whole": "51795256b470dda5b686d21ad2a0ef8a81977be0f741e4c64c4f8169f0e86383",
       "kind": "real"
     },
     "Sophia Parker.md": {
@@ -3701,6 +3706,11 @@
     "William Lachlan Simpson (b. 1934).md": {
       "sha256": "0af949f546cdaaab4f5a71396ffceb95d7895fe4abc72e6a005df67dd1e85242",
       "sha256_whole": "c4fbbf9a9b6a857f89b05d4aacb949a88fc566c5f82786b4bf9c037620263b32",
+      "kind": "real"
+    },
+    "William Richard Easter.md": {
+      "sha256": "0541d72a7f7609fb3ca143f00697a405f19086884fa2d33b3dbb9c1af7fefb16",
+      "sha256_whole": "d3df3536a58d62dac4729b951d17f87494aba132e1464ce6f5052fe7b0229182",
       "kind": "real"
     },
     "William Telfer (1802\u20131850).md": {

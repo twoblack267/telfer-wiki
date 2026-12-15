@@ -8039,6 +8039,54 @@
     "person_photo": null
   },
   {
+    "id": "Benjamin Harper (1862)",
+    "slug": "benjamin-harper",
+    "first_name": "Benjamin",
+    "middle_name": null,
+    "last_name": "Harper",
+    "birth_year": 1862,
+    "death_year": 1940,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1862",
+    "death_year_display": "1940",
+    "display_name": "Benjamin Harper (1862–1940)",
+    "title": "Benjamin Harper (1862–1940)",
+    "lifespan": "1862 – 1940",
+    "generation": 5,
+    "is_living": false,
+    "is_deceased": true,
+    "evidence_level": "soft-yes-provisional",
+    "single_source": false,
+    "provisional_why": "Death year 1940, place Orange NSW, burial Orange General Cemetery and occupation retired grazier are confirmed by three independent groups (Find a Grave 216315410, Leader (Orange) obituary 3 Jan 1941, NSW Government Gazette probate notice 13 Jun 1941). The death DAY is in conflict — compiled tree says 30 Dec 1940, Find a Grave says 31 Dec 1940 — logged OPEN in the Corrections Log, not settled. Birth 27 Dec 1862 is the compiled tree only; Find a Grave's '1861' is the weaker figure and its own 'aged 78 years' fits 1862.",
+    "body_markdown": "# Benjamin Harper (1862–1940)\n\n**Role:** Husband of Jane Sophie Smith (1866–1913), eldest daughter of John Smith and Esther Jane Telfer (1834–1909)\n\n**Born:** 27 December 1862 — Wangoom / Warrnambool, Victoria *(compiled tree only; Find a Grave's \"1861\" is the weaker reading)*\n**Died:** 30 December 1940 (compiled tree) / 31 December 1940 (Find a Grave) — **the day is an OPEN conflict, both readings recorded, not settled** — Orange, New South Wales\n**Buried:** Orange General Cemetery, Orange NSW — Methodist, Old Section C, plot 15\n**Spouse:** [[Jane Sophie Smith]] — m. 23 October 1889, Arapiles, Victoria *(compiled tree only)*\n**Occupation:** Grazier — \"retired grazier\"; held property at Mullengudgery, NSW\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Wife** | [[Jane Sophie Smith]] (1866–1913; m. 23 Oct 1889, Arapiles, Victoria) |\n| **Son** | Benjamin Ellis Harper (1891–1984) — \"Ellis, of Nyngan\" |\n| **Son** | Frank Harper (1894–1975) — \"Frank, of Nyngan\" |\n| **Daughters** | Mrs Essie Stevenson, Mrs Amy Kendall (both of Orange), Mrs May Douglas (Granville), Mrs Viola Taylor (Randwick) — named in the 1941 obituary |\n\n---\n\n## Life Summary\n\nBenjamin Harper married Jane Sophie Smith on 23 October 1889 at Arapiles, Victoria. They had six children: two sons, Ellis and Frank, and four daughters. He held property at Mullengudgery in western New South Wales and was described in the 1941 obituary as well known in Western circles. Jane died on 21 April 1913. Benjamin died in Orange, New South Wales, in late December 1940, aged 78, and is buried at Orange General Cemetery (Methodist, Old Section C, plot 15). His death year, place, burial and occupation are confirmed by three independent groups; the exact day is an open conflict between the compiled tree (30 December) and Find a Grave (31 December).\n\n---\n\n## Timeline\n\n| Date | Event |\n|------|-------|\n| 27 Dec 1862 | Born — Wangoom / Warrnambool, Victoria *(one group only)* |\n| 23 Oct 1889 | Married Jane Sophie Smith — Arapiles, Victoria *(one group only)* |\n| 21 Apr 1913 | Wife Jane died — Nyngan NSW |\n| 30 / 31 Dec 1940 | Died — Orange NSW (**day in open conflict**) |\n| — | Buried — Orange General Cemetery, Methodist, Old Section C, plot 15 |\n\n---\n\n## Sources\n\n- **Source:** [Find a Grave — Benjamin Harper (1861–1940), memorial 216315410, Orange General Cemetery](https://www.findagrave.com/memorial/216315410/benjamin-harper) — burial Methodist Old Section C plot 15; data courtesy Orange Family History Society; read 15 Dec 2026.\n- **Source:** *The Leader* (Orange, NSW), 3 January 1941, p.2 — obituary of Benjamin Harper, \"of Bathurst Road… born at Warrnambool, Victoria, 78 years ago… held property at Mullengudgery\" — Trove article 254437328 — https://nla.gov.au/nla.news-article254437328.\n- **Source:** *New South Wales Government Gazette*, 13 June 1941, p.58 — probate notice, \"Benjamin Harper, late of Orange… retired grazier\" — Trove article 225114392 — https://nla.gov.au/nla.news-article225114392.\n- **Source:** *A Telfer Family Tree* (Supplement to *From the Borders to the Bush*), p.12 — b. 27 Dec 1862, m. 23 Oct 1889 Arapiles Vic, d. 30 Dec 1940 Orange NSW.\n- **Source:** [[Jane Sophie Smith]] — wife; her page carries the Nyngan headstone (Australian Cemeteries Index 8701334; Find a Grave 60477625).\n\n---",
+    "maiden_name": null,
+    "roles": [
+      "Husband of Jane Sophie Smith (1866–1913), eldest daughter of John Smith and Esther Jane Telfer (1834–1909)",
+      "Grazier — \"retired grazier\"; held property at Mullengudgery, NSW"
+    ],
+    "tags": [
+      "family",
+      "non-telfer",
+      "person"
+    ],
+    "parents": [],
+    "children": [
+      "Benjamin Ellis Harper",
+      {
+        "plain_name": "Frank Harper"
+      }
+    ],
+    "spouses": [
+      "jane-sophie-smith-1866"
+    ],
+    "siblings": [],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
     "id": "Francis Telfer Paynter (1862)",
     "slug": "francis-telfer-paynter-1862",
     "first_name": "Francis",
@@ -8929,7 +8977,7 @@
     "evidence_level": "unverified",
     "single_source": true,
     "provisional_why": null,
-    "body_markdown": "# Jane Sophie Smith (Harper)\n\n> Jane Sophie Smith (née Smith) — eldest daughter of [[John Smith (~1827–1895)]] and [[Esther Jane Telfer (1834–1909)]]. She married Benjamin Harper. **Birth 1866 — Death 21 Apr 1913** (verified via FindAGrave headstone). Part of the Smith family line (descended through Esther Jane Telfer).\n\n## Photo\n\n> ![Jane Sophie Harper, née Smith, studio portrait, late 1800s. The printed caption reads \"Jane Sophie Harper (nee Smith).\" From \"From the Borders to the Bush\"; photograph supplied by Mark Telfer.](images/people/Jane_Sophie_Harper_nee_Smith_portrait.jpg)\n\n> ![The three eldest Smith sisters: Jane Sophie, Margaret Dougal and Esther Telfer Smith, photographed together in a studio, Jane seated at left, Margaret beside her and Esther standing behind. The printed caption reads \"Jane, Margaret, and Esther Smith.\" Photograph supplied by Mark Telfer.](images/people/Jane_Margaret_Esther_Smith_sisters_portrait.jpg)\n\n## Grave Photographs\n\n> ![Jane's headstone at Nyngan General Cemetery, Methodist section, photographed for the Australian Cemeteries Index (inscription 8701334). She died on 21 April 1913, aged 47, and was buried as Jane Sophia Harper, wife of Benjamin Harper.](images/people/jane-sophia-harper-8701334.jpg)\n\n> ![The same stone, from the Find a Grave photograph (memorial 60477625) added by a volunteer on 11 September 2023. The two photographs corroborate the vault's death date and age from a second independent source.](images/people/jane-sophia-smith-fg60477625.jpg)\n\n*Jane's headstone at Nyngan General Cemetery, Methodist section, Australian Cemeteries Index inscription 8701334; the second image is the Find a Grave photograph, memorial 60477625, added by a volunteer on 11 September 2023. She died on 21 April 1913, aged 47, and was buried as Jane Sophia Harper, wife of Benjamin Harper. The two photographs corroborate the vault's death date and age from a second independent source.*\n\n*(Photographs © Australian Cemeteries Index, Nyngan Cemetery, inscription 8701334 — reproduced for private family-history use with acknowledgement, per the Index's copyright terms; and © Find a Grave volunteer, memorial 60477625, added 11 Sep 2023.)*\n\n*The three eldest Smith sisters* — Jane Sophie, Margaret Dougal and Esther Telfer Smith, photographed together in a studio. Jane (left of the standing figure) and Margaret are seated in dark long-sleeved dresses; Esther stands behind them. Captioned \"Jane, Margaret, and Esther Smith.\" *(Photograph supplied by Mark Telfer)*\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[John Smith (~1827–1895)]] |\n| **Mother** | [[Esther Jane Telfer (1834–1909)]] |\n| **Spouse** | Benjamin Harper |\n| **Siblings** | [[Margaret Dougal Smith]], [[Esther Telfer Smith (1870–1906)]], [[John James Smith (1871–1943)]], [[Francis Telfer Smith (1874–1945)]], [[Elizabeth Anne Smith (1878)]] |\n\n## Sources\n\n- **Source:** [FindAGrave — Jane Sophia Smith Harper (1866–21 Apr 1913), memorial 60477625, Nyngan General Cemetery](https://www.findagrave.com/memorial/60477625/jane-harper) — \"Jane Sophia Smith Harper 1866 – 21 Apr 1913\"; parents/siblings + husband Benjamin Harper (m. 1889) & children; grave photo —- **Source:** Australian Cemeteries Index inscription **8701334** — \"Harper, Jane Sophia, 1866?, d. 21 Apr 1913, age 47, Nyngan NSW, Methodist section\"; photographed and transcribed by Reg & Jean McDonell — re-read 8 Nov 2026\n- **Source:** Donald Telfer, *From the Borders to the Bush* (pp. 36–57) — \"d. Apr 1913 (aged 47)\"\n- **Source:** Compiled-tree supplement — b. 27 Feb 1866 Uraparanga SA, m. Benjamin Harper 23 Oct 1889 Arapiles Vic (single-source on exact date)",
+    "body_markdown": "# Jane Sophie Smith (Harper)\n\n> Jane Sophie Smith (née Smith) — eldest daughter of [[John Smith (~1827–1895)]] and [[Esther Jane Telfer (1834–1909)]]. She married Benjamin Harper. **Birth 1866 — Death 21 Apr 1913** (verified via FindAGrave headstone). Part of the Smith family line (descended through Esther Jane Telfer).\n\n## Photo\n\n> ![Jane Sophie Harper, née Smith, studio portrait, late 1800s. The printed caption reads \"Jane Sophie Harper (nee Smith).\" From \"From the Borders to the Bush\"; photograph supplied by Mark Telfer.](images/people/Jane_Sophie_Harper_nee_Smith_portrait.jpg)\n\n> ![The three eldest Smith sisters: Jane Sophie, Margaret Dougal and Esther Telfer Smith, photographed together in a studio, Jane seated at left, Margaret beside her and Esther standing behind. The printed caption reads \"Jane, Margaret, and Esther Smith.\" Photograph supplied by Mark Telfer.](images/people/Jane_Margaret_Esther_Smith_sisters_portrait.jpg)\n\n## Grave Photographs\n\n> ![Jane's headstone at Nyngan General Cemetery, Methodist section, photographed for the Australian Cemeteries Index (inscription 8701334). She died on 21 April 1913, aged 47, and was buried as Jane Sophia Harper, wife of Benjamin Harper.](images/people/jane-sophia-harper-8701334.jpg)\n\n> ![The same stone, from the Find a Grave photograph (memorial 60477625) added by a volunteer on 11 September 2023. The two photographs corroborate the vault's death date and age from a second independent source.](images/people/jane-sophia-smith-fg60477625.jpg)\n\n*Jane's headstone at Nyngan General Cemetery, Methodist section, Australian Cemeteries Index inscription 8701334; the second image is the Find a Grave photograph, memorial 60477625, added by a volunteer on 11 September 2023. She died on 21 April 1913, aged 47, and was buried as Jane Sophia Harper, wife of Benjamin Harper. The two photographs corroborate the vault's death date and age from a second independent source.*\n\n*(Photographs © Australian Cemeteries Index, Nyngan Cemetery, inscription 8701334 — reproduced for private family-history use with acknowledgement, per the Index's copyright terms; and © Find a Grave volunteer, memorial 60477625, added 11 Sep 2023.)*\n\n*The three eldest Smith sisters* — Jane Sophie, Margaret Dougal and Esther Telfer Smith, photographed together in a studio. Jane (left of the standing figure) and Margaret are seated in dark long-sleeved dresses; Esther stands behind them. Captioned \"Jane, Margaret, and Esther Smith.\" *(Photograph supplied by Mark Telfer)*\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[John Smith (~1827–1895)]] |\n| **Mother** | [[Esther Jane Telfer (1834–1909)]] |\n| **Spouse** | [[Benjamin Harper]] |\n| **Siblings** | [[Margaret Dougal Smith]], [[Esther Telfer Smith (1870–1906)]], [[John James Smith (1871–1943)]], [[Francis Telfer Smith (1874–1945)]], [[Elizabeth Anne Smith (1878)]] |\n\n## Sources\n\n- **Source:** [FindAGrave — Jane Sophia Smith Harper (1866–21 Apr 1913), memorial 60477625, Nyngan General Cemetery](https://www.findagrave.com/memorial/60477625/jane-harper) — \"Jane Sophia Smith Harper 1866 – 21 Apr 1913\"; parents/siblings + husband Benjamin Harper (m. 1889) & children; grave photo —- **Source:** Australian Cemeteries Index inscription **8701334** — \"Harper, Jane Sophia, 1866?, d. 21 Apr 1913, age 47, Nyngan NSW, Methodist section\"; photographed and transcribed by Reg & Jean McDonell — re-read 8 Nov 2026\n- **Source:** Donald Telfer, *From the Borders to the Bush* (pp. 36–57) — \"d. Apr 1913 (aged 47)\"\n- **Source:** Compiled-tree supplement — b. 27 Feb 1866 Uraparanga SA, m. Benjamin Harper 23 Oct 1889 Arapiles Vic (single-source on exact date)",
     "maiden_name": null,
     "roles": [],
     "tags": [
@@ -8942,9 +8990,7 @@
     ],
     "children": [],
     "spouses": [
-      {
-        "plain_name": "Benjamin Harper (no profile)"
-      }
+      "benjamin-harper"
     ],
     "siblings": [
       "elizabeth-smith",
@@ -12784,10 +12830,10 @@
     "generation": 5,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "verified",
     "single_source": false,
     "provisional_why": null,
-    "body_markdown": "# Eva Rowena Telfer (1885–1974)\n\n**Role:** Daughter of Adam Francis Telfer and Margaret Dougal Telfer\n\n**Born:** 5 June 1885 — Edgerston, Tantanoola, South Australia\n**Died:** 17 May 1974 — Adelaide, South Australia\n**Buried:** Dudley Park Cemetery, Dudley Park, SA\n\n**Father:** [[Adam Francis Telfer (1842–1925)]]\n**Mother:** [[Margaret Dougal Telfer (1849–1936)]]\n**Spouse:** William Richard \"Dick\" Easter (m. 11 April 1913)\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Adam Francis Telfer (1842–1925)]] |\n| **Mother** | [[Margaret Dougal Telfer (1849–1936)]] |\n| **Spouse** | William Richard \"Dick\" Easter (m. 11 Apr 1913, Presbyterian Church, Hawthorn) |\n| **Son** | Ernest Richard \"Bob\" Easter (b. 7 Jan 1914, Clare SA, d. 1983) |\n| **Daughter** | Marjorie Joyce \"Joyce\" Easter → Watson (b. 13 Mar 1916 Nailsworth SA) |\n| **Siblings** | [[Margaret Wright Telfer (1869–1890)]], [[Elizabeth Beattie Bessie Telfer (1871–1948)]], [[Lillian May Telfer (1873–1951)]], [[Francis Adam Telfer (1875–1955)]], [[James Edgerston Telfer (1877–1959)]], [[Vernon Ray St. Clair Telfer (1879–1960)]], [[Herbert Dougal Telfer (1881–1976)]], [[Violet Hope Telfer (1883–1967)]], [[Effie Olive Telfer (1887–1969)]], [[Adelaide Elsie Pearl Telfer (1889–1976)]], [[Hazel Rose Telfer (1891–1939)]] |\n\n---\n\n## Life Summary\n\nEva Rowena Telfer was born on 5 June 1885 at Edgerston, Tantanoola, the daughter of Adam Francis Telfer and Margaret Dougal Telfer. She married English-born William Richard \"Dick\" Easter on 11 April 1913 at the Presbyterian Church in Hawthorn. They raised two children, Bob and Joyce. She died on 17 May 1974 and is buried at Dudley Park Cemetery, Dudley Park, South Australia.\n\n🖊️ **Anecdote — as told in *A Telfer Family Tree* (p. 306):** When Eva's parents Adam and Margaret left Tantanoola for Adelaide in 1908, the district farewell party moved Eva so much that she boarded the train clutching her young son without looking back — a scene also recorded in *From the Borders to the Bush* (pp. 272–275). *(Anecdote only — does not establish any relationship, date or place.)*\n\n---\n\n## Timeline\n\n| Date | Event |\n|------|-------|\n| 5 Jun 1885 | Born — Edgerston, Tantanoola, SA |\n| 1908 | Parents Adam & Margaret leave Tantanoola for Adelaide |\n| 11 Apr 1913 | Married William Richard \"Dick\" Easter — Presbyterian Church, Hawthorn |\n| 7 Jan 1914 | Son Ernest Richard \"Bob\" Easter born — Clare SA |\n| 13 Mar 1916 | Daughter Marjorie Joyce \"Joyce\" Easter born — Nailsworth SA |\n| 17 May 1974 | Died — Adelaide, SA |\n| — | Buried — Dudley Park Cemetery, Dudley Park, SA |\n\n---\n\n## Sources\n\n- **Source:** *A Telfer Family Tree* (Supplement to Borders) — descendant trees of Adam Francis Telfer & Margaret Dougal Telfer, p. 306 (m. 11 Apr 1913, children Bob & Joyce, death details).\n- **Source:** Genealogy SA — **Marriage Registrations, Book/Page 255/143**: EASTER, William Richard × TELFER, Eva Rowena, 11-Apr-1913, Adelaide; bride's father Adam Francis TELFER, groom's father William EASTER. Read live from the member index (#24964), 18 Sep 2026.\n- **Source:** [Find a Grave — Eva Rowena Easter (unknown–1974), memorial 202066183, Dudley Park Cemetery, Dudley Park SA](https://www.findagrave.com/memorial/202066183) — \"for Eva Rowena Easter died 17 [May 1974]\" —\n\n---",
+    "body_markdown": "# Eva Rowena Telfer (1885–1974)\n\n**Role:** Daughter of Adam Francis Telfer and Margaret Dougal Telfer\n\n**Born:** 5 June 1885 — Edgerston, Tantanoola, South Australia\n**Died:** 17 May 1974 — Adelaide, South Australia\n**Buried:** Dudley Park Cemetery, Dudley Park, SA\n\n**Father:** [[Adam Francis Telfer (1842–1925)]]\n**Mother:** [[Margaret Dougal Telfer (1849–1936)]]\n**Spouse:** [[William Richard Easter|William Richard \"Dick\" Easter]] (m. 11 April 1913)\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Adam Francis Telfer (1842–1925)]] |\n| **Mother** | [[Margaret Dougal Telfer (1849–1936)]] |\n| **Spouse** | [[William Richard Easter|William Richard \"Dick\" Easter]] (m. 11 Apr 1913, Presbyterian Church, Hawthorn) |\n| **Son** | Ernest Richard \"Bob\" Easter (b. 7 Jan 1914, Clare SA, d. 1983) |\n| **Daughter** | Marjorie Joyce \"Joyce\" Easter → Watson (b. 13 Mar 1916 Nailsworth SA) |\n| **Siblings** | [[Margaret Wright Telfer (1869–1890)]], [[Elizabeth Beattie Bessie Telfer (1871–1948)]], [[Lillian May Telfer (1873–1951)]], [[Francis Adam Telfer (1875–1955)]], [[James Edgerston Telfer (1877–1959)]], [[Vernon Ray St. Clair Telfer (1879–1960)]], [[Herbert Dougal Telfer (1881–1976)]], [[Violet Hope Telfer (1883–1967)]], [[Effie Olive Telfer (1887–1969)]], [[Adelaide Elsie Pearl Telfer (1889–1976)]], [[Hazel Rose Telfer (1891–1939)]] |\n\n---\n\n## Life Summary\n\nEva Rowena Telfer was born on 5 June 1885 at Edgerston, Tantanoola, the daughter of Adam Francis Telfer and Margaret Dougal Telfer. She married English-born William Richard \"Dick\" Easter on 11 April 1913 at the Presbyterian Church in Hawthorn. They raised two children, Bob and Joyce. She died on 17 May 1974 and is buried at Dudley Park Cemetery, Dudley Park, South Australia.\n\n🖊️ **Anecdote — as told in *A Telfer Family Tree* (p. 306):** When Eva's parents Adam and Margaret left Tantanoola for Adelaide in 1908, the district farewell party moved Eva so much that she boarded the train clutching her young son without looking back — a scene also recorded in *From the Borders to the Bush* (pp. 272–275). *(Anecdote only — does not establish any relationship, date or place.)*\n\n---\n\n## Timeline\n\n| Date | Event |\n|------|-------|\n| 5 Jun 1885 | Born — Edgerston, Tantanoola, SA |\n| 1908 | Parents Adam & Margaret leave Tantanoola for Adelaide |\n| 11 Apr 1913 | Married William Richard \"Dick\" Easter — Presbyterian Church, Hawthorn |\n| 7 Jan 1914 | Son Ernest Richard \"Bob\" Easter born — Clare SA |\n| 13 Mar 1916 | Daughter Marjorie Joyce \"Joyce\" Easter born — Nailsworth SA |\n| 17 May 1974 | Died — Adelaide, SA |\n| — | Buried — Dudley Park Cemetery, Dudley Park, SA |\n\n---\n\n## Sources\n\n- **Source:** *A Telfer Family Tree* (Supplement to Borders) — descendant trees of Adam Francis Telfer & Margaret Dougal Telfer, p. 306 (m. 11 Apr 1913, children Bob & Joyce, death details).\n- **Source:** Genealogy SA — **Marriage Registrations, Book/Page 255/143**: EASTER, William Richard × TELFER, Eva Rowena, 11-Apr-1913, Adelaide; bride's father Adam Francis TELFER, groom's father William EASTER. Read live from the member index (#24964), 18 Sep 2026.\n- **Source:** [Find a Grave — Eva Rowena Easter (unknown–1974), memorial 202066183, Dudley Park Cemetery, Dudley Park SA](https://www.findagrave.com/memorial/202066183) — \"for Eva Rowena Easter died 17 [May 1974]\" —\n\n---",
     "maiden_name": null,
     "roles": [
       "Daughter of Adam Francis Telfer and Margaret Dougal Telfer"
@@ -12808,9 +12854,7 @@
       }
     ],
     "spouses": [
-      {
-        "plain_name": "William Richard \"Dick\" Easter (no profile)"
-      }
+      "william-easter"
     ],
     "siblings": [
       "adelaide-elsie-pearl-telfer-1889",
@@ -12937,6 +12981,55 @@
     "siblings": [
       "lesley-thomas-telfer-1891"
     ],
+    "step_parents": [],
+    "step_children": [],
+    "images": [],
+    "person_photo": null
+  },
+  {
+    "id": "William Richard Easter (1885)",
+    "slug": "william-easter",
+    "first_name": "William",
+    "middle_name": "Richard",
+    "last_name": "Easter",
+    "birth_year": 1885,
+    "death_year": 1948,
+    "birth_date": null,
+    "death_date": null,
+    "birth_year_display": "1885",
+    "death_year_display": "1948",
+    "display_name": "William Richard Easter (1885–1948)",
+    "title": "William Richard \"Dick\" Easter (1885–1948)",
+    "lifespan": "1885 – 1948",
+    "generation": 5,
+    "is_living": false,
+    "is_deceased": true,
+    "evidence_level": "soft-yes-provisional",
+    "single_source": false,
+    "provisional_why": "Death date and burial place are two independent groups (2008 Supplement book p.306 + Find a Grave 202066180). The birth date 7 May 1885 and birthplace St Neots, Huntingdonshire, England rest on the 2008 Supplement alone — the Find a Grave memorial records birth as unknown. So the birth is a one-group lead.",
+    "body_markdown": "# William Richard \"Dick\" Easter (1885–1948)\n\n**Role:** Husband of Eva Rowena Telfer (1885–1974), daughter of Adam Francis Telfer and Margaret Dougal Telfer\n\n**Born:** 7 May 1885 — St Neots, Huntingdonshire, England *(2008 Supplement only — one group; a lead)*\n**Died:** 11 December 1948 — Dudley Park, South Australia\n**Buried:** Dudley Park Cemetery, Port Adelaide Enfield, SA\n**Spouse:** [[Eva Rowena Telfer (1885–1974)]] — m. 11 April 1913, Presbyterian Church, Hawthorn, SA (SA marriage register **255/143**; groom's father William EASTER, bride's father Adam Francis TELFER)\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Wife** | [[Eva Rowena Telfer (1885–1974)]] (m. 11 Apr 1913, Presbyterian Church, Hawthorn) |\n| **Son** | Ernest Richard \"Bob\" Easter (b. 7 Jan 1914, Clare SA, d. 1983) |\n| **Daughter** | Marjorie Joyce \"Joyce\" Easter → Watson (b. 13 Mar 1916, Nailsworth SA) |\n\n---\n\n## Life Summary\n\nWilliam Richard \"Dick\" Easter was born on 7 May 1885 at St Neots, Huntingdonshire, England. He married Eva Rowena Telfer on 11 April 1913 at the Presbyterian Church in Hawthorn, South Australia; the South Australian marriage register (255/143) records his father as William EASTER and hers as Adam Francis TELFER. They had two children, Bob and Joyce. He died on 11 December 1948 and is buried at Dudley Park Cemetery, Dudley Park, South Australia, in the same cemetery as his wife (d. 17 May 1974).\n\n---\n\n## Timeline\n\n| Date | Event |\n|------|-------|\n| 7 May 1885 | Born — St Neots, Huntingdonshire, England *(one group only)* |\n| 11 Apr 1913 | Married Eva Rowena Telfer — Presbyterian Church, Hawthorn |\n| 7 Jan 1914 | Son Ernest Richard \"Bob\" Easter born — Clare SA |\n| 13 Mar 1916 | Daughter Marjorie Joyce \"Joyce\" Easter born — Nailsworth SA |\n| 11 Dec 1948 | Died — buried Dudley Park Cemetery, Dudley Park, SA |\n\n---\n\n## Sources\n\n- **Source:** *A Telfer Family Tree* (Supplement to *From the Borders to the Bush*, 2008), p.306 — Eva Rowena Telfer m. 11 Apr 1913 William Richard Easter; children Bob & Joyce; his death details.\n- **Source:** [Find a Grave — William \"Dick\" Easter, memorial 202066180, Dudley Park Cemetery, Dudley Park SA](https://www.findagrave.com/memorial/202066180/william-easter) — death 11 Dec 1948; read 15 Dec 2026.\n- **Source:** [Find a Grave — Dudley Park Cemetery (cemetery 2329857), surname search Easter](https://www.findagrave.com/cemetery/2329857/memorial-search?lastname=Easter) — returns Eva Rowena Easter and William \"Dick\" Easter; read 15 Dec 2026.\n- **Source:** Genealogy SA — SA Marriage Registrations, **255/143**, EASTER William Richard × TELFER Eva Rowena, 11-Apr-1913, Adelaide; groom's father William EASTER, bride's father Adam Francis TELFER — read live 18 Sep 2026 (recorded on Eva Rowena Telfer's page).\n\n---",
+    "maiden_name": null,
+    "roles": [
+      "Husband of Eva Rowena Telfer (1885–1974), daughter of Adam Francis Telfer and Margaret Dougal Telfer"
+    ],
+    "tags": [
+      "family",
+      "non-telfer",
+      "person"
+    ],
+    "parents": [],
+    "children": [
+      {
+        "plain_name": "Ernest Richard \"Bob\" Easter"
+      },
+      {
+        "plain_name": "Marjorie Joyce \"Joyce\" Easter"
+      }
+    ],
+    "spouses": [
+      "eva-rowena-telfer-1885"
+    ],
+    "siblings": [],
     "step_parents": [],
     "step_children": [],
     "images": [],
@@ -14121,27 +14214,27 @@
     "person_photo": null
   },
   {
-    "id": "John James Telfer Farrow",
+    "id": "John James Telfer Farrow (d.1948)",
     "slug": "john-farrow",
     "first_name": "John",
     "middle_name": "James Telfer",
     "last_name": "Farrow",
     "birth_year": null,
-    "death_year": null,
+    "death_year": 1948,
     "birth_date": null,
     "death_date": null,
     "birth_year_display": "?",
-    "death_year_display": "?",
+    "death_year_display": "1948",
     "display_name": "John James Telfer Farrow",
     "title": "John James Telfer Farrow — Family & Biography",
-    "lifespan": "? – ?",
+    "lifespan": "? – 1948",
     "generation": 5,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "verified",
     "single_source": false,
     "provisional_why": null,
-    "body_markdown": "# John James Telfer Farrow (?–?)\n\n**Role:** Son of Charles Farrow & Elizabeth Hannah Telfer — the Farrow line at Hope Farm, Tarlee\n\n**Father:** [[Charles Farrow (~1836–1884)]]\n**Mother:** [[Elizabeth Hannah Telfer (1836–1916)]]\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Charles Farrow (~1836–1884)]] |\n| **Mother** | [[Elizabeth Hannah Telfer (1836–1916)]] |\n\n---\n\n## Life Summary\n\nJohn James Telfer Farrow was a son of Charles Farrow and Elizabeth Hannah Telfer of Hope Farm, Tarlee. He married Emily Smithers; their children included Marjorie Olive (b. 1900), Murray Lee (b. 1901), Ilma, Grace, Mavis, Brook and John Junior. The family farmed at Angle Vale (Hundred of Munno Para, from 1902) and at Gawler River (\"Sunnybrook\", from 1909), later living at Edwardstown. He died 23 May 1948 at Edwardstown, aged 77 (b. c.1870/71), and is buried at Centennial Park Cemetery, Adelaide. Mother buried with him (Emily, d. 9 Nov 1951, aged 82).\n\n*(Registered death dates are from the Gold Book narrative / community family-history record; a SA BDM district birth entry for c.1870-71 was not yet transcribed into the vault.)*\n\n---\n\n**Source:** Telfer family records; *From the Borders to the Bush* (1989) pp. 60–61 (the night Charles died — his boy rode for the doctor); Gawler History \"Farrow John and Emily\".\n\n---\n\n## Family Stories\n\n🖊️ **Anecdote — as told in From the Borders to the Bush (book pp. 60–61):** Here's the one this family still tells in a hush — the finish of Charles. He'd been out on the stallion round for three hard weeks, soaked to the bone time and again in the rain — and when he finally came home he was a very sick man, shaking and feverish. His boy John James didn't waste a minute: he saddled up and galloped the long road into Kapunda to fetch a doctor. But pneumonia had already taken too firm a hold. Before the doctor could ever reach the bedside, our Charles was gone. To the very last he was a working man, and the land took him in the end.\n\n*(Anecdote only — family colour, told as the elders tell it. Does not establish any relationship, date or place.)*",
+    "body_markdown": "# John James Telfer Farrow (d. 1948)\n\n**Role:** Son of Charles Farrow & Elizabeth Hannah Telfer — the Farrow line at Hope Farm, Tarlee\n\n**Father:** [[Charles Farrow (~1836–1884)]]\n**Mother:** [[Elizabeth Hannah Telfer (1836–1916)]]\n\n---\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Charles Farrow (~1836–1884)]] |\n| **Mother** | [[Elizabeth Hannah Telfer (1836–1916)]] |\n\n---\n\n## Life Summary\n\nJohn James Telfer Farrow was a son of Charles Farrow and Elizabeth Hannah Telfer of Hope Farm, Tarlee. He married Emily Smithers; their children included Marjorie Olive (b. 1900), Murray Lee (b. 1901), Ilma, Grace, Mavis, Brook and John Junior. The family farmed at Angle Vale (Hundred of Munno Para, from 1902) and at Gawler River (\"Sunnybrook\", from 1909), later living at Edwardstown. He died 23 May 1948 at Edwardstown, aged 77 (b. c.1870/71), and is buried at Centennial Park Cemetery, Adelaide. Mother buried with him (Emily, d. 9 Nov 1951, aged 82).\n\n**Death — civil register.** John James Telfer Farrow died on **23 May 1948** at Edwardstown, District Adelaide, aged 77 — SA death registration **726/2443** (read live under a logged-in Genealogy SA member session, 15 Dec 2026; described as married). The published narrative (*From the Borders to the Bush*, pp. 60–61) gives the same day, place and age. The register is a civil record of the event and stands on its own for the death. **Burial at Centennial Park Cemetery is not yet witnessed** — the burial register has not been fetched (open lead). A birth in c.1870/71 is inference from the age at death (aged 77 → born 24 May 1870 to 23 May 1871); **no birth year is recorded as verified** and no birth registration has been transcribed.\n\n**His wife.** He married **Emily Smithers** (d. 9 Nov 1951, aged 82) — the Gold Book narrative only this pass; no independent witness yet (a lead).\n\n---\n\n**Source:** Genealogy SA — SA Death Registrations index, **726/2443**, FARROW John James Telfer, 23-May-1948, aged 77, Edwardstown, District Adelaide, married — read live under a logged-in member session, 15 Dec 2026.\n**Source:** Telfer family records; *From the Borders to the Bush* (1989) pp. 60–61 (the night Charles died — his boy rode for the doctor); Gawler History \"Farrow John and Emily\".\n\n---\n\n## Family Stories\n\n🖊️ **Anecdote — as told in From the Borders to the Bush (book pp. 60–61):** Here's the one this family still tells in a hush — the finish of Charles. He'd been out on the stallion round for three hard weeks, soaked to the bone time and again in the rain — and when he finally came home he was a very sick man, shaking and feverish. His boy John James didn't waste a minute: he saddled up and galloped the long road into Kapunda to fetch a doctor. But pneumonia had already taken too firm a hold. Before the doctor could ever reach the bedside, our Charles was gone. To the very last he was a working man, and the land took him in the end.\n\n*(Anecdote only — family colour, told as the elders tell it. Does not establish any relationship, date or place.)*",
     "maiden_name": null,
     "roles": [
       "Son of Charles Farrow & Elizabeth Hannah Telfer — the Farrow line at Hope Farm, Tarlee"
@@ -14154,7 +14247,11 @@
       "elizabeth-hannah-telfer-1836"
     ],
     "children": [],
-    "spouses": [],
+    "spouses": [
+      {
+        "plain_name": "Emily Smithers (no profile)"
+      }
+    ],
     "siblings": [
       "amy-farrow-stribling-1868",
       "charles-farrow-jr",
@@ -14172,27 +14269,27 @@
     "person_photo": null
   },
   {
-    "id": "Joseph Francis Farrow",
+    "id": "Joseph Francis Farrow (d.1949)",
     "slug": "joseph-farrow",
     "first_name": "Joseph",
     "middle_name": "Francis",
     "last_name": "Farrow",
     "birth_year": null,
-    "death_year": null,
+    "death_year": 1949,
     "birth_date": null,
     "death_date": null,
     "birth_year_display": "?",
-    "death_year_display": "?",
+    "death_year_display": "1949",
     "display_name": "Joseph Francis Farrow",
-    "title": "Joseph Francis Farrow",
-    "lifespan": "? – ?",
+    "title": "Joseph Francis Farrow (d. 1949)",
+    "lifespan": "? – 1949",
     "generation": 5,
     "is_living": false,
     "is_deceased": true,
     "evidence_level": "soft-yes-provisional",
     "single_source": false,
-    "provisional_why": "no source is held for this person in their own name; the detail is inherited",
-    "body_markdown": "# Joseph Francis Farrow\n\n**Role:** Fourth child and second son of Charles Farrow and Elizabeth Hannah Telfer of Hope Farm, Tarlee\n\n| Relation | Name |\n|---|---|\n| Father | [[Charles Farrow (~1836–1884)]] |\n| Mother | [[Elizabeth Hannah Telfer (1836–1916)]] |\n| Spouse | Annie Louise Downton |\n| Siblings | [[Jane Murray Farrow (1857–1934)|Jane Murray Farrow]] (m. Alfred Stribling), [[Esther Farrow Latter (1859–1951)|Esther \"Ettie\" Farrow]] (m. Richard Pelling Latter), [[Elizabeth Telfer Farrow]] (m. [[Thomas Holloway (1856–1922)]]), [[Charles Farrow Jr]] (m. Ethel Mary Sambell), [[Amy Farrow Stribling (1868–1945)|Amy Farrow]] (m. Sidney Stribling), [[John James Telfer Farrow]] (m. Emily Smithers), [[George Hope Farrow (1872–1919)|George Hope Farrow]] (m. Caroline Stanton), [[Mary Bayes Farrow (1875–1938)|Mary Bayes Farrow]] (m. Alfred Edward Lillecrapp), [[Eva Agnes Farrow]] (m. Walter Hookings) |\n\n## Evidence\n\n**Derived from a sourced parent — not independently witnessed.**\n\nHe is named as a child in [[Elizabeth Hannah Telfer (1836–1916)]], which carries its own sources for the family (Tarlee Cemetery headstone transcription, Find a Grave memorial 184343892, and the Farrow family narrative). That note establishes his parentage as printed — nothing more.\n\nIt does not add a witness to his mother's note; it inherits one.\n\n**Status: derived. One witness, recorded on that page.**",
+    "provisional_why": "The SA death register (744/4195) and Find a Grave (194336302) disagree by one day on the death date (14 vs 15 August 1949) — an unresolved conflict, recorded both ways, not settled. The birth year rests on Find a Grave alone (1863) and the register age 86 does not choose between 1862 and 1863. Annie Downton's dates are one group only (Find a Grave 194336301).",
+    "body_markdown": "# Joseph Francis Farrow (d. 1949)\n\n**Died:** 14 August 1949 (death register 744/4195) / 15 August 1949 (Find a Grave 194336302) — **the day is an OPEN conflict, both readings recorded, not settled** — Burnside, South Australia; buried Hope Valley Cemetery, City of Tea Tree Gully\n\n**Role:** Fourth child and second son of Charles Farrow and Elizabeth Hannah Telfer of Hope Farm, Tarlee\n\n| Relation | Name |\n|---|---|\n| Father | [[Charles Farrow (~1836–1884)]] |\n| Mother | [[Elizabeth Hannah Telfer (1836–1916)]] |\n| Spouse | Annie Louise Downton (b. 5 May 1866, d. 14 Oct 1948, buried Hope Valley Cemetery — **one group only, Find a Grave 194336301; a lead, not fact**) |\n| Siblings | [[Jane Murray Farrow (1857–1934)|Jane Murray Farrow]] (m. Alfred Stribling), [[Esther Farrow Latter (1859–1951)|Esther \"Ettie\" Farrow]] (m. Richard Pelling Latter), [[Elizabeth Telfer Farrow]] (m. [[Thomas Holloway (1856–1922)]]), [[Charles Farrow Jr]] (m. Ethel Mary Sambell), [[Amy Farrow Stribling (1868–1945)|Amy Farrow]] (m. Sidney Stribling), [[John James Telfer Farrow]] (m. Emily Smithers), [[George Hope Farrow (1872–1919)|George Hope Farrow]] (m. Caroline Stanton), [[Mary Bayes Farrow (1875–1938)|Mary Bayes Farrow]] (m. Alfred Edward Lillecrapp), [[Eva Agnes Farrow]] (m. Walter Hookings) |\n\n## Sources\n\n- **Source:** Genealogy SA — SA Death Registrations index, **744/4195**, FARROW Joseph Francis, 14-Aug-1949, aged 86, Burnside, District Norwood, widower — read live under a logged-in member session, 15 Dec 2026.\n- **Source:** [Find a Grave — Joseph Francis Farrow (1863–1949), memorial 194336302](https://www.findagrave.com/memorial/194336302) — d. 15-Aug-1949, Hope Valley Cemetery, City of Tea Tree Gully; read 15 Dec 2026.\n- **Source:** [Find a Grave — Anne Louisa \"Annie\" Downton Farrow (5 May 1866 – 14 Oct 1948), memorial 194336301](https://www.findagrave.com/memorial/194336301) — one group only; read 15 Dec 2026.\n- **Source:** *A Brief Account of the First Telfer Families to Settle in South Australia* (1986), p.10 — the children list (no dates).\n\n## Evidence\n\n**Derived from a sourced parent — not independently witnessed.**\n\nHe is named as a child in [[Elizabeth Hannah Telfer (1836–1916)]], which carries its own sources for the family (Tarlee Cemetery headstone transcription, Find a Grave memorial 184343892, and the Farrow family narrative). That note establishes his parentage as printed — nothing more.\n\nIt does not add a witness to his mother's note; it inherits one. The death detail stands on its own sources (Genealogy SA death register 744/4195; Find a Grave 194336302).\n\n**Status: derived for parentage — one witness, recorded on that page.** The death is separately recorded in a civil record in his own name: the SA death register 744/4195 stands alone for the fact of death, year, place and age, while the day conflicts with Find a Grave 194336302 (open, see above).",
     "maiden_name": null,
     "roles": [
       "Fourth child and second son of Charles Farrow and Elizabeth Hannah Telfer of Hope Farm, Tarlee"
@@ -15917,8 +16014,8 @@
     "is_deceased": true,
     "evidence_level": "soft-yes-provisional",
     "single_source": false,
-    "provisional_why": "no source is held for this person in their own name; the detail is inherited",
-    "body_markdown": "# Frank Lindsay Lawrie (1886–1920)\n**Born:** 1886 | **Died:** 1920 | **Mother:** [[Caroline Hosking (1851–1920)]] | **Father:** [[Robert Dunlop Lawrie (1850–1917)]]\n\n## Family\n| Relation | Name |\n|---|---|\n| Self | Frank Lindsay Lawrie (1886–1920) |\n| Father | [[Robert Dunlop Lawrie (1850–1917)]] |\n| Mother | [[Caroline Hosking (1851–1920)]] |\n| Sister | [[Caroline Edna Lawrie (1890–1957)]] |\n| Sister | [[Alberta Grace Lawrie (1882–1954)]] |\n| Brother | [[Hugh John Lawrie (1885–1960)]] |\n| Sister | [[Marion Vida Lawrie (1888–1955)]] |\n\n## Evidence\n\n**Derived from a sourced parent — not independently witnessed.**\n\nNo source is held for this person directly. Their existence and parentage are\nrecorded on the note of **[[Caroline Hosking (1851–1920)]]**, which carries its own citations and names\nthis person as a child. That page holds the sources for this detail. The citation here comes from that page.\n\nIt establishes what\nthe parent's sourced note records — nothing more. It does not independently\nconfirm the parent's source is correct.\n\n**Status: derived. One witness, recorded on that page.**",
+    "provisional_why": "parentage is inherited from Caroline Hosking's note; a marriage (262/734) and a burial record (Shannon, d. 3 Jan 1920) now name him in his own right, via his wife's page and the SA Cemeteries index",
+    "body_markdown": "# Frank Lindsay Lawrie (1886–1920)\n**Born:** 1886 | **Died:** 3 January 1920, Long Plains district — buried Calomba Shannon Methodist Cemetery, Shannon Cemetery, Long Plains, SA | **Mother:** [[Caroline Hosking (1851–1920)]] | **Father:** [[Robert Dunlop Lawrie (1850–1917)]] | **Wife:** [[Sophia Parker Lawrie (1886–1918)]] (m. 25 Mar 1915)\n\n**Death and burial, from the spouse's and the cemetery index's own records:** the South Australian deaths index records `LAWRIE, Frank Lindsay · 3-Jan-1920 · Calomba Shannon Methodist` (SA Cemeteries collection, read 27 Oct 2026, as recorded on Sophia's page). He is buried at Shannon Cemetery, Long Plains; Sophia, d. 29 Mar 1918, is buried at Balaklava Public Cemetery — the couple are in different cemeteries. His wife's page carries the marriage registration **262/734** (25 Mar 1915, Christian Chapel, Grote St, Adelaide; groom age 28, father Robert Dunlop LAWRIE; bride age 28, father William Henry PARKER).\n\n## Family\n| Relation | Name |\n|---|---|\n| Self | Frank Lindsay Lawrie (1886–1920) |\n| Father | [[Robert Dunlop Lawrie (1850–1917)]] |\n| Mother | [[Caroline Hosking (1851–1920)]] |\n| Sister | [[Caroline Edna Lawrie (1890–1957)]] |\n| Sister | [[Alberta Grace Lawrie (1882–1954)]] |\n| Brother | [[Hugh John Lawrie (1885–1960)]] |\n| Sister | [[Marion Vida Lawrie (1888–1955)]] |\n| Sister | [[Catherine Leah Lawrie (1880–1962)]] |\n| Sister | [[Janet Stevenson Lawrie (1881–1959)]] |\n| Sister | Jeanette Lawrie (1887–1893 — note only; no profile page) |\n| Wife | [[Sophia Parker Lawrie (1886–1918)]] (m. 25 Mar 1915, Christian Chapel, Grote St, Adelaide — reg 262/734) |\n\n## Evidence\n\n**Derived from a sourced parent — not independently witnessed.**\n\nNo source is held for this person's **birth** directly. His existence and parentage are\nrecorded on the note of **[[Caroline Hosking (1851–1920)]]**, which carries its own citations and names\nthis person as a child. That page holds the sources for this detail. The citation here comes from that page.\n\nIt establishes what\nthe parent's sourced note records — nothing more. It does not independently\nconfirm the parent's source is correct.\n\n**Status: derived for parentage — one witness, recorded on that page.** A separate record now names him in his own right for the marriage (SA marriage register 262/734, via his wife's page) and for the burial (SA Cemeteries index, Calomba Shannon Methodist, d. 3 Jan 1920).",
     "maiden_name": null,
     "roles": [],
     "tags": [
@@ -16064,10 +16161,10 @@
     "generation": 6,
     "is_living": false,
     "is_deceased": true,
-    "evidence_level": null,
+    "evidence_level": "verified",
     "single_source": false,
     "provisional_why": null,
-    "body_markdown": "# Sophia Parker Lawrie (1886–1918)\n\n**Born:** 4 Feb 1886, Long Plains, South Australia | **Died:** 29 Mar 1918, Balaklava, South Australia | **Mother:** [[Hannah Baker (1855–1948)]] | **Father:** [[William Humphrey Parker (1850–1926)]] | **Spouse:** Frank Lindsay Lawrie | **Buried:** Balaklava Public Cemetery, South Australia\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Sophia Parker Lawrie (1886–1918) |\n| Father | [[William Humphrey Parker (1850–1926)]] |\n| Mother | [[Hannah Baker (1855–1948)]] |\n| Spouse | Frank Lindsay Lawrie (m. **25 Mar 1915**, Christian Chapel, Grote St, Adelaide — *not* 26 Mar) |\n| Sister | [[Elizabeth Parker (1879–1957)]] |\n| Sister | [[Lucy Agnes Parker (1881–1903)]] |\n| Brother | [[Andrew Kelly Parker (1883–1952)]] |\n| Brother | [[Edward Albert Parker (1888–1939)]] |\n| Sister | [[Mabel Winifred Parker (1890–1895)]] |\n| Brother | [[William Henry Parker (1893–1968)]] |\n| Sister | [[Isabella Mabel Parker Carne (1895–1954)]] |\n| Sister | [[Mina Evelyn Parker (1897–1982)]] |\n| Sister | [[Stella Winifred Parker (1899–1974)]] |\n\n## Life Summary\n\nSophia Parker was born on 4 February 1886 at Long Plains, South Australia, the fourth child and third daughter of William Humphrey Parker and Hannah Baker.\n\nShe married Frank Lindsay Lawrie on **25 March 1915** at the Christian Chapel, Grote Street, Adelaide. Frank was the brother of Caroline Edna Lawrie, who married Sophia's brother William Henry Parker — creating a double Parker-Lawrie marriage connection.\n\nSophia died young on 29 March 1918 at Balaklava, South Australia, aged 32, just three years after her marriage. She was buried at **Balaklava Public Cemetery** (Wakefield Regional Council), where her headstone reads: *\"In Loving Memory of Sophia, Beloved wife of Frank L. Lawrie, Died March 29, 1918 Aged 32 years. Peace Perfect Peace.\"*\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 4 Feb 1886 | Born at Long Plains, South Australia |\n| 26 Mar 1915 | Married Frank Lindsay Lawrie at Adelaide — **corrected to 25 Mar 1915** (civil register 262/734, 27 Oct 2026) |\n| 29 Mar 1918 | Died at Balaklava, South Australia (age 32) |\n| — | Buried at Balaklava Public Cemetery, SA |\n\n## Sources\n\n1. **Source:** [WikiTree: Sophia Parker Lawrie (Parker-4368)](https://www.wikitree.com/wiki/Parker-4368) —2. **Source:** [WikiTree: William Humphrey Parker (Parker-4351)](https://www.wikitree.com/wiki/Parker-4351) —3. **Source:** [Find a Grave — Sophia Parker Lawrie (1886–1918), Memorial 201460003](https://www.findagrave.com/memorial/201460003/sophia-lawrie) — Balaklava Public Cemetery, Wakefield Regional Council, SA; inscription read verbatim —4. **Source:** [Balaklava Cemetery headstone transcription](https://headstones.weebly.com/balaklava.html) — photographed April 2009; lists `LAWRIE, Sophia` —5. **Source:** [WikiTree: Frank Lindsay Lawrie (Lawrie-15)](https://www.wikitree.com/wiki/Lawrie-15) — cites Genealogy SA death registration 417/488, district Gilbert —6. **Source:** [Genealogy SA — SA Birth Registrations index, record 369/454](https://www.genealogysa.org.au/resources/online-database-search) — `PARKER, Sophia · 04-Feb-1886 · F · Father William Henry PARKER · Mother Hannah BAKER · Long Plain · Gilbert · 369/454`; read live under member login —7. **Source:** [Genealogy SA — SA Marriage Registrations index, record 262/734](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE Frank Lindsay × PARKER Sophia · 25-Mar-1915 · Christian Chapel Grote St Adelaide · groom age 28 (father Robert Dunlop LAWRIE) · bride age 28 (father William Henry PARKER) · Adelaide · 262/734`; index row and detail view both read live —8. **Source:** [Genealogy SA — SA Death Registrations index, record 417/488](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE, Sophia · 29-Mar-1918 · Age 32 · F · Relative Frank Lindsay LAWRIE [H] · Gilbert · 417/488`; read live under member login —9. **Source:** [Genealogy SA — SA Cemeteries, Memorial Inscription](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE, Sophia · 29-Mar-1918 · Age 32 · Balaklava Public · Memorial Inscription · 1918`; read live —",
+    "body_markdown": "# Sophia Parker Lawrie (1886–1918)\n\n**Born:** 4 Feb 1886, Long Plains, South Australia | **Died:** 29 Mar 1918, Balaklava, South Australia | **Mother:** [[Hannah Baker (1855–1948)]] | **Father:** [[William Humphrey Parker (1850–1926)]] | **Spouse:** [[Frank Lindsay Lawrie (1886–1920)]] | **Buried:** Balaklava Public Cemetery, South Australia\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Sophia Parker Lawrie (1886–1918) |\n| Father | [[William Humphrey Parker (1850–1926)]] |\n| Mother | [[Hannah Baker (1855–1948)]] |\n| Spouse | [[Frank Lindsay Lawrie (1886–1920)]] (m. **25 Mar 1915**, Christian Chapel, Grote St, Adelaide — *not* 26 Mar) |\n| Sister | [[Elizabeth Parker (1879–1957)]] |\n| Sister | [[Lucy Agnes Parker (1881–1903)]] |\n| Brother | [[Andrew Kelly Parker (1883–1952)]] |\n| Brother | [[Edward Albert Parker (1888–1939)]] |\n| Sister | [[Mabel Winifred Parker (1890–1895)]] |\n| Brother | [[William Henry Parker (1893–1968)]] |\n| Sister | [[Isabella Mabel Parker Carne (1895–1954)]] |\n| Sister | [[Mina Evelyn Parker (1897–1982)]] |\n| Sister | [[Stella Winifred Parker (1899–1974)]] |\n\n## Life Summary\n\nSophia Parker was born on 4 February 1886 at Long Plains, South Australia, the fourth child and third daughter of William Humphrey Parker and Hannah Baker.\n\nShe married Frank Lindsay Lawrie on **25 March 1915** at the Christian Chapel, Grote Street, Adelaide. Frank was the brother of Caroline Edna Lawrie, who married Sophia's brother William Henry Parker — creating a double Parker-Lawrie marriage connection.\n\nSophia died young on 29 March 1918 at Balaklava, South Australia, aged 32, just three years after her marriage. She was buried at **Balaklava Public Cemetery** (Wakefield Regional Council), where her headstone reads: *\"In Loving Memory of Sophia, Beloved wife of Frank L. Lawrie, Died March 29, 1918 Aged 32 years. Peace Perfect Peace.\"*\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 4 Feb 1886 | Born at Long Plains, South Australia |\n| 26 Mar 1915 | Married Frank Lindsay Lawrie at Adelaide — **corrected to 25 Mar 1915** (civil register 262/734, 27 Oct 2026) |\n| 29 Mar 1918 | Died at Balaklava, South Australia (age 32) |\n| — | Buried at Balaklava Public Cemetery, SA |\n\n## Sources\n\n1. **Source:** [WikiTree: Sophia Parker Lawrie (Parker-4368)](https://www.wikitree.com/wiki/Parker-4368) —2. **Source:** [WikiTree: William Humphrey Parker (Parker-4351)](https://www.wikitree.com/wiki/Parker-4351) —3. **Source:** [Find a Grave — Sophia Parker Lawrie (1886–1918), Memorial 201460003](https://www.findagrave.com/memorial/201460003/sophia-lawrie) — Balaklava Public Cemetery, Wakefield Regional Council, SA; inscription read verbatim —4. **Source:** [Balaklava Cemetery headstone transcription](https://headstones.weebly.com/balaklava.html) — photographed April 2009; lists `LAWRIE, Sophia` —5. **Source:** [WikiTree: Frank Lindsay Lawrie (Lawrie-15)](https://www.wikitree.com/wiki/Lawrie-15) — cites Genealogy SA death registration 417/488, district Gilbert —6. **Source:** [Genealogy SA — SA Birth Registrations index, record 369/454](https://www.genealogysa.org.au/resources/online-database-search) — `PARKER, Sophia · 04-Feb-1886 · F · Father William Henry PARKER · Mother Hannah BAKER · Long Plain · Gilbert · 369/454`; read live under member login —7. **Source:** [Genealogy SA — SA Marriage Registrations index, record 262/734](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE Frank Lindsay × PARKER Sophia · 25-Mar-1915 · Christian Chapel Grote St Adelaide · groom age 28 (father Robert Dunlop LAWRIE) · bride age 28 (father William Henry PARKER) · Adelaide · 262/734`; index row and detail view both read live —8. **Source:** [Genealogy SA — SA Death Registrations index, record 417/488](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE, Sophia · 29-Mar-1918 · Age 32 · F · Relative Frank Lindsay LAWRIE [H] · Gilbert · 417/488`; read live under member login —9. **Source:** [Genealogy SA — SA Cemeteries, Memorial Inscription](https://www.genealogysa.org.au/resources/online-database-search) — `LAWRIE, Sophia · 29-Mar-1918 · Age 32 · Balaklava Public · Memorial Inscription · 1918`; read live —",
     "maiden_name": null,
     "roles": [],
     "tags": [
