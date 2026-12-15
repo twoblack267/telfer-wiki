@@ -135,14 +135,24 @@ function stripMarkdown(md: string): string {
     .trim();
 }
 
+// A value stops at the next pipe-separated field on the same line, and a
+// placeholder ("?", "Unknown", a bare dash) is not a value.
+function roleValue(raw: string): string {
+  const first = raw.split(/\s*\|\s*\*\*/)[0].replace(/\s*\|\s*$/, "").trim();
+  if (!first) return "";
+  if (/^[-—–?]+$/.test(first)) return "";
+  if (/^(unknown|unk\.?|not known|unverified|n\/a)$/i.test(first)) return "";
+  return first;
+}
+
 function extractRolesFromBody(body: string): string[] {
   const roles: string[] = [];
   // Look for **Role:** markers
   const roleMatch = body.match(/\*\*Role:\*\*\s*([^\n]+)/);
-  if (roleMatch) roles.push(roleMatch[1].trim());
+  if (roleMatch) { const v = roleValue(roleMatch[1]); if (v) roles.push(v); }
   // Look for **Occupation:** markers
   const occMatch = body.match(/\*\*Occupation:\*\*\s*([^\n]+)/);
-  if (occMatch) roles.push(occMatch[1].trim());
+  if (occMatch) { const v = roleValue(occMatch[1]); if (v) roles.push(v); }
   return roles;
 }
 

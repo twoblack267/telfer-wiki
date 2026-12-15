@@ -100,12 +100,25 @@ function stripMarkdown(md) {
     .replace(/[-*+]\s+/g, "").replace(/\n{3,}/g, "\n\n").trim();
 }
 
+// A "role" / "Occupation" value is only the value up to the next pipe-separated
+// field on the same line. The Born/Died/Mother/Father/Spouse/Occupation summary
+// line is `**Field:** value | **Field:** value | ...` — a [^\n]+ capture grabs
+// every following field as well ("? | **Buried:** Unknown" became a job title).
+function roleValue(raw) {
+  const first = raw.split(/\s*\|\s*\*\*/)[0].replace(/\s*\|\s*$/, "").trim();
+  if (!first) return "";
+  // A placeholder is not a value. Rules: "A dash is not a value — blank the cell".
+  if (/^[-—–?]+$/.test(first)) return "";
+  if (/^(unknown|unk\.?|not known|unverified|n\/a)$/i.test(first)) return "";
+  return first;
+}
+
 function extractRoles(body) {
   const roles = [];
   const m = body.match(/\*\*Role:\*\*\s*([^\n]+)/);
-  if (m) roles.push(m[1].trim());
+  if (m) { const v = roleValue(m[1]); if (v) roles.push(v); }
   const o = body.match(/\*\*Occupation:\*\*\s*([^\n]+)/);
-  if (o) roles.push(o[1].trim());
+  if (o) { const v = roleValue(o[1]); if (v) roles.push(v); }
   return roles;
 }
 
