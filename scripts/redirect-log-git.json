@@ -197,8 +197,8 @@
   },
   {
     "from": "charles-masters",
-    "to": "charles-masters-1837",
-    "matched_by": "declared-rename",
+    "to": "charles-masters-1809",
+    "matched_by": "vault_file",
     "display_name": "Charles Masters"
   },
   {
@@ -299,8 +299,8 @@
   },
   {
     "from": "douglas-telfer",
-    "to": "douglas-telfer-1913",
-    "matched_by": "declared-rename",
+    "to": "douglas-telfer-1887",
+    "matched_by": "vault_file",
     "display_name": "Douglas Telfer"
   },
   {
@@ -541,7 +541,7 @@
   {
     "from": "frederick-parker",
     "to": "frederick-parker-1848",
-    "matched_by": "declared-rename",
+    "matched_by": "tagset",
     "display_name": "Frederick Parker"
   },
   {
@@ -845,7 +845,7 @@
     "from": "john-telfer-1882",
     "to": "roland-telfer",
     "matched_by": "declared-rename",
-    "display_name": "John Roland Telfer (1882–1975)"
+    "display_name": "John Roland Telfer"
   },
   {
     "from": "john-telfer-of-castleton",
@@ -1125,8 +1125,8 @@
   },
   {
     "from": "martha-masters",
-    "to": "martha-masters-1839",
-    "matched_by": "declared-rename",
+    "to": "martha-masters-1814",
+    "matched_by": "vault_file",
     "display_name": "Martha Masters"
   },
   {
@@ -1279,8 +1279,8 @@
   },
   {
     "from": "robert-telfer",
-    "to": "robert-telfer-1886",
-    "matched_by": "declared-rename",
+    "to": "robert-telfer-1835",
+    "matched_by": "vault_file",
     "display_name": "Robert Telfer"
   },
   {

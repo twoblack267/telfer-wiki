@@ -51,6 +51,19 @@ const PATTERNS = [
   [/\bextract(?:ed)? via\b/i,                 'extract via'],
   [/\b(?:extract(?:ed)?|transcrib(?:ed|ption)) (?:via|using|with|by) (?:OCR|vision|AI|model)/i, 'method credit'],
   [/\bspine facts?\b/i,                       'spine facts'],
+  // The rules page's own banned list (How We Work, "What not to write").
+  // These were in the rule and NOT in this gate, so it reported zero while
+  // ten live pages said "matriarch" (16 Dec 2026). A detector that reports
+  // zero must be able to fire.
+  [/\bmatriarch\b/i,                          'brochure language: matriarch'],
+  [/\bremarkable heritage\b/i,                 'brochure language: remarkable heritage'],
+  [/\bextraordinary span\b/i,                  'brochure language: extraordinary span'],
+  [/\bquiet,? gentle soul\b/i,                 'brochure language: quiet gentle soul'],
+  [/\bliving family history\b/i,               'brochure language: living family history'],
+  [/\bresearch[- ]pending\b/i,                 'research to-do in the body'],
+  [/\bbuild[- ]out\b/i,                        'working date in a heading'],
+  [/\bverif(?:ied)? against the (?:PDF )?text layer\b/i, 'method talk: text layer read'],
+  [/\(OCR as `[^`]*`\)/i,                        'method talk: OCR as'],
   // Biography clichés: a summary sentence that could sit on any stranger's page.
   [/\bthe (?:defining|binding|guiding|central) thread of (?:his|her|their) life\b/i, 'defining thread'],
   [/\ba man of the land\b/i,                  'man of the land'],
@@ -144,12 +157,21 @@ for (const file of files) {
     // A line wholly inside a comment (or opening one) is invisible to readers.
     if (startsInComment || (opens > 0 && line.trim().startsWith('<!--'))) return;
 
+    // A quoted book line that cites its page is EVIDENCE, not our narration
+    // (rules: "Evidence quoted in the body … stays exactly as it is"). The
+    // quote "the matriarch of the Telfer clan" from p.277 is the book's word,
+    // not the archive's. Only a line that carries a page citation is exempt;
+    // our own summary sentence has none and is still caught.
+    const QUOTE_CITED = /\*?\(?(?:From the Borders to the Bush|A Telfer Family Tree|A Brief Account)[^*)]*p\.\s*\d/;
+    const quoteLine = QUOTE_CITED.test(line);
+
     // An embed/attachment line — `![[Family History/People/Photos/x.jpg|350]]` — is
     // the correct way to attach a photo and is stripped before publishing. Only
     // the vault-path patterns care, so blank those spans rather than skip the line
     // (a line can carry both an embed and prose).
     const scannable = line.replace(/!?\[\[[^\]]*\]\]/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '');
 
+    if (quoteLine) return;
     for (const [re, label] of PATTERNS) {
       if (!re.test(scannable)) continue;
       const where = inFrontmatter ? 'frontmatter' : 'body';
