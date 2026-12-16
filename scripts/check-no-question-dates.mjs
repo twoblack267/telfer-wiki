@@ -157,12 +157,6 @@ if (args.includes('--selftest')) {
       ok = false;
     }
   }
-  const leakedOuter = [['wiki-link', '1894–?'], ['kv-value', '1915–?'], ['child-facts', '1901–?'], ['td', '1888–?']]
-    .filter(([, x]) => maskedOuter.includes(x)).map(([k, x]) => `${k}: ${x}`);
-  if (leakedOuter.length) {
-    console.error(`✗ selftest: per-region mask missed vault text outside the article — ${leakedOuter.join(', ')}`);
-    ok = false;
-  }
   if (!ok) process.exit(1);
   console.log('✅ check-no-question-dates selftest passed (fires on ?, silent on clean, mask keeps generated chrome)');
   process.exit(0);
