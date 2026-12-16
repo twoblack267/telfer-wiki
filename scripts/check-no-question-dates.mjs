@@ -28,68 +28,18 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const DIST = 'dist';
-const args = process.argv.slice(2);
-if (args.includes('--selftest')) {
-  // Positive + negative test: the detector MUST fire on a "?" date and MUST
-  // stay silent on a clean line and on exempt vault text.
-  const SHAPES = [
-    /\(\s*\??\s*[–-]\s*\?\s*\)/,
-    /\d{3,4}\s*[–-]\s*\?/,
-    /\?\s*[–-]\s*\d{3,4}/,
-    /\(\s*Dates unknown\s*\)/,
-  ];
-  const BAD = /[–-]\s*\?|\?\s*[–-]/;
-  const hits = (s) => BAD.test(s);
-  const expect = [
-    ['Thomas Harkness (1866–?)', true],
-    ['<span class="text-xs">(1874–?)</span>', true],
-    ['1901–? ', true],
-    ['(b. 1866)', false],
-    ['(Dates unknown)', false],
-    ['William Telfer (1802–1850)', false],
-  ];
-  let ok = true;
-  for (const [sample, want] of expect) {
-    const got = hits(sample);
-    if (got !== want) { console.error(`✗ selftest: ${JSON.stringify(sample)} → ${got}, expected ${want}`); ok = false; }
-  }
-  // prove no positive sample is silently dropped
-  if (!expect.some(([, w]) => w)) { console.error('✗ selftest: no positive case'); ok = false; }
-  if (!ok) process.exit(1);
-  console.log('✅ check-no-question-dates selftest passed (fires on ?, silent on clean)');
-  process.exit(0);
-}
-
-function walk(dir, out = []) {
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    const st = statSync(p);
-    if (st.isDirectory()) walk(p, out);
-    else if (p.endsWith('.html')) out.push(p);
-  }
-  return out;
-}
-
-const QUESTION_DATE = /[–-]\s*\?|\?\s*[–-]/g;
-
-// Regions the site GENERATES (never vault body text): chips, JSON-LD names.
-// We test the whole page but skip hits that sit inside a wikilink anchor whose
-// text came straight from a vault note (anchor text with a year span).
+const BAD = /[–-]\s*\?|\?\s*[–-]/;
+const BAD_G = /[–-]\s*\?|\?\s*[–-]/g;
+const hits = (s) => BAD_G.test(s) && (BAD_G.lastIndex = 0, true) || (BAD_G.lastIndex = 0, false);
+// Wikilink anchors carry vault anchor text verbatim (e.g. "[[William Telfer
+// (1811–?)]]"). Declared up here because the mask (below) and the selftest
+// both need it — a const declared further down would be a TDZ ReferenceError.
 const WIKILINK_ANCHOR = /<a[^>]*class="wiki-link"[^>]*>([^<]*)<\/a>/g;
 
-const files = walk(DIST);
-const violations = [];
-for (const f of files) {
-  const html = readFileSync(f, 'utf8');
-  // Build the exempt mask: every wikilink anchor's text (vault source text)
-  // and markdown table cells inside the body article. We replace those spans
-  // with spaces so we can still detect any '?' date in generated chrome.
-  // EXEMPT: the whole vault-markdown body article. Everything inside the
-  // wiki-content div is the vault's own note text (headings, relationship
-  // tables, child rosters, wikilink anchors) — the vault is the vault of truth
-  // and "never strip the vault to satisfy the site". We do not edit 90 notes to
-  // make a build look tidier. We DO still police the site's own generated
-  // chrome: chips, JSON-LD names, family-sheet/descendants/tree templates.
+// The exempt mask, extracted so the selftest can prove it does not swallow
+// generated chrome. A mask that hides everything would report a silent zero
+// forever — the selftest must prove that "masked" still leaks a real hit.
+function maskVaultText(html) {
   let masked = html;
   // Depth-aware mask of the vault body article (the div is large and nests
   // many <div>s, so a lazy regex would stop at the first inner close).
@@ -109,26 +59,101 @@ for (const f of files) {
         if (depth === 0) { i = m.index + m[0].length; break; }
       }
       if (i <= after) break;
-      const inner = masked.slice(after, i).replace(/[–-]\s*\?|\?\s*[–-]/g, '  ');
+      const inner = masked.slice(after, i).replace(BAD_G, '  ');
       masked = masked.slice(0, after) + inner + masked.slice(i);
       from = after + inner.length;
     }
   }
   // Wikilink anchors anywhere else carry vault text too.
-  masked = masked.replace(WIKILINK_ANCHOR, (m, text) => (QUESTION_DATE.test(text) ? m.replace(text, ' '.repeat(text.length)) : m));
-  QUESTION_DATE.lastIndex = 0;
+  masked = masked.replace(WIKILINK_ANCHOR, (m, text) => {
+    if (!BAD_G.test(text)) { BAD_G.lastIndex = 0; return m; }
+    BAD_G.lastIndex = 0;
+    return m.replace(text, ' '.repeat(text.length));
+  });
   // Relationship rows and child rosters render VAULT table cells verbatim
   // ("| Son | Robert Frank Dillon (1915–?) |" → <dd class="kv-value">…</dd>).
-  // That text is the vault's own — exempt, same as the body article.
   masked = masked.replace(/(<(?:dd|dt)[^>]*class="kv-(?:value|label)"[^>]*>)([\s\S]*?)(<\/(?:dd|dt)>)/g,
-    (m, a, inner, b) => a + inner.replace(QUESTION_DATE, '  ') + b);
-  QUESTION_DATE.lastIndex = 0;
+    (m, a, inner, b) => a + inner.replace(BAD_G, '  ') + b);
   masked = masked.replace(/(<div class="child-facts"[^>]*>)([\s\S]*?)(<\/div>)/g,
-    (m, a, inner, b) => a + inner.replace(QUESTION_DATE, '  ') + b);
-  QUESTION_DATE.lastIndex = 0;
+    (m, a, inner, b) => a + inner.replace(BAD_G, '  ') + b);
   // Markdown table cells in body prose ("| ... 1894–? ... |").
-  masked = masked.replace(/(<td[^>]*>)(.*?)(<\/td>)/gs, (m, a, inner, b) => a + inner.replace(QUESTION_DATE, ' '.repeat(12)) + b);
-  QUESTION_DATE.lastIndex = 0;
+  masked = masked.replace(/(<td[^>]*>)(.*?)(<\/td>)/gs, (m, a, inner, b) => a + inner.replace(BAD_G, ' '.repeat(12)) + b);
+  return masked;
+}
+
+const args = process.argv.slice(2);
+if (args.includes('--selftest')) {
+  // Positive + negative test: the detector MUST fire on a "?" date and MUST
+  // stay silent on a clean line and on exempt vault text.
+  const expect = [
+    ['Thomas Harkness (1866–?)', true],
+    ['<span class="text-xs">(1874–?)</span>', true],
+    ['1901–? ', true],
+    ['(b. 1866)', false],
+    ['(Dates unknown)', false],
+    ['William Telfer (1802–1850)', false],
+  ];
+  let ok = true;
+  for (const [sample, want] of expect) {
+    const got = hits(sample);
+    if (got !== want) { console.error(`✓/✗ selftest: ${JSON.stringify(sample)} → ${got}, expected ${want}`); ok = false; }
+  }
+  // prove no positive sample is silently dropped
+  if (!expect.some(([, w]) => w)) { console.error('✗ selftest: no positive case'); ok = false; }
+
+  // THE MASK FIXTURE (Steve's note): the detector firing is not the same as
+  // the mask failing to hide generated chrome. Prove, on a synthetic page,
+  // that vault note text is swallowed while a generated chip still hits.
+  const FIXTURE = [
+    '<html><body>',
+    '<div class="prose prose-sm max-w-none wiki-content"><div><p>',
+    'William Telfer (1811–?) was <a class="wiki-link" href="/people/x/">Ann (1894–?)</a>.',
+    '</p><table><tr><td>Annabel Doris Stribling 1894–? (m. John)</td></tr></table>',
+    '<div class="child-facts"><span>Child (1901–?)</span></div>',
+    '<dl><dt class="kv-label">Son</dt><dd class="kv-value">Bob (1915–?)</dd></dl>',
+    '</div></div>',
+    '<span class="text-xs">(1874–?)</span>',
+    '</body></html>',
+  ].join('\n');
+  const masked = maskVaultText(FIXTURE);
+  // The mask must leave the GENERATED chrome alone — if nothing survives the
+  // mask, the mask is over-broad and a silent zero means nothing.
+  const chromeSurvived = masked.includes('(1874–?)');
+  if (!chromeSurvived) {
+    console.error(`✗ selftest: the mask swallowed generated chrome — the fixture chip "(1874–?)" is gone`);
+    ok = false;
+  }
+  // and the vault half must actually be gone
+  const leaked = ['1811–?', '1894–?', '1901–?', '1915–?'].filter(s => masked.includes(s));
+  if (leaked.length) {
+    console.error(`✗ selftest: vault text survived the mask: ${leaked.join(', ')}`);
+    ok = false;
+  }
+  if (!ok) process.exit(1);
+  console.log('✅ check-no-question-dates selftest passed (fires on ?, silent on clean, mask keeps generated chrome)');
+  process.exit(0);
+}
+
+function walk(dir, out = []) {
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    const st = statSync(p);
+    if (st.isDirectory()) walk(p, out);
+    else if (p.endsWith('.html')) out.push(p);
+  }
+  return out;
+}
+
+const QUESTION_DATE = /[–-]\s*\?|\?\s*[–-]/g;
+
+const files = walk(DIST);
+const violations = [];
+for (const f of files) {
+  const html = readFileSync(f, 'utf8');
+  // Build the exempt mask: vault body article, wikilink anchors, kv rows and
+  // markdown table cells — all the vault's own note text. Generated chrome
+  // (chips, JSON-LD names, tree/family templates) is NOT masked.
+  const masked = maskVaultText(html);
 
   const hits = [...masked.matchAll(QUESTION_DATE)];
   if (hits.length) {
