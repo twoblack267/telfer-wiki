@@ -129,11 +129,12 @@ if (args.includes('--selftest')) {
     console.error(`✗ selftest: vault text survived the mask: ${leaked.join(', ')}`);
     ok = false;
   }
-  // SECOND FIXTURE — same regions, but OUTSIDE the wiki-content article, which
-  // is where they actually render when vault text escapes the body (kv rows,
-  // child rosters, markdown table cells). Without this, every fragment sits
-  // inside the article div and the depth-aware body mask hides them all, so a
+  // SECOND FIXTURE — the four per-region masks (wiki-link anchor, kv-value
+  // row, child-facts div, markdown <td>) are proved HERE, with each fragment
+  // OUTSIDE the wiki-content article. In FIXTURE above every fragment sits
+  // inside the article div, so the depth-aware body mask hides them all and a
   // broken per-region mask still passes (proven: deleting the <td> mask passes).
+  // The wiki-content body mask itself is proved by FIXTURE's 1811–? fragment.
   const FIXTURE_OUTER = [
     '<html><body>',
     '<a class="wiki-link" href="/people/y/">Ann (1894–?)</a>',
@@ -147,6 +148,14 @@ if (args.includes('--selftest')) {
   if (!maskedOuter.includes('(1874–?)')) {
     console.error('✗ selftest: the mask swallowed generated chrome on the outer fixture');
     ok = false;
+  }
+  // The outer fixture carries these four regions; each must be gone. (The
+  // wiki-content body mask is not among them — it is the inner fixture's job.)
+  for (const [label, frag] of [['wiki-link', '1894–?'], ['kv-value', '1915–?'], ['child-facts', '1901–?'], ['td', '1888–?']]) {
+    if (maskedOuter.includes(frag)) {
+      console.error(`✗ selftest: per-region mask missed vault text outside the article — ${label}: ${frag}`);
+      ok = false;
+    }
   }
   const leakedOuter = [['wiki-link', '1894–?'], ['kv-value', '1915–?'], ['child-facts', '1901–?'], ['td', '1888–?']]
     .filter(([, x]) => maskedOuter.includes(x)).map(([k, x]) => `${k}: ${x}`);
