@@ -624,20 +624,21 @@ export function captionFor(alt, linkify, ownerName = "") {
 // reconciliation exactly. birth_year_display / death_year_display are always
 // populated (hold "~" circa, "living", "?" honestly) → lossless, never drops "~".
 function derivedLifespan(p) {
-  // LIVING = NO DEATH STATUS (Mark's ruling 30 Oct 2026). A blank death display is
-  // not a missing value to be filled with "?" — it is the deliberate absence of a
-  // claim. Show the birth year alone, or nothing at all when even that is unrecorded.
+  // A missing year is a GAP — never "?" (reads as "died, eventually"), never
+  // "living" (asserts life today). Mark's ruling 30 Oct 2026. Both years → range;
+  // one → "b. YYYY" / "d. YYYY"; neither → "Dates unknown" — the gap NAMED, not
+  // hidden: a deceased relative with no recorded year must not read as a bare
+  // name (that is the 2026-08-24 defect the relationship-link guard exists for),
+  // and must not print a "?" date either. A living person with no year draws no
+  // chip at all: we assert nothing about someone living.
   // This must agree with dLifespan() in pages/people/[slug].astro, because the
   // relationship-links guard asserts the row's chip equals the page's lifespan.
-  if (p.is_living === true && p.death_year == null) {
-    const b = p.birth_year_display ?? "?";
-    return b === "?" ? "" : b;
-  }
-  if (!p.birth_year_display && !p.death_year_display) return p.lifespan || "";
-  const b = p.birth_year_display ?? "?";
-  const d = p.death_year_display ?? "?";
-  if (b === "?" && d === "?") return "Dates unknown";
-  return `${b} – ${d}`;
+  const b = String(p.birth_year_display ?? "").trim();
+  const d = String(p.death_year_display ?? "").trim();
+  if (b && d) return `${b} – ${d}`;
+  if (b) return `b. ${b}`;
+  if (d) return `d. ${d}`;
+  return p.is_living === true ? "" : "Dates unknown";
 }
 
 /**

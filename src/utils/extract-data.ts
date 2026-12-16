@@ -243,12 +243,22 @@ function buildPeople(): PersonData[] {
       const isLiving = frontmatter.death_year ? false : frontmatter.birth_year ? (currentYear - frontmatter.birth_year < 120) : true;
       const isDeceased = Boolean(frontmatter.death_year);
 
-      // Build display values
-      // A missing death year prints as "?" — never "living". "1840 – living" is the
-      // same unfounded claim as the front-page counter, just in a smaller font.
-      const birthDisplay = frontmatter.birth_year ? `${frontmatter.birth_year}` : "?";
-      const deathDisplay = frontmatter.death_year ? `${frontmatter.death_year}` : "?";
-      const lifespan = `${birthDisplay} – ${deathDisplay}`;
+  // Build display values
+  // A missing year is a GAP. Never print "?" and never "living": "1840 – living"
+  // is an unfounded claim, and "1840 – ?" reads as "died, eventually".
+  // A gap is NAMED as a gap only where a reader would expect a date; here the
+  // field is left empty and the templates print one honest year.
+  const birthDisp = frontmatter.birth_year ? `${frontmatter.birth_year}` : "";
+  const deathDisp = frontmatter.death_year ? `${frontmatter.death_year}` : "";
+  const birthDisplay = birthDisp || "?";
+  const deathDisplay = deathDisp || "?";
+  // Lifespan is displayed nowhere as a pair containing '?'. Both known → range;
+  // one known → that single year ("b. 1840" / "d. 1901"); neither → empty.
+  const lifespan =
+    birthDisp && deathDisp ? `${birthDisp} – ${deathDisp}`
+    : birthDisp ? `b. ${birthDisp}`
+    : deathDisp ? `d. ${deathDisp}`
+    : "";
 
       // Build display name
       const middleInitial = frontmatter.middle_name ? ` ${frontmatter.middle_name}` : "";

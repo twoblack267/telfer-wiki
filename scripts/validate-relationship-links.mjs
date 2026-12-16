@@ -277,20 +277,24 @@ function checkPage(file) {
         // still carries lifespan "1970 – ?" for compatibility, so assert against the
         // chip the row actually draws, or every living relative fails a guard that is
         // testing the label rather than the link. Link correctness is untouched.
-        const livingChip = relPerson?.is_living === true && relPerson?.death_year == null;
-        const expectedChip = livingChip
-          ? (relPerson?.birth_year_display && relPerson.birth_year_display !== "?" ? String(relPerson.birth_year_display) : null)
-          : (relPerson?.lifespan || null);
-        // A LIVING person with no recorded birth year draws NO chip at all — the row
-        // is the linked name and nothing else. That is the honest render (we hold no
-        // dates, so we print none); it is not a "bare name" defect, which is why the
-        // old guard fired on 84 of them. Only a DECEASED person with no dates is a gap.
-        const hasDates = livingChip ? true : !!(relPerson?.lifespan || relPerson?.birth_year);
-        // "? – ?" is the renderer's "Dates unknown" state. Assert the words it draws.
-        const CHIP_UNKNOWN = "Dates unknown";
-        const chipText = expectedChip === "? – ?" ? CHIP_UNKNOWN : expectedChip;
+        // The row chip is derived from the display fields: both years → "B – D",
+        // one year → "b. YYYY" / "d. YYYY", neither → no chip at all. That is the
+        // single rule in src/utils/format-body.mjs (derivedLifespan) and in
+        // pages/people/[slug].astro (dLifespan) — the guard asserts they agree.
+        const chipB = String(relPerson?.birth_year_display ?? "").trim();
+        const chipD = String(relPerson?.death_year_display ?? "").trim();
+        const expectedChip = chipB && chipD ? `${chipB} – ${chipD}`
+          : chipB ? `b. ${chipB}`
+          : chipD ? `d. ${chipD}`
+          : relPerson?.is_living === true ? null
+          // A DECEASED person with no recorded year must still name the gap:
+          // the row says "Dates unknown" (never a bare name, never a "?" date).
+          : "Dates unknown";
+        // No chip is drawn only for a LIVING person with no year at all — we
+        // assert nothing about someone living.
+        const hasDates = !!expectedChip;
         // The lifespan renders as: </a> <span class="...">(LIFESPAN)</span>
-        const ls = chipText;
+        const ls = expectedChip;
         const withDates = ls
           ? new RegExp(
               `</a>\\s*<span[^>]*>\\(${escapeRegExp(ls)}\\)</span>`
@@ -303,14 +307,6 @@ function checkPage(file) {
             field: SECTION_LABEL[field],
             relationship: name && name !== relSlug ? `${relSlug} → ${name}` : relSlug,
             reason: `linked but lifespan "${ls}" NOT rendered on row`,
-          });
-        } else if (!hasDates) {
-          failures.push({
-            file: file.replace(DIST, ""),
-            page: slug,
-            field: SECTION_LABEL[field],
-            relationship: name && name !== relSlug ? `${relSlug} → ${name}` : relSlug,
-            reason: "linked person has NO lifespan/birth date in data — renders as bare name",
           });
         }
         continue; // linked ✓ (subject to lifespan guard above)

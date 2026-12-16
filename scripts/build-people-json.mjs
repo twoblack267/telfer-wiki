@@ -298,11 +298,11 @@ function createStubPerson(name, slug, sourceSlug, relationshipType) {
     last_name: cleanName.split(' ').pop() || '',
     birth_year: birthYear,
     death_year: deathYear,
-    birth_year_display: birthYear ? String(birthYear) : '?',
+    birth_year_display: birthYear ? String(birthYear) : '',
     // Living = no death status at all (Mark's ruling 30 Oct 2026): blank, not "living"
     // and not "?". "living" asserts life today; "?" suggests a missing death.
-    death_year_display: deathYear ? String(deathYear) : (isLiving ? '' : '?'),
-    display_name: `${cleanName} (${birthYear ? String(birthYear) : '?'}–${deathYear ? String(deathYear) : (isLiving ? 'living' : '?')})`,
+    death_year_display: deathYear ? String(deathYear) : '',
+    display_name: `${cleanName}${birthYear && deathYear ? ` (${birthYear}–${deathYear})` : birthYear ? ` (b. ${birthYear})` : ''}`,
     title: `${cleanName} — Family & Biography`,
     tags: ['bio', 'family', 'person', 'stub', 'needs-research'],
     relationships: [{ type: relationshipType, names: [name] }],
@@ -310,7 +310,7 @@ function createStubPerson(name, slug, sourceSlug, relationshipType) {
     body_markdown: null,
     body_stripped: null,
     is_living: isLiving,
-    lifespan: `${birthYear ? String(birthYear) : '?'} – ${deathYear ? String(deathYear) : (isLiving ? 'living' : '?')}`,
+    lifespan: `${birthYear && deathYear ? `${birthYear} – ${deathYear}` : birthYear ? `b. ${birthYear}` : ''}`,
     generation: null,
     branch: inferBranch(slug, cleanName.split(' ').pop() || '', []),
     confidence: 'low',
@@ -529,8 +529,21 @@ async function build() {
     // Determine living status - use estimated birth if available
     const effectiveBirthYear = birthYear || estimatedBirth;
     const isLiving = !deathYear && effectiveBirthYear && effectiveBirthYear >= 1940;
-    const birthDisplay = effectiveBirthYear ? String(effectiveBirthYear) : '?';
-    const deathDisplay = deathYear ? String(deathYear) : (deathYear === 0 ? '?' : (isLiving ? 'living' : '?'));
+    // A missing year is a GAP — named, never printed as "?" and never "living".
+    // "1812–?" reads as "died, eventually"; "living" asserts life today (Mark's
+    // ruling 30 Oct 2026). One known year prints alone as "b. YYYY" / "d. YYYY".
+    const birthDisplay = effectiveBirthYear ? String(effectiveBirthYear) : '';
+    const deathDisplay = deathYear ? String(deathYear) : '';
+    const lifespanStr =
+      birthDisplay && deathDisplay ? `${birthDisplay} – ${deathDisplay}`
+      : birthDisplay ? `b. ${birthDisplay}`
+      : deathDisplay ? `d. ${deathDisplay}`
+      : '';
+    const nameYears =
+      birthDisplay && deathDisplay ? ` (${birthDisplay}–${deathDisplay})`
+      : birthDisplay ? ` (b. ${birthDisplay})`
+      : deathDisplay ? ` (d. ${deathDisplay})`
+      : '';
 
     // Build person object
     const person = {
@@ -543,8 +556,7 @@ async function build() {
       death_year: deathYear,
       birth_year_display: birthDisplay,
       death_year_display: deathDisplay,
-      display_name: deathDisplay === '' ? `${fullName} (${birthDisplay})`
-        : `${fullName} (${birthDisplay}–${deathDisplay})`,
+      display_name: `${fullName}${nameYears}`,
       title: fm.title || `${fullName} — Family & Biography`,
       tags: fm.tags || ['bio', 'family', 'person'],
       relationships,
@@ -552,7 +564,7 @@ async function build() {
       body_markdown: isLiving ? null : content,
       body_stripped: isLiving ? null : content.replace(/^---[\s\S]*?---/, '').trim(),
       is_living: isLiving,
-      lifespan: deathDisplay === '' ? birthDisplay : `${birthDisplay} – ${deathDisplay}`,
+      lifespan: lifespanStr,
       generation: null, // computed later
       branch: finalBranch,
       confidence,

@@ -467,7 +467,16 @@ function resolveRelationship(entry, field) {
     // `field` must be threaded from the caller: resolveRelationship() receives
     // only the entry string, so resolveRelationshipArray() passes the field name.
     const raw = String(entry);
-    const plain = /\d{3,4}/.test(raw) ? raw.trim() : stripDates(raw).trim();
+    // Keep the vault's years (evidence, per the note above) but NEVER a "?" —
+    // "(1866–?)" reads as "died, eventually". Rewrite the unknown half to a
+    // one-year form: "(1866–?)" → "(b. 1866)". A gap is named, not printed as "?".
+    const cleanedRaw = raw
+      .replace(/\(\s*(\d{3,4})\s*[–-]\s*\?\s*\)/g, "(b. $1)")
+      .replace(/\(\s*\?\s*[–-]\s*(\d{3,4})\s*\)/g, "(d. $1)")
+      .replace(/\(\s*\?\s*[–-]\s*\?\s*\)/g, "(Dates unknown)")
+      .replace(/\s*[–-]\s*\?/g, "")
+      .replace(/\?\s*[–-]\s*/g, "");
+    const plain = /\d{3,4}/.test(raw) ? cleanedRaw.trim() : stripDates(raw).trim();
     // AN UNBOUND SPOUSE IS NOT AN UNBOUND CHILD (fixed 2026-11-04): a spouse with
     // no profile still renders by name in the SPOUSE card; say why there is no link.
     const asSpouse = field === "spouses" && Boolean(plain) && !/no[- ]profile/i.test(plain);
@@ -1087,10 +1096,20 @@ for (const person of people) {
   //        lifespan  = born_auth + " – " + dead_auth      (never drops "~")
   // Blank death display (a LIVING person) shows the birth year alone — no dangling
   // dash, no "?". Mark's ruling 30 Oct 2026: no death status on a living person.
+  // Blank death display means "no death date recorded" — it is NOT proof of life
+  // (Mark's ruling 30 Oct 2026 noted, but a missing year is a GAP: "1740 – ?" reads
+  // as "died, eventually", "1740 – living" asserts life today, and "1740 – " is a
+  // dangling dash). Name the gap instead: both years → range; one → "b. YYYY" /
+  // "d. YYYY"; neither → "Dates unknown" for a DECEASED person (the gap is named
+  // on the row and the page), '' for a LIVING person (we assert nothing).
+  const _b = String(publicPerson.birth_year_display ?? '').trim();
+  const _d = String(publicPerson.death_year_display ?? '').trim();
   publicPerson.lifespan =
-    publicPerson.death_year_display === ''
-      ? String(publicPerson.birth_year_display ?? '')
-      : `${publicPerson.birth_year_display} – ${publicPerson.death_year_display}`;
+    _b && _d ? `${_b} – ${_d}`
+    : _b ? `b. ${_b}`
+    : _d ? `d. ${_d}`
+    : publicPerson.is_living === true ? ''
+    : 'Dates unknown';
   publicPeople.push(publicPerson);
 }
 
@@ -1116,7 +1135,7 @@ for (const person of people) {
     const bare = stripDates(p.display_name || '');
     if (!bare) continue;
     if ((counts.get(bare.toLowerCase()) || 0) < 2) continue;
-    const dated = `${bare} (${p.lifespan || '? – ?'})`;
+    const dated = p.lifespan ? `${bare} (${p.lifespan})` : bare;
     if (p.display_name !== dated) {
       p.display_name = dated;
       disambiguated++;

@@ -194,9 +194,20 @@ const selectedSlug = undefined; // Will be set via client-side JS from hash
         return date.split("-")[0] || "?";
       };
       const formatLifespan = (p: any) => {
-        const birth = formatDate(p.birth_date) !== "?" ? formatDate(p.birth_date) : (p.birth_year_display || "?");
-        const death = p.is_living ? "living" : (formatDate(p.death_date) !== "?" ? formatDate(p.death_date) : (p.death_year_display || "?"));
-        return `${birth}–${death}`;
+        // Missing years are a GAP: never "?" (reads as "died, eventually"),
+        // never "living" (asserts life today). Rule: years only, else nothing.
+        const yearOf = (date: string | undefined, display: string | undefined) => {
+          const fromDate = date ? date.split("-")[0] : "";
+          if (fromDate && fromDate !== "?") return fromDate;
+          const dd = display ? String(display).trim() : "";
+          return dd && dd !== "?" ? dd : "";
+        };
+        const b = yearOf(p.birth_date, p.birth_year_display);
+        const d = yearOf(p.death_date, p.death_year_display);
+        if (b && d) return `${b} – ${d}`;
+        if (b) return `b. ${b}`;
+        if (d) return `d. ${d}`;
+        return "Dates unknown";
       };
 
       return `
@@ -204,7 +215,6 @@ const selectedSlug = undefined; // Will be set via client-side JS from hash
           <header class="mb-4 pb-4 border-b border-[var(--color-border)]">
             <h2 class="font-serif text-2xl sm:text-3xl text-[var(--color-heading)]">${person.display_name}</h2>
             <p class="text-[var(--color-muted)] mt-0.5">${formatLifespan(person)}</p>
-            ${person.is_living ? '<span class="inline-block mt-1 px-3 py-0.5 text-xs font-medium bg-[var(--color-success)] text-white rounded-full">Living</span>' : ''}
           </header>
           <div class="grid gap-4 sm:grid-cols-2">
             <section class="space-y-3"><h3 class="font-medium text-[var(--color-heading)] border-b border-[var(--color-border)] pb-1">Vitals</h3>

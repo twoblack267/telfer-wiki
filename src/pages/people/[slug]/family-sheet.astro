@@ -55,13 +55,24 @@ const children = relRows(person.children);
 // Get siblings
 const siblings = relRows(person.siblings);
 
+// A missing year is a GAP — it is named, never printed as a '?' date.
+// "1740–?" reads as "died, eventually"; the profile page already says
+// "b. 1740", so the sheet prints one honest year. Both missing → no span at all
+// (the page says "dates not recorded" where it matters). Rules: no gap printed.
+const hasYear = (v) => v != null && String(v).trim() !== '' && String(v).trim() !== '?';
 function formatDateRange(p) {
-  if (!p) return '?';
+  if (!p) return '';
   // Withdrawn relative (privacy strip): no page, no published dates.
   if (p.withdrawn) return '';
-  const b = p.birth_year || p.birth_display || '?';
-  // A missing death year prints '?' — never 'living' (rules L306-L308).
-  const d = p.death_year || p.death_display || '?';
+  const bRaw = p.birth_year ?? p.birth_display;
+  const dRaw = p.death_year ?? p.death_display;
+  const b = hasYear(bRaw) ? String(bRaw).trim() : '';
+  const d = hasYear(dRaw) ? String(dRaw).trim() : '';
+  // A living person has no death year — a state we do not publish, never '?'
+  // and never 'living' (rules L306-L308).
+  if (!b && !d) return '';
+  if (b && !d) return `b. ${b}`;
+  if (!b && d) return `d. ${d}`;
   return `${b}–${d}`;
 }
 
@@ -118,7 +129,11 @@ const sheetDateRange = (() => {
   if (years.length >= 2) {
     pairs.push(`${years[0]}\u2013${years[1]}`, `${years[0]} \u2013 ${years[1]}`, `${years[0]} - ${years[1]}`);
   }
-  pairs.push(`(${years[0]})`, `(${range})`);
+  // The old list also pushed `(${range})` and `(${years[0]})`, which is how a
+  // range printing "b. 1761" matched a name that already carried the year.
+  // Compare the numeric forms in the name only: "(1761)", "(1761–1845)".
+  pairs.push(`(${years[0]})`);
+  if (years.length >= 2) pairs.push(`(${years[0]}\u2013${years[1]})`, `(${years[0]} \u2013 ${years[1]})`);
   const namePrintsYears = pairs.some((p) => p && name.includes(p));
   return namePrintsYears ? '' : range;
 })();

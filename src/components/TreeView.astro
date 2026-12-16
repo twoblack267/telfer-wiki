@@ -259,12 +259,24 @@ function renderSurnameTree(person: PersonData, depth = 0, seen = new Set<string>
   const childrenToShowOnly = allChildren.filter(c => !shouldRecurseSurname(c));
 
   const indent = "  ".repeat(depth);
-  const lifespan = `${person.birth_year || "?"}–${person.death_year ?? "?"}`;
+  // A missing year is a GAP, never a printed "?". "1740–?" reads as "died,
+  // eventually". Rules: no gap printed — print one honest year or nothing.
+  const hasY = (v: any) => v != null && String(v).trim() !== "" && String(v).trim() !== "?";
+  const spanOf = (b: any, d: any, isLiving?: boolean) => {
+    const B = hasY(b) ? String(b).trim() : "";
+    const D = hasY(d) ? String(d).trim() : "";
+    if (!B && !D) return isLiving ? "" : "Dates unknown";
+    if (B && !D) return `b. ${B}`;
+    if (!B && D) return `d. ${D}`;
+    return `${B}\u2013${D}`;
+  };
+  const lifespan = spanOf(person.birth_year, person.death_year, person.is_living === true);
   // No status badge for an unrecorded death. "living" here was an assertion the
   // archive cannot support; a missing death year is UNKNOWN. See rules L306-L308.
   const livingBadge = "";
+  const spouseLifespan = spouse ? spanOf(spouse.birth_year, spouse.death_year, spouse.is_living === true) : "";
   const spouseName = spouse
-    ? ` + ${spouse.display_name} (${spouse.birth_year || "?"}–${spouse.death_year ?? "?"})`
+    ? ` + ${spouse.display_name}${spouseLifespan ? ` (${spouseLifespan})` : ""}`
     : "";
   // The printed line already carries the surname (it is "First Last"); repeating it in brackets
   // told the reader nothing and read like a data artefact (fixed 2026-12-04).
@@ -279,7 +291,7 @@ ${indent}<details class="tree-node${selectedClass}" ${depth === 0 ? "open" : ""}
 ${indent}  <summary class="cursor-pointer select-none flex items-center gap-2 px-2 py-1 rounded ${selectedClass}" tabindex="0" ${personIdAttr}>
 ${indent}    <span class="font-mono text-[var(--color-heading)] shrink-0">${"│  ".repeat(depth)}├─</span>
 ${indent}    <strong class="truncate">${person.display_name}</strong>
-${indent}    <span class="text-xs text-[var(--color-muted)] shrink-0">(${lifespan})</span>${livingBadge}${spouseName}${surnameLabel}
+${indent}    ${lifespan ? `<span class="text-xs text-[var(--color-muted)] shrink-0">(${lifespan})</span>` : ""}${livingBadge}${spouseName}${surnameLabel}
 ${indent}  </summary>
 ${indent}  <div class="ml-6 mt-1 border-l border-[var(--color-border)] pl-3">`;
 
@@ -289,10 +301,10 @@ ${indent}  <div class="ml-6 mt-1 border-l border-[var(--color-border)] pl-3">`;
 
   for (const child of childrenToShowOnly) {
     const childSpouse = getSpouse(child);
-    const childLifespan = `${child.birth_year || "?"}–${child.death_year ?? "?"}`;
+    const childLifespan = spanOf(child.birth_year, child.death_year, child.is_living === true);
     const childLivingBadge = "";
     const childSpouseName = childSpouse
-      ? ` + ${childSpouse.display_name} (${childSpouse.birth_year || "?"}–${childSpouse.death_year ?? "?"})`
+      ? ` + ${childSpouse.display_name}${spanOf(childSpouse.birth_year, childSpouse.death_year, childSpouse.is_living === true) ? ` (${spanOf(childSpouse.birth_year, childSpouse.death_year, childSpouse.is_living === true)})` : ""}`
       : "";
     // child.display_name already ends in the surname — no bracket repeat.
     const childSurnameLabel = "";
@@ -304,14 +316,14 @@ ${indent}    <details class="tree-leaf${childIsSelected ? " selected" : ""}" ope
 ${indent}      <summary class="cursor-pointer select-none flex items-center gap-2 px-2 py-1 rounded" tabindex="0" ${childIdAttr}>
 ${indent}        <span class="font-mono text-[var(--color-heading)] shrink-0">${"│  ".repeat(depth + 1)}├─</span>
 ${indent}        <strong class="truncate">${child.display_name}</strong>
-${indent}        <span class="text-xs text-[var(--color-muted)] shrink-0">(${childLifespan})</span>${childLivingBadge}${childSpouseName}${childSurnameLabel}
+${indent}        ${childLifespan ? `<span class="text-xs text-[var(--color-muted)] shrink-0">(${childLifespan})</span>` : ""}${childLivingBadge}${childSpouseName}${childSurnameLabel}
 ${indent}      </summary>
 ${indent}      <div class="ml-6 mt-1 border-l border-[var(--color-border)] pl-3">`;
 
     // If this is a married daughter (placeholder with grandchildren), show her children as final leaf level
     if (isMarriedDaughter(child) && child.children) {
       for (const grandchild of child.children) {
-        const gcLifespan = `${grandchild.birth_year || "?"}–${grandchild.death_year ?? "?"}`;
+        const gcLifespan = spanOf(grandchild.birth_year, grandchild.death_year, grandchild.is_living === true);
         const gcLivingBadge = "";
         const gcSurnameLabel = "";
         const gcIdAttr = `data-person-id="${grandchild.id}" data-person-slug="${grandchild.slug}" data-person-name="${grandchild.display_name.replace(/"/g, "&quot;")}"`;
@@ -320,7 +332,7 @@ ${indent}      <div class="ml-6 mt-1 border-l border-[var(--color-border)] pl-3"
 ${indent}        <div class="tree-leaf" style="margin-top: 0.25rem;">
 ${indent}          <span class="font-mono text-[var(--color-heading)] shrink-0">${"│  ".repeat(depth + 2)}├─</span>
 ${indent}          <strong class="truncate">${grandchild.display_name}</strong>
-${indent}          <span class="text-xs text-[var(--color-muted)] shrink-0">(${gcLifespan})</span>${gcLivingBadge}${gcSurnameLabel}
+${indent}          ${gcLifespan ? `<span class="text-xs text-[var(--color-muted)] shrink-0">(${gcLifespan})</span>` : ""}${gcLivingBadge}${gcSurnameLabel}
 ${indent}          <span class="text-xs text-[var(--color-muted)] ml-8">→ line ends</span>
 ${indent}        </div>`;
       }
