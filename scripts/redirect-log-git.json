@@ -842,6 +842,12 @@
     "display_name": "John Murray"
   },
   {
+    "from": "john-telfer-1882",
+    "to": "roland-telfer",
+    "matched_by": "declared-rename",
+    "display_name": "John Roland Telfer (1882–1975)"
+  },
+  {
     "from": "john-telfer-of-castleton",
     "to": "john-telfer-of-castleton-1731",
     "matched_by": "removed-declared",

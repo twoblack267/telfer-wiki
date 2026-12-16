@@ -906,11 +906,6 @@
       "generation": 7
     },
     {
-      "slug": "john-telfer-1882",
-      "id": "John Roland Telfer (1882)",
-      "generation": 5
-    },
-    {
       "slug": "john-smith-1827",
       "id": "John Smith (1827)",
       "generation": 4
@@ -4704,14 +4699,6 @@
         "to": "john-telfer-robert"
       },
       {
-        "from": "john-telfer-1840",
-        "to": "john-telfer-1882"
-      },
-      {
-        "from": "martha-henstridge-1854",
-        "to": "john-telfer-1882"
-      },
-      {
         "from": "elizabeth-telfer-1774",
         "to": "john-telfer-1805"
       },
@@ -8373,10 +8360,6 @@
       },
       {
         "from": "alan-telfer-1890",
-        "to": "john-telfer-1882"
-      },
-      {
-        "from": "alan-telfer-1890",
         "to": "maria-clara-telfer-1878"
       },
       {
@@ -8805,10 +8788,6 @@
       },
       {
         "from": "charles-telfer-1875",
-        "to": "john-telfer-1882"
-      },
-      {
-        "from": "charles-telfer-1875",
         "to": "maria-clara-telfer-1878"
       },
       {
@@ -8850,10 +8829,6 @@
       {
         "from": "clara-blanche-telfer-1883",
         "to": "james-telfer-1866"
-      },
-      {
-        "from": "clara-blanche-telfer-1883",
-        "to": "john-telfer-1882"
       },
       {
         "from": "clara-blanche-telfer-1883",
@@ -8934,10 +8909,6 @@
       {
         "from": "colin-telfer-1889",
         "to": "isabella-telfer-1880"
-      },
-      {
-        "from": "colin-telfer-1889",
-        "to": "john-telfer-1882"
       },
       {
         "from": "colin-telfer-1889",
@@ -9038,10 +9009,6 @@
       {
         "from": "douglas-telfer-1887",
         "to": "isabella-telfer-1880"
-      },
-      {
-        "from": "douglas-telfer-1887",
-        "to": "john-telfer-1882"
       },
       {
         "from": "douglas-telfer-1887",
@@ -10041,10 +10008,6 @@
       },
       {
         "from": "isabella-telfer-1880",
-        "to": "john-telfer-1882"
-      },
-      {
-        "from": "isabella-telfer-1880",
         "to": "maria-clara-telfer-1878"
       },
       {
@@ -10426,26 +10389,6 @@
       {
         "from": "john-telfer-robert",
         "to": "timothy-telfer-1959"
-      },
-      {
-        "from": "john-telfer-1882",
-        "to": "maria-clara-telfer-1878"
-      },
-      {
-        "from": "john-telfer-1882",
-        "to": "marion-cornish"
-      },
-      {
-        "from": "john-telfer-1882",
-        "to": "mark-telfer-1877"
-      },
-      {
-        "from": "john-telfer-1882",
-        "to": "robert-telfer-1886"
-      },
-      {
-        "from": "john-telfer-1882",
-        "to": "roland-telfer"
       },
       {
         "from": "john-telfer-1805",
@@ -12614,10 +12557,6 @@
       {
         "from": "alma-telfer",
         "to": "james-telfer-1866"
-      },
-      {
-        "from": "alma-telfer",
-        "to": "john-telfer-1882"
       },
       {
         "from": "alma-telfer",

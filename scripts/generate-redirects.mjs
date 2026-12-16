@@ -567,6 +567,16 @@ let REMOVED_DECLARED = new Set();
 // eric-john-telfer -> eric-telfer, a DIFFERENT Eric John Telfer (child of Charles),
 // because the ambiguity bucket is keyed by name+year and could not see it.
 let DECLARED_GONE = new Set();
+// DECLARED_RENAME_FROMS: src/data/declared-renames.json is the written statement
+// that one old URL belongs to one current slug. A heuristic alias must never
+// overrule it: without this skip the middle-name rule emitted
+// john-telfer -> john-telfer-alick-ralph (a DIFFERENT man, b.1918) after the
+// 1882 duplicate was retired and declared john-telfer -> roland-telfer (2026-12-16).
+let DECLARED_RENAME_FROMS = new Set();
+try {
+  const dj = JSON.parse(fs.readFileSync('src/data/declared-renames.json', 'utf-8'));
+  DECLARED_RENAME_FROMS = new Set(Object.keys(dj.renames || {}));
+} catch { /* no declared renames: heuristic runs unopposed */ }
 try {
   const removedJson = JSON.parse(fs.readFileSync('src/data/removed-redirects.json', 'utf-8')).removed || {};
   DECLARED_GONE = new Set(Object.entries(removedJson).filter(([, v]) => v && v.to === null).map(([k]) => k));
@@ -725,6 +735,12 @@ for (const p of people) {
   if (!shapes.size) continue;
 
   for (const from of shapes) {
+    // A declared rename is the written statement of who this URL belongs to.
+    // Never emit a heuristic alias over the top of it.
+    if (DECLARED_RENAME_FROMS.has(from)) {
+      MIDDLE_NAME_WITHHELD.push({ alias: from, holders: [p.slug], why: 'declared rename wins' });
+      continue;
+    }
     // A real page always wins: never shadow another person's URL.
     if (canonicalSlugs.has(from)) {
       MIDDLE_NAME_WITHHELD.push({ alias: from, holders: [from, p.slug], why: 'real page' });

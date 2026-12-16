@@ -4067,7 +4067,6 @@
       "mark-telfer-1877",
       "maria-clara-telfer-1878",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "roland-telfer",
       "clara-blanche-telfer-1883",
       "robert-telfer-1886",
@@ -4657,7 +4656,6 @@
       "mark-telfer-1877",
       "maria-clara-telfer-1878",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "roland-telfer",
       "clara-blanche-telfer-1883",
       "robert-telfer-1886",
@@ -10657,7 +10655,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -11380,7 +11377,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "robert-telfer-1886",
@@ -11667,7 +11663,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
@@ -11986,7 +11981,6 @@
       "clara-blanche-telfer-1883",
       "colin-telfer-1889",
       "douglas-telfer-1887",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -12348,91 +12342,6 @@
     "person_photo": null
   },
   {
-    "id": "John Roland Telfer (1882)",
-    "slug": "john-telfer-1882",
-    "first_name": "John",
-    "middle_name": "Roland",
-    "last_name": "Telfer",
-    "birth_year": 1882,
-    "death_year": 1975,
-    "birth_date": null,
-    "death_date": null,
-    "birth_year_display": "1882",
-    "death_year_display": "1975",
-    "display_name": "John Roland Telfer (1882–1975)",
-    "title": "John Roland Telfer (1882–1975) — Family & Biography",
-    "lifespan": "1882 – 1975",
-    "generation": 5,
-    "is_living": false,
-    "is_deceased": true,
-    "evidence_level": null,
-    "single_source": false,
-    "provisional_why": null,
-    "body_markdown": "# John Roland Telfer (1882–1975)\n\n**Born:** 20 January 1882, Tantanoola SA | **Died:** 1975 (age 93) | **Mother:** [[Martha Henstridge (~1854–1921)]] | **Father:** [[John Telfer (1840–1913)]]\n\n## Family\n\n|| Relation | Name |\n|---|---|---|\n|| Self | John Roland Telfer |\n|| Father | [[John Telfer (1840–1913)]] |\n|| Mother | [[Martha Henstridge (~1854–1921)|Martha Clara Henstridge]] |\n|| Brother | [[Mark Telfer (1877–1946)]] |\n|| Sister | [[Maria Clara Telfer (1878–1903)]] |\n|| Sister | [[Isabella Lucieton Telfer (1880–1964)]] |\n|| Sister | Clara Blanche Lane (1883–1974) |\n|| Brother | [[Robert Freddy Telfer (1886–1949)]] |\n|| Brother | [[Douglas Telfer (1887–1956)]] |\n|| Brother | [[Colin Roy Telfer (1889–1964)]] |\n|| Brother | [[Alan Dale Telfer (1890–1937)]] |\n|| Sister | [[Alma Tressie Telfer (1893–1976)|Alma Tressie Cullen]] |\n|| Sister | [[Marion May Telfer Cornish (1901–1983)]] |\n\n## Family Stories\n\nJohn Roland Telfer was the ninth child of John and Martha Telfer. He never married, but formed a particularly close bond with his sister, Clara Lane, and her family. He would spend every Good Friday and Christmas Day with them, becoming a much-loved fixture at their family gatherings. His warm relationship with Clara and her children speaks to the strong family ties that persisted among the Telfer siblings long after they had grown and left home.\n\n*(From the Borders to the Bush, p.249)*\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 20 Jan 1882 | Born at Tantanoola, South Australia |\n| 5 Jan 1913 | Father John Telfer died at Tantanoola |\n| 1975 | Died (age 93); location remains unconfirmed — web sources suggest South Australia |\n\n## Sources\n\n1. **Lehmann/Henschke RootsWeb Family Card:** [TELFER, John Roland](https://moadstorage.blob.core.windows.net/$web/Lehmann_Henschke/wc149/wc149_164.html) — b. 1882 SA, d. 1975 age 93 —2. **WikiTree:** [John Telfer (abt.1841-1913) — Telfer-549](https://www.wikitree.com/wiki/Telfer-549) — parentage and sibling list —",
-    "maiden_name": null,
-    "roles": [],
-    "tags": [
-      "bio",
-      "family",
-      "person",
-      "tree"
-    ],
-    "parents": [
-      "john-telfer-1840",
-      "martha-henstridge-1854"
-    ],
-    "children": [],
-    "spouses": [],
-    "siblings": [
-      "alan-telfer-1890",
-      "alma-telfer",
-      "charles-telfer-1875",
-      "clara-blanche-telfer-1883",
-      "colin-telfer-1889",
-      "douglas-telfer-1887",
-      "isabella-telfer-1880",
-      "maria-clara-telfer-1878",
-      "marion-cornish",
-      "mark-telfer-1877",
-      "robert-telfer-1886",
-      "roland-telfer",
-      {
-        "plain_name": "Mark"
-      },
-      {
-        "plain_name": "Maria Clara"
-      },
-      {
-        "plain_name": "Isabella Lucieton"
-      },
-      {
-        "plain_name": "Clara Blanche"
-      },
-      {
-        "plain_name": "Robert Freddy"
-      },
-      {
-        "plain_name": "Douglas"
-      },
-      {
-        "plain_name": "Colin Roy"
-      },
-      {
-        "plain_name": "Alan Dale"
-      },
-      {
-        "plain_name": "Alma Tressie"
-      },
-      {
-        "plain_name": "Marian"
-      }
-    ],
-    "step_parents": [],
-    "step_children": [],
-    "images": [],
-    "person_photo": null
-  },
-  {
     "id": "Robert Allan Burton Telfer (1882)",
     "slug": "robert-allan-burton-telfer",
     "first_name": "Robert Allan Burton",
@@ -12527,7 +12436,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -12608,14 +12516,16 @@
       "elizabeth-telfer-1868",
       "isabella-telfer-1880",
       "james-telfer-1866",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
       "martha-cameron-1873",
       "robert-telfer-1886",
       "roland-telfer",
-      "susan-telfer-1871"
+      "susan-telfer-1871",
+      {
+        "plain_name": "John Roland Telfer (1882–1975)"
+      }
     ],
     "step_parents": [],
     "step_children": [],
@@ -13080,7 +12990,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -13177,7 +13086,6 @@
       "clara-blanche-telfer-1883",
       "colin-telfer-1889",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -13495,7 +13403,6 @@
       "clara-blanche-telfer-1883",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -13560,7 +13467,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
@@ -13854,14 +13760,16 @@
       "elizabeth-telfer-1868",
       "isabella-telfer-1880",
       "james-telfer-1866",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "marion-cornish",
       "mark-telfer-1877",
       "martha-cameron-1873",
       "robert-telfer-1886",
       "roland-telfer",
-      "susan-telfer-1871"
+      "susan-telfer-1871",
+      {
+        "plain_name": "John Roland Telfer (1882–1975)"
+      }
     ],
     "step_parents": [],
     "step_children": [],
@@ -13963,7 +13871,6 @@
       "colin-telfer-1889",
       "douglas-telfer-1887",
       "isabella-telfer-1880",
-      "john-telfer-1882",
       "maria-clara-telfer-1878",
       "mark-telfer-1877",
       "martha-cameron-1873",

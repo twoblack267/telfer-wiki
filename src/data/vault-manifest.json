@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T15:35:17+10:00",
+  "generated_at": "2026-12-16T16:14:40+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
   "count": 750,
   "kinds": {
-    "real": 732,
-    "redirect": 18,
+    "real": 731,
+    "redirect": 19,
     "empty": 0
   },
   "files": {
@@ -2004,9 +2004,9 @@
       "kind": "real"
     },
     "John Roland Telfer (1882\u20131975).md": {
-      "sha256": "e451db767a057845fb176ed6fb270dc38a1c0944a3ac7226821925ce25d06148",
-      "sha256_whole": "777e256d6b42ab300199d80b159db2185140b70c746e6159e31112fbde64bcff",
-      "kind": "real"
+      "sha256": "bdb83e36bf9a36737c0698dd9ae12c9d8f0479ba7c5993f859f91ec46f55d1b8",
+      "sha256_whole": "52b321d5b976971dbf2e55b2f519f2c393db9cd3d71843c4e795e64006325724",
+      "kind": "redirect"
     },
     "John Ross Bassett (b. 1963).md": {
       "sha256": "dfe87abdd0c4d1ab489c1686357e46798372d848ab69dec7645be6b2afc6db7d",

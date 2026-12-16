@@ -280,5 +280,11 @@
     "reason": "SLUG CHANGE, not a retirement of the person. Effie Olive Telfer (b. 17 Sep 1887, Tantanoola, SA) is fully published at /people/effie-telfer-1887/ in this build. The old slug effie-olive-telfer-1886 existed only because the earlier data carried the wrong birth year 1886; the corrected 1887 profile re-slugified to effie-telfer-1887 and the bare name effie-telfer had to be disambiguated to effie-telfer-1914 for a different woman. Declared so the crown-jewel guard reads this as a declared move, not as data loss.",
     "replaced_by": "effie-telfer-1887",
     "display_name": "Effie Olive Telfer"
+  },
+  "john-telfer-1882": {
+    "retired": "2026-12-16",
+    "reason": "DUPLICATE PROFILE — one man, two published pages. John Roland Telfer (1882-1975) and Roland John Telfer (1882-1975) share birth 20 January 1882 at Tantanoola, death 1975, parents John Telfer (1840-1913) and Martha Clara Henstridge, and the same 22-name sibling set. From the Borders to the Bush p.265 prints him as Roland John Telfer; the surviving roland-telfer profile carries the vault note in that name. Detected during the 16 Dec 2026 audit: verify-duplicate-identity.mjs keys on first_name so a name-order variant (John vs Roland) evaded it. The person is unchanged; only the duplicate page is withdrawn.",
+    "replaced_by": "roland-telfer",
+    "display_name": "John Roland Telfer"
   }
 }
