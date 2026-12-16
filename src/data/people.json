@@ -839,7 +839,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -3851,7 +3851,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -4156,7 +4156,7 @@
       "james-telfer-1866",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "martha-cameron-1873",
       "robert-telfer-1886",
@@ -4524,7 +4524,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer"
@@ -5461,7 +5461,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -5536,7 +5536,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -12275,7 +12275,7 @@
       "douglas-telfer-1887",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -16643,7 +16643,7 @@
       "douglas-telfer-1887",
       "isabella-telfer-1880",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -16962,7 +16962,7 @@
       "colin-telfer-1889",
       "alan-telfer-1890",
       "alma-telfer",
-      "marian-cornish-1896",
+      "marion-cornish",
       "Alma Tressie Telfer Cullen (1893–1976)"
     ],
     "spouses": [
@@ -20354,7 +20354,7 @@
       "douglas-telfer-1887",
       "isabella-telfer-1880",
       "john-telfer-1882",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886",
       "roland-telfer",
@@ -20387,7 +20387,7 @@
   },
   {
     "id": "Marion Telfer Cornish (1901)",
-    "slug": "marian-cornish-1896",
+    "slug": "marion-cornish",
     "first_name": "Marion",
     "middle_name": "Telfer",
     "last_name": "Cornish",
@@ -20749,7 +20749,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "robert-telfer-1886",
       "roland-telfer",
       "James",
@@ -21010,7 +21010,7 @@
       "colin-telfer-1889",
       "alan-telfer-1890",
       "alma-telfer",
-      "marian-cornish-1896"
+      "marion-cornish"
     ],
     "spouses": [
       "john-telfer-1840"
@@ -21113,7 +21113,7 @@
       "clara-blanche-telfer-1883",
       "elizabeth-telfer-1868",
       "james-telfer-1866",
-      "marian-cornish-1896",
+      "marion-cornish",
       "susan-telfer-1871",
       "Elizabeth Telfer Clarke (1868–1950)",
       "Susan Telfer Agnew (1871–1952)"
@@ -23673,7 +23673,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "roland-telfer",
       "Mark (1877–1946)",
@@ -23866,7 +23866,7 @@
         "type": "Children",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -25358,7 +25358,7 @@
         "type": "Children",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -28581,7 +28581,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -28594,8 +28594,8 @@
     "roles": [
       "Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base."
     ],
-    "body_markdown": "# William Adam Francis Telfer (b. 1869)\n\n**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Robert Telfer (1835–1907)]] |\n| **Mother** | [[Susan Burton Telfer (1844–1924)]] |\n| **Siblings** | [[James Robert Telfer (1866–1925)]], [[Elizabeth Rowbotham (1868–1908)]], [[Susan Telfer of German Creek (1871–1954)]], [[Harriett Helen Telfer (1873–1929)]], [[Lindsay Burton Telfer (1875–1943)]], [[Francis John Burton Telfer (1877–)]], [[Edith Mary Kathleen Telfer]], [[Robert Allan Burton Telfer (1882–1940)]] |\n\n## Life Summary\n\nWilliam Adam Francis Telfer was born on 15 July 1869 in the **German Creek** section of South Australia's Grey district, the son of Robert Telfer (1835–1907) and Susan Burton. His birth registration corroborates the family's long-held association with the German Creek area — a detail the 1986 booklet *A Brief Account of the First Telfer Families to Settle in SA* records (p.15) as the \"German Creek section\" from which the Robert Telfer branch later moved.\n\nHe is listed as a child of Robert and Susan in *A Brief Account*; nothing further about his adult life has yet been located.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Jul 1869 | Born — German Creek, Grey district, SA |\n\n## Later life — leads only, not yet verified\n\n- **Death year 1951 — LEAD ONLY, not verified.** It rests on a single printed page of\n *A Telfer Family Tree — Supplement 2008* (B3 p.33), which the archive's standing rule treats as a **lead**, not a\n witness. No civil registration has been read. Do **not** treat 1951 as established; add `death_year: 1951`\n only when a registration arrives.\n- **Marriage — LEAD ONLY.** B3 p.33 names his wife as **Mildred Emily Cornelia Wilson**. No marriage\n registration has been read and no profile exists for her yet.\n- One of the **nine children** named in their parents' 1907 obituary (*\"He left a widow, five sons, and four\n daughters\"*, *Border Watch*, 15 January 1907) and listed identically in the family chapter.\n\n## Sources\n\n1. **Genealogy SA — Birth Registration, Grey 75/202** — `TELFER, William Adam Francis — 15-Jul-1869 — father\n Robert TELFER, mother Susan BURTON — German Creek, Grey` — read 17 Sep 2026. *Primary. Witnesses the birth.*\n2. **A Brief Account of the First Telfer Families to Settle in SA (1986), p.15** — the \"German Creek section\".\n3. **A Telfer Family Tree — Supplement 2008 (B3), p.33** — **LEAD.** Death year 1951 and the wife's name.\n4. **Border Watch, 15 January 1907** — the parents' obituary: *\"He left a widow, five sons, and four daughters.\"*",
-    "body_stripped": "**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n Relation  Name \n\n **Father**  Robert Telfer (1835–1907) \n **Mother**  Susan Burton Telfer (1844–1924) \n **Siblings**  James Robert Telfer (1866–1925), Elizabeth Rowbotham (1868–1908), Susan Telfer of German Creek (1871–1954), Harriett Helen ",
+    "body_markdown": "# William Adam Francis Telfer (b. 1869)\n\n**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n| Relation | Name |\n|----------|------|\n| **Father** | [[Robert Telfer (1835–1907)]] |\n| **Mother** | [[Susan Burton Telfer (1844–1924)]] |\n| **Siblings** | [[James Robert Telfer (1866–1925)]], [[Elizabeth Rowbotham (1868–1942)]], [[Susan Telfer of German Creek (1871–1954)]], [[Harriett Helen Telfer (1873–1929)]], [[Lindsay Burton Telfer (1875–1943)]], [[Francis John Burton Telfer (1877–)]], [[Edith Mary Kathleen Telfer]], [[Robert Allan Burton Telfer (1882–1940)]] |\n\n## Life Summary\n\nWilliam Adam Francis Telfer was born on 15 July 1869 in the **German Creek** section of South Australia's Grey district, the son of Robert Telfer (1835–1907) and Susan Burton. His birth registration corroborates the family's long-held association with the German Creek area — a detail the 1986 booklet *A Brief Account of the First Telfer Families to Settle in SA* records (p.15) as the \"German Creek section\" from which the Robert Telfer branch later moved.\n\nHe is listed as a child of Robert and Susan in *A Brief Account*; nothing further about his adult life has yet been located.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Jul 1869 | Born — German Creek, Grey district, SA |\n\n## Later life — leads only, not yet verified\n\n- **Death year 1951 — LEAD ONLY, not verified.** It rests on a single printed page of\n *A Telfer Family Tree — Supplement 2008* (B3 p.33), which the archive's standing rule treats as a **lead**, not a\n witness. No civil registration has been read. Do **not** treat 1951 as established; add `death_year: 1951`\n only when a registration arrives.\n- **Marriage — LEAD ONLY.** B3 p.33 names his wife as **Mildred Emily Cornelia Wilson**. No marriage\n registration has been read and no profile exists for her yet.\n- One of the **nine children** named in their parents' 1907 obituary (*\"He left a widow, five sons, and four\n daughters\"*, *Border Watch*, 15 January 1907) and listed identically in the family chapter.\n\n## Sources\n\n1. **Genealogy SA — Birth Registration, Grey 75/202** — `TELFER, William Adam Francis — 15-Jul-1869 — father\n Robert TELFER, mother Susan BURTON — German Creek, Grey` — read 17 Sep 2026. *Primary. Witnesses the birth.*\n2. **A Brief Account of the First Telfer Families to Settle in SA (1986), p.15** — the \"German Creek section\".\n3. **A Telfer Family Tree — Supplement 2008 (B3), p.33** — **LEAD.** Death year 1951 and the wife's name.\n4. **Border Watch, 15 January 1907** — the parents' obituary: *\"He left a widow, five sons, and four daughters.\"*",
+    "body_stripped": "**Role:** Son of Robert Telfer and Susan Burton — born in the **German Creek** section of the Grey district, the birthplace later given as the family's South Australian base.\n\n**Born:** 15 July 1869 — German Creek, Grey district, South Australia\n\n## Family\n\n Relation  Name \n\n **Father**  Robert Telfer (1835–1907) \n **Mother**  Susan Burton Telfer (1844–1924) \n **Siblings**  James Robert Telfer (1866–1925), Elizabeth Rowbotham (1868–1942), Susan Telfer of German Creek (1871–1954), Harriett Helen ",
     "parents": [
       "robert-telfer-1835",
       "susan-telfer-1844"
@@ -30823,7 +30823,7 @@
       "isabella-telfer-1880",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "robert-telfer-1886"
     ],
@@ -32350,8 +32350,8 @@
       }
     ],
     "roles": [],
-    "body_markdown": "# Agnes Parker (1853–1885)\n\n**Born:** 15 Nov 1853, Port Gawler district, South Australia | **Died:** 31 Jan 1885, Hundred of Pirie, South Australia (aged 30) | **Father:** [[David Parker (1822–1888)]] | **Mother:** [[Isabella Kelly (~1825–1867)]]\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Agnes Parker (1853–1885) |\n| Father | [[David Parker (1822–1888)]] |\n| Mother | [[Isabella Kelly (~1825–1867)]] |\n| Brother | [[William Humphrey Parker (1850–1926)]] |\n| Brother | [[Henry Kelly Parker (1851–1891)]] |\n| Brother | [[David Parker (1856–1906)]] |\n| Sister | [[Margaret Parker (1857–1885)]] |\n| Brother | [[Hugh Parker (1859–1861)]] |\n| Brother | [[Hugh Parker (1864–1891)]] |\n\n## Life Summary\n\nAgnes Parker was born on 15 November 1853 in the Port Gawler district of South Australia, the third surviving child and eldest daughter of David Parker (1822–1888) and Isabella Kelly (c. 1825–1867). Her parents had emigrated from Ayrshire, Scotland on the *Martin Luther* the year before she was born, and the family settled on the Adelaide Plains around Virginia and Peachy Belt before later moving north to the Hundred of Pirie.\n\nAgnes died on 31 January 1885, aged 30, in the Hundred of Pirie. Her father David was the informant on her death registration — he outlived her by three years. She died unmarried and left no children. Her younger sister Margaret died later the same year, on 19 September 1885, also aged 28 and also in the Hundred of Pirie.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Nov 1853 | Born, Port Gawler district, South Australia |\n| 31 Jan 1885 | Died, Hundred of Pirie, South Australia, aged 30 |\n\n## Sources\n\n1. **Source:** South Australian Birth Registrations — `PARKER, Agnes`, born 15-Nov-1853, father David PARKER, mother Isabella KELLY, birth residence Port Gawler, district Adelaide, Book/Page 4/252. Genealogy SA members' index (logged-in search, read directly)\n2. **Source:** South Australian Death Registrations — `PARKER, Agnes`, died 31-Jan-1885, age 30, female, father David PARKER, district Clare, Book/Page 144/244. Genealogy SA members' index (logged-in search, read directly)\n3. **Source:** [FindAGrave: Agnes Parker (1853–1885), memorial 209840227](https://www.findagrave.com/memorial/209840227/agnes-parker) — 15 Nov 1853 – 31 Jan 1885; parents David Parker (1822–1888) and Isabella *Kelly* Parker (1829–1867); gravesite details \"Age: 31, Death date listed may be the interment date, Last Residence: Hd. Of Pirie, Minister: Rev. Moorhouse\"\n\n**Verification note (20 Oct 2026):** The life dates rest on **two independent source groups** — the South Australian civil birth and death registrations (primary, read live in the Genealogy SA members' index) and the FindAGrave burial record (primary, headstone/cemetery). Both print 1853–1885. Written as `evidence_level: verified`.",
-    "body_stripped": "**Born:** 15 Nov 1853, Port Gawler district, South Australia  **Died:** 31 Jan 1885, Hundred of Pirie, South Australia (aged 30)  **Father:** David Parker (1822–1888)  **Mother:** Isabella Kelly (~1825–1867)\n\n## Family\n\n Relation  Name \n\n Self  Agnes Parker (1853–1885) \n Father  David Parker (1822–1888) \n Mother  Isabella Kelly (~1825–1867) \n Brother  William Humphrey Parker (1850–1926) \n Brother  Henry Kelly Parker (1851–1891) \n Brother  David Parker (1856–1906) \n Sister  Margaret Parker (1857–",
+    "body_markdown": "# Agnes Parker (1853–1885)\n\n**Born:** 15 Nov 1853, Port Gawler district, South Australia | **Died:** 31 Jan 1885, Hundred of Pirie, South Australia (aged 31; the death register states 30 — see the age note) | **Father:** [[David Parker (1822–1888)]] | **Mother:** [[Isabella Kelly (~1825–1867)]]\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Agnes Parker (1853–1885) |\n| Father | [[David Parker (1822–1888)]] |\n| Mother | [[Isabella Kelly (~1825–1867)]] |\n| Brother | [[William Humphrey Parker (1850–1926)]] |\n| Brother | [[Henry Kelly Parker (1851–1891)]] |\n| Brother | [[David Parker (1856–1906)]] |\n| Sister | [[Margaret Parker (1857–1885)]] |\n| Brother | [[Hugh Parker (1859–1861)]] |\n| Brother | [[Hugh Parker (1864–1891)]] |\n\n## Life Summary\n\nAgnes Parker was born on 15 November 1853 in the Port Gawler district of South Australia, the third surviving child and eldest daughter of David Parker (1822–1888) and Isabella Kelly (c. 1825–1867). Her parents had emigrated from Ayrshire, Scotland on the *Martin Luther* the year before she was born, and the family settled on the Adelaide Plains around Virginia and Peachy Belt before later moving north to the Hundred of Pirie.\n\nAgnes died on 31 January 1885, aged 31, in the Hundred of Pirie (the death registration states 30 — see the age note). Her father David was the informant on her death registration — he outlived her by three years. She died unmarried and left no children. Her younger sister Margaret died later the same year, on 19 September 1885, also aged 28 and also in the Hundred of Pirie.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 15 Nov 1853 | Born, Port Gawler district, South Australia |\n| 31 Jan 1885 | Died, Hundred of Pirie, South Australia (death register states aged 30; from the 15 Nov 1853 birth she was 31) |\n\n## Sources\n\n1. **Source:** South Australian Birth Registrations — `PARKER, Agnes`, born 15-Nov-1853, father David PARKER, mother Isabella KELLY, birth residence Port Gawler, district Adelaide, Book/Page 4/252. Genealogy SA members' index (logged-in search, read directly)\n2. **Source:** South Australian Death Registrations — `PARKER, Agnes`, died 31-Jan-1885, age 30, female, father David PARKER, district Clare, Book/Page 144/244. Genealogy SA members' index (logged-in search, read directly)\n3. **Source:** [FindAGrave: Agnes Parker (1853–1885), memorial 209840227](https://www.findagrave.com/memorial/209840227/agnes-parker) — 15 Nov 1853 – 31 Jan 1885; parents David Parker (1822–1888) and Isabella *Kelly* Parker (1829–1867); gravesite details \"Age: 31, Death date listed may be the interment date, Last Residence: Hd. Of Pirie, Minister: Rev. Moorhouse\"\n\n**Verification note (20 Oct 2026):** The life dates rest on **two independent source groups** — the South Australian civil birth and death registrations (primary, read live in the Genealogy SA members' index) and the FindAGrave burial record (primary, headstone/cemetery). Both print 1853–1885. Written as `evidence_level: verified`.",
+    "body_stripped": "**Born:** 15 Nov 1853, Port Gawler district, South Australia  **Died:** 31 Jan 1885, Hundred of Pirie, South Australia (aged 31; the death register states 30 — see the age note)  **Father:** David Parker (1822–1888)  **Mother:** Isabella Kelly (~1825–1867)\n\n## Family\n\n Relation  Name \n\n Self  Agnes Parker (1853–1885) \n Father  David Parker (1822–1888) \n Mother  Isabella Kelly (~1825–1867) \n Brother  William Humphrey Parker (1850–1926) \n Brother  Henry Kelly Parker (1851–1891) \n Brother  David Pa",
     "parents": [
       "david-parker-1822",
       "isabella-kelly-1825"
@@ -37437,7 +37437,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -37526,7 +37526,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -37574,25 +37574,25 @@
   {
     "id": "Elizabeth Rowbotham (1868)",
     "slug": "elizabeth-rowbotham",
-    "vault_file": "Elizabeth Rowbotham (1868–1908).md",
+    "vault_file": "Elizabeth Rowbotham (1868–1942).md",
     "first_name": "Elizabeth",
     "middle_name": null,
     "last_name": "Rowbotham",
     "birth_year": 1868,
-    "death_year": 1908,
+    "death_year": 1942,
     "birth_date": null,
     "death_date": null,
     "birth_year_display": "1868",
-    "death_year_display": "1908",
-    "display_name": "Elizabeth Rowbotham (1868–1908)",
-    "title": "Elizabeth Rowbotham (1868–1908)",
+    "death_year_display": "1942",
+    "display_name": "Elizabeth Rowbotham (1868–1942)",
+    "title": "Elizabeth Rowbotham (1868–1942)",
     "tags": [
       "family",
       "telfer"
     ],
     "relationships": [],
     "roles": [],
-    "body_markdown": "# Elizabeth Rowbotham (1868–1908)\n\n**Born Elizabeth Telfer**, daughter of [[Robert Telfer (1835–1907)]] and\n[[Susan Burton Telfer (1844–1924)]]. Married **Charles Winterbotham Rowbotham**;\n**five children proven by registration**.\n\nShe is **not** [[Elizabeth Telfer (1868–1950)]] — daughter of John Telfer\n(1840–1913) and Martha Allen, who married Edwin Ernest Clarke. Two cousins share\na name and a birth year. This page uses her married name so the two are never\nconfused; her birth name, Elizabeth Telfer, is recorded above.\n\n## Lifespan\n\n- **Born:** 1868 — place not printed (her siblings' births are given as\n  Mt Gambier / German Creek / Moorak)\n- **Died:** 7 October 1942, Walkerville, aged 75 (655/5461) — **not 1908**\n- **Married:** Charles Winterbotham **Rowbotham**, 28 December 1899,\n  District Grey (201/1217)\n- **Children:** five proven by birth registration\n\n## Family\n\n- **Father:** [[Robert Telfer (1835–1907)]] — of *Carlowrie*, Yahl; formerly Woodlands\n- **Mother:** [[Susan Burton Telfer (1844–1924)]]\n\nOne of the **nine children** named in their parents' 1907 obituary (*\"He left a\nwidow, five sons, and four daughters\"*) and listed identically in the family chapter.\n\n## The death date — a conflict settled\n\nThe family history gives 1908 and says she died at 40. **The register contradicts it.**\n\nShe was still bearing children in 1908: her youngest, **Charles Haughton Rowbotham,\nwas born 9 March 1908** at Gilberton (799/198, naming both parents). She cannot have\ndied before that birth.\n\nThe South Australian death index carries an **Elizabeth Rowbotham, died 7 October\n1942 at Walkerville, aged 75** (655/5461), the relative recorded as **Charles\nRowbotham [H]**, her husband. Age 75 in 1942 places her birth at about 1867, against\n1868 — a year out, which is normal. Her husband Charles Winterbotham Rowbotham died\n18 January 1945 aged 83, outliving her by three years. The identification also agrees\nwith her two sons: **John Telfer Rowbotham** (born 1903) carrying the Telfer name, and\n**Charles Houghton Rowbotham**, who died in 1981 aged 73, born about 1908.\n\nBecause the death register's parent fields are all \"Not Recorded\" it never names\nRobert Telfer, so the identification rests on those convergences rather than a\nstated parentage. It is recorded here as a correction to the book.\n\n## Children\n\nAll five born at Gilberton (Gilbert Town), District Adelaide, both parents named on\nevery registration.\n\n- **Edith Mary** — born 15 February 1901 (672/389)\n- **Robert Charles** — born 20 September 1902 (701/480)\n- **John Telfer** — born 3 October 1903 (719/164)\n- **Emily Isabel** — born 14 January 1905 (742/136)\n- **Charles Haughton** — born 9 March 1908 (799/198)\n\n**\"Seven children\" in the book is not supported.** Five are proven by registration.\nTwo others may have been stillborn, died in infancy, or been born outside South\nAustralia. The count is left as five until a record says otherwise.\n\n## Sources\n\n1. ***A Telfer Family Tree — Supplement 2008* (B3), p.33** — the parents' family list:\n   *\"Robert and Susan had a family of 9 children — James Robert (b. 1866 Mt Gambier, SA),\n   Elizabeth (b. 1868), William Adam Francis (b.1869 German Ck, SA), Susan (b.1871 German\n   Ck, SA), Harriett Helen (b.1873 German Ck, SA), Lindsay Burton (b.1875 German Ck, SA),\n   Francis John Burton (b.1877 Moorak, SA), Edith Mary Kathleen (b.1879 Moorak, SA) and\n   Robert Allan Burton (b.1882 Moorak, SA).\"*\n2. **B3 p.33, chapter list** — the numbered entries giving each death date and spouse.\n3. ***Border Watch*, 15 January 1907** — her father's obituary: *\"He left a widow, five\n   sons, and four daughters.\"* Names the count, not the individuals.\n4. **SA marriage registration 201/1217** (District Grey, 28 December 1899) — bride\n   Elizabeth Telfer, her father **Robert Telfer**; groom's father Joshua Hibbert\n   Rowbotham. This is the confirmation that she is Robert's daughter.\n5. **SA death registration 655/5461** — Elizabeth Rowbotham, 7 October 1942,\n   Walkerville, aged 75.\n6. **SA birth registrations 672/389, 701/480, 719/164, 742/136 and 799/198** — the\n   five children listed above, each naming both parents.\n\nAll seven register references (201/1217, 672/389, 701/480, 719/164, 742/136, 799/198,\n655/5461) have been checked against the Genealogy SA index and all seven are genuine.\nThe five birth registrations run in sequence 1901–1908 and list the parents as\n**Charles Winterbotham Rowbotham** and **Elizabeth Telfer** throughout.",
+    "body_markdown": "# Elizabeth Rowbotham (1868–1942)\n\n**Born Elizabeth Telfer**, daughter of [[Robert Telfer (1835–1907)]] and\n[[Susan Burton Telfer (1844–1924)]]. Married **Charles Winterbotham Rowbotham**;\n**five children proven by registration**.\n\nShe is **not** [[Elizabeth Telfer (1868–1950)]] — daughter of John Telfer\n(1840–1913) and Martha Allen, who married Edwin Ernest Clarke. Two cousins share\na name and a birth year. This page uses her married name so the two are never\nconfused; her birth name, Elizabeth Telfer, is recorded above.\n\n## Lifespan\n\n- **Born:** 1868 — place not printed (her siblings' births are given as\n  Mt Gambier / German Creek / Moorak)\n- **Died:** 7 October 1942, Walkerville, aged 75 (655/5461) — **not 1908**\n- **Married:** Charles Winterbotham **Rowbotham**, 28 December 1899,\n  District Grey (201/1217)\n- **Children:** five proven by birth registration\n\n## Family\n\n- **Father:** [[Robert Telfer (1835–1907)]] — of *Carlowrie*, Yahl; formerly Woodlands\n- **Mother:** [[Susan Burton Telfer (1844–1924)]]\n\nOne of the **nine children** named in their parents' 1907 obituary (*\"He left a\nwidow, five sons, and four daughters\"*) and listed identically in the family chapter.\n\n## The death date — a conflict settled\n\nThe family history gives 1908 and says she died at 40. **The register contradicts it.**\n\nShe was still bearing children in 1908: her youngest, **Charles Haughton Rowbotham,\nwas born 9 March 1908** at Gilberton (799/198, naming both parents). She cannot have\ndied before that birth.\n\nThe South Australian death index carries an **Elizabeth Rowbotham, died 7 October\n1942 at Walkerville, aged 75** (655/5461), the relative recorded as **Charles\nRowbotham [H]**, her husband. Age 75 in 1942 places her birth at about 1867, against\n1868 — a year out, which is normal. Her husband Charles Winterbotham Rowbotham died\n18 January 1945 aged 83, outliving her by three years. The identification also agrees\nwith her two sons: **John Telfer Rowbotham** (born 1903) carrying the Telfer name, and\n**Charles Houghton Rowbotham**, who died in 1981 aged 73, born about 1908.\n\nBecause the death register's parent fields are all \"Not Recorded\" it never names\nRobert Telfer, so the identification rests on those convergences rather than a\nstated parentage. It is recorded here as a correction to the book.\n\n## Children\n\nAll five born at Gilberton (Gilbert Town), District Adelaide, both parents named on\nevery registration.\n\n- **Edith Mary** — born 15 February 1901 (672/389)\n- **Robert Charles** — born 20 September 1902 (701/480)\n- **John Telfer** — born 3 October 1903 (719/164)\n- **Emily Isabel** — born 14 January 1905 (742/136)\n- **Charles Haughton** — born 9 March 1908 (799/198)\n\n**\"Seven children\" in the book is not supported.** Five are proven by registration.\nTwo others may have been stillborn, died in infancy, or been born outside South\nAustralia. The count is left as five until a record says otherwise.\n\n## Sources\n\n1. ***A Telfer Family Tree — Supplement 2008* (B3), p.33** — the parents' family list:\n   *\"Robert and Susan had a family of 9 children — James Robert (b. 1866 Mt Gambier, SA),\n   Elizabeth (b. 1868), William Adam Francis (b.1869 German Ck, SA), Susan (b.1871 German\n   Ck, SA), Harriett Helen (b.1873 German Ck, SA), Lindsay Burton (b.1875 German Ck, SA),\n   Francis John Burton (b.1877 Moorak, SA), Edith Mary Kathleen (b.1879 Moorak, SA) and\n   Robert Allan Burton (b.1882 Moorak, SA).\"*\n2. **B3 p.33, chapter list** — the numbered entries giving each death date and spouse.\n3. ***Border Watch*, 15 January 1907** — her father's obituary: *\"He left a widow, five\n   sons, and four daughters.\"* Names the count, not the individuals.\n4. **SA marriage registration 201/1217** (District Grey, 28 December 1899) — bride\n   Elizabeth Telfer, her father **Robert Telfer**; groom's father Joshua Hibbert\n   Rowbotham. This is the confirmation that she is Robert's daughter.\n5. **SA death registration 655/5461** — Elizabeth Rowbotham, 7 October 1942,\n   Walkerville, aged 75.\n6. **SA birth registrations 672/389, 701/480, 719/164, 742/136 and 799/198** — the\n   five children listed above, each naming both parents.\n\nAll seven register references (201/1217, 672/389, 701/480, 719/164, 742/136, 799/198,\n655/5461) have been checked against the Genealogy SA index and all seven are genuine.\nThe five birth registrations run in sequence 1901–1908 and list the parents as\n**Charles Winterbotham Rowbotham** and **Elizabeth Telfer** throughout.",
     "body_stripped": "**Born Elizabeth Telfer**, daughter of Robert Telfer (1835–1907) and\nSusan Burton Telfer (1844–1924). Married **Charles Winterbotham Rowbotham**;\n**five children proven by registration**.\n\nShe is **not** Elizabeth Telfer (1868–1950) — daughter of John Telfer\n(1840–1913) and Martha Allen, who married Edwin Ernest Clarke. Two cousins share\na name and a birth year. This page uses her married name so the two are never\nconfused; her birth name, Elizabeth Telfer, is recorded above.\n\n## Lifespan\n\n- **B",
     "parents": [
       "robert-telfer-1835",
@@ -37615,7 +37615,7 @@
     "step_parents": [],
     "step_children": [],
     "is_living": false,
-    "lifespan": "1868 – 1908",
+    "lifespan": "1868 – 1942",
     "related_trees": [
       "telfer-tree"
     ],
@@ -37676,7 +37676,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -37765,7 +37765,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Harriett Helen Telfer (1873–1929)",
           "Lindsay Burton Telfer (1875–1943)",
@@ -37776,7 +37776,7 @@
       }
     ],
     "roles": [],
-    "body_markdown": "# Susan Telfer of German Creek (1871–1954)\n\n> **Not the same woman as [[Susan Telfer (1871–1952)]].** Two Susans Telfer were born in\n> 1871. This page is Robert Telfer (1835–1907)'s fourth child. The other Susan — daughter of\n> John Telfer (1840–1913) and Martha Allen, born Black Heath, Tungkillo, who married Robert\n> Agnew — belongs to a different branch. Same name, same birth year, **different family**.\n\n> **SINGLE WITNESS — one source only.** Everything below rests on one printed page of\n> *A Telfer Family Tree — Supplement 2008* (B3 p.33). Book 3 is a **lead**, not a witness:\n> a civil registration is still required before any date here is treated as verified.\n> If a second independent source arrives, remove this banner and raise `source_count`.\n\n## Lifespan\n\n- **Born:** 1871 — **German Creek**, South Australia *(B3 p.33)*\n- **Died:** 1954 *(B3 p.33 lists her as 1871–1954; no place or exact date printed on the page read)*\n- **Marriage / issue:** **not printed** on the page read. None recorded here — absence of a\n record is not evidence that she never married.\n\n## Family\n\n- **Father:** [[Robert Telfer (1835–1907)]] — of *Carlowrie*, Yahl; formerly Woodlands\n- **Mother:** [[Susan Burton Telfer (1844–1924)]]\n- **Siblings (8):** [[James Robert Telfer (1866–1925)]] · [[Elizabeth Rowbotham (1868–1908)]] ·\n [[William Adam Francis Telfer (b. 1869)]] · [[Harriett Helen Telfer (1873–1929)]] ·\n [[Lindsay Burton Telfer (1875–1943)]] · [[Francis John Burton Telfer (1877–)]] ·\n [[Edith Mary Kathleen Telfer]] · [[Robert Allan Burton Telfer (1882–1940)]]\n\n## Not the same Susan Telfer as the Tungkillo woman\n\nTwo women, both Susan Telfer, both born 1871, different branches. They must never be merged.\n\n| | This page | The other woman |\n|---|---|---|\n| Born | 1871, **German Creek** | 9 May 1871, **Black Heath, Tungkillo** |\n| Father | **Robert** Telfer (1835–1907) | **John** Telfer (1840–1913) & Martha Allen |\n| Married | not printed | **Robert Agnew**, 21 Dec 1892 |\n| Died | 1954 | 29 Jul 1952, Mount Gambier |\n| Page | this one | [[Susan Telfer (1871–1952)]] |\n\nThe two are distinguishable **only** by parentage and birthplace — the name and birth year\nare identical. Any reference that does not carry her parentage is ambiguous and must not be\nresolved to either woman by guesswork.\n\n## Sources\n\n1. *A Telfer Family Tree — Supplement 2008* (B3), **p.33** — \"Family of ROBERT TELFER and SUSAN\n BURTON\", child no. 4: \"Susan Telfer (1871–1954)\", and the chapter text naming\n \"Susan (b.1871 German Ck, SA)\". **LEAD ONLY** — a single printed page.",
+    "body_markdown": "# Susan Telfer of German Creek (1871–1954)\n\n> **Not the same woman as [[Susan Telfer (1871–1952)]].** Two Susans Telfer were born in\n> 1871. This page is Robert Telfer (1835–1907)'s fourth child. The other Susan — daughter of\n> John Telfer (1840–1913) and Martha Allen, born Black Heath, Tungkillo, who married Robert\n> Agnew — belongs to a different branch. Same name, same birth year, **different family**.\n\n> **SINGLE WITNESS — one source only.** Everything below rests on one printed page of\n> *A Telfer Family Tree — Supplement 2008* (B3 p.33). Book 3 is a **lead**, not a witness:\n> a civil registration is still required before any date here is treated as verified.\n> If a second independent source arrives, remove this banner and raise `source_count`.\n\n## Lifespan\n\n- **Born:** 1871 — **German Creek**, South Australia *(B3 p.33)*\n- **Died:** 1954 *(B3 p.33 lists her as 1871–1954; no place or exact date printed on the page read)*\n- **Marriage / issue:** **not printed** on the page read. None recorded here — absence of a\n record is not evidence that she never married.\n\n## Family\n\n- **Father:** [[Robert Telfer (1835–1907)]] — of *Carlowrie*, Yahl; formerly Woodlands\n- **Mother:** [[Susan Burton Telfer (1844–1924)]]\n- **Siblings (8):** [[James Robert Telfer (1866–1925)]] · [[Elizabeth Rowbotham (1868–1942)]] ·\n [[William Adam Francis Telfer (b. 1869)]] · [[Harriett Helen Telfer (1873–1929)]] ·\n [[Lindsay Burton Telfer (1875–1943)]] · [[Francis John Burton Telfer (1877–)]] ·\n [[Edith Mary Kathleen Telfer]] · [[Robert Allan Burton Telfer (1882–1940)]]\n\n## Not the same Susan Telfer as the Tungkillo woman\n\nTwo women, both Susan Telfer, both born 1871, different branches. They must never be merged.\n\n| | This page | The other woman |\n|---|---|---|\n| Born | 1871, **German Creek** | 9 May 1871, **Black Heath, Tungkillo** |\n| Father | **Robert** Telfer (1835–1907) | **John** Telfer (1840–1913) & Martha Allen |\n| Married | not printed | **Robert Agnew**, 21 Dec 1892 |\n| Died | 1954 | 29 Jul 1952, Mount Gambier |\n| Page | this one | [[Susan Telfer (1871–1952)]] |\n\nThe two are distinguishable **only** by parentage and birthplace — the name and birth year\nare identical. Any reference that does not carry her parentage is ambiguous and must not be\nresolved to either woman by guesswork.\n\n## Sources\n\n1. *A Telfer Family Tree — Supplement 2008* (B3), **p.33** — \"Family of ROBERT TELFER and SUSAN\n BURTON\", child no. 4: \"Susan Telfer (1871–1954)\", and the chapter text naming\n \"Susan (b.1871 German Ck, SA)\". **LEAD ONLY** — a single printed page.",
     "body_stripped": "> **Not the same woman as Susan Telfer (1871–1952).** Two Susans Telfer were born in\n> 1871. This page is Robert Telfer (1835–1907)'s fourth child. The other Susan — daughter of\n> John Telfer (1840–1913) and Martha Allen, born Black Heath, Tungkillo, who married Robert\n> Agnew — belongs to a different branch. Same name, same birth year, **different family**.\n\n> **SINGLE WITNESS — one source only.** Everything below rests on one printed page of\n> *A Telfer Family Tree — Supplement 2008* (B3 p.33)",
     "parents": [
       "robert-telfer-1835",
@@ -54093,7 +54093,7 @@
         "type": "Siblings",
         "names": [
           "James Robert Telfer (1866–1925)",
-          "Elizabeth Rowbotham (1868–1908)",
+          "Elizabeth Rowbotham (1868–1942)",
           "William Adam Francis Telfer (b. 1869)",
           "Susan Telfer of German Creek (1871–1954)",
           "Harriett Helen Telfer (1873–1929)",
@@ -55787,8 +55787,8 @@
       }
     ],
     "roles": [],
-    "body_markdown": "# Edith Amelia Telfer (1908–1969)\n\n**Born:** 23 August 1908, Penola, South Australia\n**Died:** 2 June 1969, Bordertown, South Australia (aged 69)\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n**Spouse:** John Watson (Jack) Okely (m. 25 July 1927, Alberton, South Australia)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Edith Amelia Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Spouse | John Watson (Jack) Okely (m. 25 Jul 1927) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Mary Irene Telfer (1910–1985)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |\n\n> **Age at death — two records, one dissenting.** The death register (Book 69A, Page 3791) gives her age as **69** at death on 2 June 1969, implying a birth about 1900. Her birth register (Book 808, Page 407) and the family register both state **23 August 1908**, which makes her **60**. The birth record is a contemporaneous registration of the event itself and is corroborated; the stated age is the lone dissenter. **Nothing on this page has been changed to force agreement** — the figure is published as its source gives it, and the difference remains on record, recorded here rather than settled.\n\n## Life Summary\n\nEdith Amelia Telfer was the fourth child and second daughter of Charles William Telfer and Amelia Curkpatrick James, born at Penola in the Grey district of South Australia on 23 August 1908. Her birth was registered in the South Australian birth register at Book 808, Page 407. She married John Watson Okely, known as Jack, on 25 July 1927 at the residence of Reverend W. C. Brooker at Alberton, South Australia; the marriage register records her father as Charles William Telfer. She died on 2 June 1969 at Bordertown in the Robe district of South Australia, and her death was registered at Book 69A, Page 3791, which records her age at death as 69. That stated age does not agree with her birth record — an age of 69 in 1969 implies a birth about 1900, while the birth register (Book 808, Page 407) and the family register both give 23 August 1908, which makes her 60. Two sources (birth register and family register) agree on 1908 and the death register's stated age dissents, so **the 1908 birth stands as published**; the stated age is recorded above with its source and no date has been altered to force them together.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 23 Aug 1908 | Born at Penola, South Australia |\n| 25 Jul 1927 | Married John Watson (Jack) Okely at Alberton, South Australia |\n| 2 Jun 1969 | Died at Bordertown, South Australia, aged 69 |\n\n## Sources\n\n- **Genealogy SA — Birth Registrations, Book/Page 808/407** (read from the online index, 11 Nov 2026): TELFER, Edith Amelia, b. 23-Aug-1908, Penola, District Grey; father Charles William TELFER, mother Amelia JAMES\n- **Genealogy SA — Marriage Registrations, Book/Page 312/242** (read from the online index, 11 Nov 2026): OKELY, John Watson m. TELFER, Edith Amelia, 25-Jul-1927, District Port Adelaide; bride's father Charles William TELFER\n- **Genealogy SA — Death Registrations, Book/Page 69A/3791** (read from the online index, 12 Nov 2026): OKELY, Edith Amelia, d. 02-Jun-1969, age 69, District Robe; husband John Watson OKELY [H] — indexed under her married surname\n- *A Telfer Family Tree — Supplement* (2008), **p.254** — family register entry: \"4. Edith Amelia TELFER, b. 23 Aug 1908 Penola, SA, d. 1969, + John Watson (Jack) OKELY, m. 25 Jul 1927, Res of Rev WC Brooker Alberton, SA\"",
-    "body_stripped": "**Born:** 23 August 1908, Penola, South Australia\n**Died:** 2 June 1969, Bordertown, South Australia (aged 69)\n**Father:** Charles Telfer (1875–1954)\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n**Spouse:** John Watson (Jack) Okely (m. 25 July 1927, Alberton, South Australia)\n\n## Family\n\n Relation  Name \n\n Self  Edith Amelia Telfer \n Father  Charles Telfer (1875–1954) \n Mother  Amelia Curkpatrick (James) Telfer (1878–1919) \n Spouse  John Watson (Jack) Okely (m. 25 Jul 1927) \n Brothe",
+    "body_markdown": "# Edith Amelia Telfer (1908–1969)\n\n**Born:** 23 August 1908, Penola, South Australia\n**Died:** 2 June 1969, Bordertown, South Australia (aged 60; the death register states 69 — see the age note)\n**Father:** [[Charles Telfer (1875–1954)]]\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n**Spouse:** John Watson (Jack) Okely (m. 25 July 1927, Alberton, South Australia)\n\n## Family\n\n| Relation | Name |\n|---|---|\n| Self | Edith Amelia Telfer |\n| Father | [[Charles Telfer (1875–1954)]] |\n| Mother | Amelia Curkpatrick (James) Telfer (1878–1919) |\n| Spouse | John Watson (Jack) Okely (m. 25 Jul 1927) |\n| Brother | [[William James Telfer (1902–1955)]] |\n| Brother | [[Charles Roy Telfer (1904–1956)]] |\n| Sister | [[Ruby Martha Telfer (1906–1998)]] |\n| Sister | [[Mary Irene Telfer (1910–1985)]] |\n| Brother | [[Eric John Telfer (1913–1963)]] |\n\n> **Age at death — two records, one dissenting.** The death register (Book 69A, Page 3791) gives her age as **69** at death on 2 June 1969, implying a birth about 1900. Her birth register (Book 808, Page 407) and the family register both state **23 August 1908**, which makes her **60**. The birth record is a contemporaneous registration of the event itself and is corroborated; the stated age is the lone dissenter. **Nothing on this page has been changed to force agreement** — the figure is published as its source gives it, and the difference remains on record, recorded here rather than settled.\n\n## Life Summary\n\nEdith Amelia Telfer was the fourth child and second daughter of Charles William Telfer and Amelia Curkpatrick James, born at Penola in the Grey district of South Australia on 23 August 1908. Her birth was registered in the South Australian birth register at Book 808, Page 407. She married John Watson Okely, known as Jack, on 25 July 1927 at the residence of Reverend W. C. Brooker at Alberton, South Australia; the marriage register records her father as Charles William Telfer. She died on 2 June 1969 at Bordertown in the Robe district of South Australia, and her death was registered at Book 69A, Page 3791, which records her age at death as 69. That stated age does not agree with her birth record — an age of 69 in 1969 implies a birth about 1900, while the birth register (Book 808, Page 407) and the family register both give 23 August 1908, which makes her 60. Two sources (birth register and family register) agree on 1908 and the death register's stated age dissents, so **the 1908 birth stands as published**; the stated age is recorded above with its source and no date has been altered to force them together.\n\n## Timeline\n\n| Date | Event |\n|---|---|\n| 23 Aug 1908 | Born at Penola, South Australia |\n| 25 Jul 1927 | Married John Watson (Jack) Okely at Alberton, South Australia |\n| 2 Jun 1969 | Died at Bordertown, South Australia (death register states aged 69; birth register gives 23 Aug 1908, so aged 60) |\n\n## Sources\n\n- **Genealogy SA — Birth Registrations, Book/Page 808/407** (read from the online index, 11 Nov 2026): TELFER, Edith Amelia, b. 23-Aug-1908, Penola, District Grey; father Charles William TELFER, mother Amelia JAMES\n- **Genealogy SA — Marriage Registrations, Book/Page 312/242** (read from the online index, 11 Nov 2026): OKELY, John Watson m. TELFER, Edith Amelia, 25-Jul-1927, District Port Adelaide; bride's father Charles William TELFER\n- **Genealogy SA — Death Registrations, Book/Page 69A/3791** (read from the online index, 12 Nov 2026): OKELY, Edith Amelia, d. 02-Jun-1969, age 69, District Robe; husband John Watson OKELY [H] — indexed under her married surname\n- *A Telfer Family Tree — Supplement* (2008), **p.254** — family register entry: \"4. Edith Amelia TELFER, b. 23 Aug 1908 Penola, SA, d. 1969, + John Watson (Jack) OKELY, m. 25 Jul 1927, Res of Rev WC Brooker Alberton, SA\"",
+    "body_stripped": "**Born:** 23 August 1908, Penola, South Australia\n**Died:** 2 June 1969, Bordertown, South Australia (aged 60; the death register states 69 — see the age note)\n**Father:** Charles Telfer (1875–1954)\n**Mother:** Amelia Curkpatrick (James) Telfer (1878–1919)\n**Spouse:** John Watson (Jack) Okely (m. 25 July 1927, Alberton, South Australia)\n\n## Family\n\n Relation  Name \n\n Self  Edith Amelia Telfer \n Father  Charles Telfer (1875–1954) \n Mother  Amelia Curkpatrick (James) Telfer (1878–1919) \n Spouse  J",
     "parents": [
       "charles-telfer-1875",
       "Amelia Curkpatrick (James) Telfer (1878–1919)"
@@ -57889,7 +57889,7 @@
     "children": [],
     "siblings": [],
     "spouses": [
-      "marian-cornish-1896"
+      "marion-cornish"
     ],
     "step_parents": [],
     "step_children": [],
@@ -59361,7 +59361,7 @@
       "james-telfer-1866",
       "john-telfer-1882",
       "maria-clara-telfer-1878",
-      "marian-cornish-1896",
+      "marion-cornish",
       "mark-telfer-1877",
       "martha-cameron-1873",
       "robert-telfer-1886",

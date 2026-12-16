@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:42:51+10:00",
+  "generated_at": "2026-12-16T15:27:23+10:00",
   "vault_dir": "/Users/marktelfer/ObsidianVault/Family History/People",
   "count": 750,
   "kinds": {
@@ -79,8 +79,8 @@
       "kind": "real"
     },
     "Agnes Parker (1853\u20131885).md": {
-      "sha256": "dce13100dd44d898030a21e90fc114a383c2d5bfb149446604dda72cf2685f59",
-      "sha256_whole": "c9c4f60ed8610661a3f072f82029764710a20a52dacd8eb340acddea8bfdc47d",
+      "sha256": "ec38942bc14671c720541e7ad2737f9ec52979fa56df73f7a34d8a8a4d804915",
+      "sha256_whole": "2b84aba94fb1f29543acc81eed9db502cc81e5bac91aa1a52eb17472a373456f",
       "kind": "real"
     },
     "Agnes Telfer (1848).md": {
@@ -784,13 +784,13 @@
       "kind": "real"
     },
     "Edith Amelia Telfer (1908\u20131969).md": {
-      "sha256": "57c1a9f95fa0b64f73cd41714405a6ab13e8c04098b2b5f7e52b6685d0d4d263",
-      "sha256_whole": "4508c5eb2b22b4a51a2471be439ac4e2b70101d7e98485d46944aa986e00d114",
+      "sha256": "576d5b7d9365c685b2e045e8daa9d7e1bc9e02e502824a411c28cea520ae337f",
+      "sha256_whole": "ea9ee131e031739553f6ff9ea6501958a1ae1f9be17bbc61ade0e07f19e2a928",
       "kind": "real"
     },
     "Edith Mary Kathleen Telfer.md": {
-      "sha256": "7f1554692735428a015ae3306bce32ede6ecfa82962e1542d9dc32c478d33c3b",
-      "sha256_whole": "96731ea202be99c996cf664ea2cb3949b77eb6f341a3fc4c22a5ec0b0b539b5a",
+      "sha256": "ca4dbafe33748ca04338f1d9f78195a8bf792d1286bff72e569c7ee6f4aca3ce",
+      "sha256_whole": "4de3117cf50cb306461dcdc6f08200662309ee0d31a686a884cf8a43ab200019",
       "kind": "real"
     },
     "Edward Albert Parker (1888\u20131939).md": {
@@ -933,9 +933,9 @@
       "sha256_whole": "4ccf0d2ed2dbfa2e8f4e823ece51b36bef1bb1f7a42df4d2fcdc31d5dfbd3d02",
       "kind": "real"
     },
-    "Elizabeth Rowbotham (1868\u20131908).md": {
-      "sha256": "ae6994972934ba6e4effeca44ccdfc1ac1c1cbfa8a6e7121dc9e674ac6f60689",
-      "sha256_whole": "7749fcb2b468a7fbaeaf17150ddbc6de30409fa2bc1bf429173b712811e44f86",
+    "Elizabeth Rowbotham (1868\u20131942).md": {
+      "sha256": "a08039b06930dfaa1d6ceba86cad3bd1b80c7a3a712a9a9afb86a414bee55060",
+      "sha256_whole": "47237aaa23fc7b835f734aba273a725b81392ed50390e17f05cf1d168167eaee",
       "kind": "real"
     },
     "Elizabeth Telfer (1841).md": {
@@ -1169,8 +1169,8 @@
       "kind": "real"
     },
     "Francis John Burton Telfer (1877\u2013).md": {
-      "sha256": "0773a92df6c5137066e3960ea3581748ccf0e2ca2508a59463f38da6673fdbe5",
-      "sha256_whole": "a28f8fbf69072d121eb2b3ad17bdf6e7ed8aa0a726d8a94a8c2f03d17c36a2d5",
+      "sha256": "1c8cb53b66a28b198d3b7741aa457ebdab7e91137b62033169832443ba27524f",
+      "sha256_whole": "fcae5bc19a26bcdd6fcffa84f436ac9f0411b75dad05e99fba1ee088d44b7cec",
       "kind": "real"
     },
     "Francis Kelson Telfer (1910\u20131953).md": {
@@ -1424,8 +1424,8 @@
       "kind": "real"
     },
     "Harriett Helen Telfer (1873\u20131929).md": {
-      "sha256": "d4d28e1f122f8750d6f8fc54312f5d327cacc0cd2227a827dced1b24fc0d966f",
-      "sha256_whole": "d66d9e7d9e034a0c7d0b5e3f239a24c7f88e4666fdf1d52fe230885d29070944",
+      "sha256": "2705c9bfa3ab7d1687f1571d6072beb8d61040e935c971617552e93bad4e5e5c",
+      "sha256_whole": "add5c53b64161d7f4b8cee6dbdf889be17def42559290a2b38947bb7da889c0e",
       "kind": "real"
     },
     "Harry Bunston.md": {
@@ -2409,8 +2409,8 @@
       "kind": "real"
     },
     "Lindsay Burton Telfer (1875\u20131943).md": {
-      "sha256": "a99a39c00c62969bc0ff854973289f39af4b5d94fcc6d435f19700f3dc19a125",
-      "sha256_whole": "d2457d55db896a4ebc45615a0af4d1bb72f8140d0f0430b732ff0270457b2d15",
+      "sha256": "3e22f3ee0bb38f5abe7b33570b8e4402940819f81e224712ab37e5e90e15ad4a",
+      "sha256_whole": "6415613262f409449b5fe202d8f89ee7730ecab7a3f4bee00c2dc627cd8d6458",
       "kind": "real"
     },
     "Lindsay Ellis Stribling (1893\u20131979).md": {
@@ -3084,8 +3084,8 @@
       "kind": "real"
     },
     "Robert Allan Burton Telfer (1882\u20131940).md": {
-      "sha256": "956c836cb78aca598468683ff26129153f2ab4f6c9fdad1d6a5f1b9846fbf5ed",
-      "sha256_whole": "e7ea219deee8ff95bebac3f0738bf2e5d72a6920388225f32fe728467aef3df1",
+      "sha256": "6b59aa823f25d7e38aadce0af3e9fea5c7c957c04ae5925385a1d41ead171970",
+      "sha256_whole": "d4c9f8088e53de19365ca93dfaa7f59e9ce36d37098c6138859844297bc9eed0",
       "kind": "real"
     },
     "Robert Dunlop Lawrie (1850\u20131917).md": {
@@ -3129,8 +3129,8 @@
       "kind": "real"
     },
     "Robert Telfer (1835\u20131907).md": {
-      "sha256": "6c8c9472e6b60baeb79bc56fe2dbc635176c64a4a46621ca75ebf02610fc3303",
-      "sha256_whole": "bfe609ee4b637009a220d897ebe7ac5e68c126d61d074ecd7d703ac8034c52a0",
+      "sha256": "115c07799ee24c38b0ac9f3338ac266f45002011ada442b3d5be605af0a03e4d",
+      "sha256_whole": "b37143888581f3952fbecc364b22770f0f5af86f818e6693a952c8d48a1b8a4a",
       "kind": "real"
     },
     "Robert Telfer Dillon (1862\u20131942).md": {
@@ -3434,8 +3434,8 @@
       "kind": "real"
     },
     "Susan Burton Telfer (1844\u20131924).md": {
-      "sha256": "9d7b775b5aa00f2adca1ace6056f8bf70136b8a29dd873022cb1f5cd81fef65c",
-      "sha256_whole": "31d769c923f57addbccc140d3462e0baeb8d1378a604ef97de0151ae2633cee6",
+      "sha256": "baa5b44df5a6cf394d822ea17d08c62da1d1665e22c4cd477008a0bcef7e37fa",
+      "sha256_whole": "4d7c04b474a5504d79a0d03cbc442cf816723dde6b0198bd9a9b6d895a6a57ff",
       "kind": "real"
     },
     "Susan Denise Lucas (b. 1972).md": {
@@ -3459,8 +3459,8 @@
       "kind": "real"
     },
     "Susan Telfer of German Creek (1871\u20131954).md": {
-      "sha256": "e90cd9530bbe9ee8aad3a35ccd73517d8f5ccd2a11510c26a8bf66338101be94",
-      "sha256_whole": "01503c58dfda28147afbd0bf47cf9ff8cdc7ce912ddf95d795f5a0eda802e1c1",
+      "sha256": "6b3f7474d2fc001e919b0b4ebf5bdd1c54bcb496265e99cef4132740fb9fe89a",
+      "sha256_whole": "44689310d72d6527b2f3c693353d05b959bad5f0f1bcec94df556227cce8351d",
       "kind": "real"
     },
     "Sydney Hugh Parker (1922\u20131964).md": {
@@ -3639,8 +3639,8 @@
       "kind": "redirect"
     },
     "William Adam Francis Telfer (b. 1869).md": {
-      "sha256": "6c4277eca227a776ee285490b2c745f98ae73ea0cdcca18377cf8dd1fad5be1d",
-      "sha256_whole": "0950b82fb2c486870102b0715829df30d4c6e0079f2effc7fbf04e42d29bf933",
+      "sha256": "8e07170bd88cd47f0f2637d645d837c11f668ad155088f3aa633ccb098d9b7b2",
+      "sha256_whole": "72516d06f984f780d9944d6fdaa248fd355a5a74f9b5480803aeac6fbfe5e6e1",
       "kind": "real"
     },
     "William Baker (1853\u20131933).md": {

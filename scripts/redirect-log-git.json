@@ -1082,9 +1082,15 @@
   },
   {
     "from": "marian-cornish",
-    "to": "marian-cornish-1896",
+    "to": "marion-cornish",
     "matched_by": "declared-rename",
     "display_name": "Marian Telfer Cornish"
+  },
+  {
+    "from": "marian-cornish-1896",
+    "to": "marion-cornish",
+    "matched_by": "declared-rename",
+    "display_name": "Marion Telfer Cornish (1901–1983)"
   },
   {
     "from": "marion-vida",

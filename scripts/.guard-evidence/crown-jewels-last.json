@@ -1,13 +1,19 @@
 {
-  "checkedAt": "2026-12-15T23:42:46.932Z",
+  "checkedAt": "2026-12-16T05:27:47.684Z",
   "status": "CLEAN",
   "baseline": "HEAD:src/data/people.json",
   "people": {
-    "before": 730,
+    "before": 732,
     "after": 732
   },
   "crownJewelsChecked": 6,
-  "renames": [],
+  "renames": [
+    {
+      "from": "marian-cornish-1896",
+      "to": "marion-cornish",
+      "name": "Marion Telfer Cornish (1901–1983)"
+    }
+  ],
   "failures": [],
   "warnings": []
 }
