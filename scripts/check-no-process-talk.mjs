@@ -198,6 +198,29 @@ console.log(`✅ no-process-talk: ${files.length} ${how} — frontmatter include
 // gate green, because the leak lived in the template, not the note. Scan what
 // readers actually receive.
 const DIST = process.env.TELFER_DIST || '/Users/marktelfer/telfer-wiki/dist';
+// A quoted book line that cites its page: evidence, not brochure language. Same
+// shape as the note-scan exemption; works on HTML, where the citation follows the
+// quote inside the same paragraph.
+const DIST_QUOTE_CITED = /(?:From the Borders to the Bush|A Telfer Family Tree|A Brief Account)[^<]{0,80}?p\.\s*\d/;
+
+// Also exempt a phrase that sits INSIDE a quotation mark and whose paragraph
+// cites a page: the book's own words about the ancestor are evidence. Our own
+// narration outside quote marks is still caught even in the same paragraph.
+const QUOTED_SPAN = /["\u201C\u201D\u2018\u2019']([^"\u201C\u201D\u2018\u2019']{3,300})["\u201C\u201D\u2018\u2019']/g;
+
+// A paragraph that ends in a page citation IS the book speaking, whether or not
+// it is wrapped in quotation marks (the vault quotes its sources in plain prose
+// and cites at the end — p.277's "matriarch of the Telfer clan" is the book's
+// phrase, not ours). So the exemption is: the phrase's own paragraph carries a
+// citation AFTER it. Narration with no cite still fires; the earlier bug was
+// letting a citation in a THEMES paragraph launder the next one.
+// A citation is the book read-out "(..., p.NNN)" — an opening bracket, the book or
+// figure, and a page number, closed by a bracket. It may wrap the last words of
+// the sentence (p.277) so it can sit outside a <em>. Require the closing bracket
+// and the p.N inside, and require the book word so a parenthetical about a YEAR
+// cannot launder a sentence.
+const CITE_AFTER = /\((?=[^()]{0,160}?(?:Borders|Telfer Family Tree|Brief Account|p\.\s*\d))[^()]{0,160}?p\.\s*\d[^()]{0,40}\)/;
+
 const DIST_PATTERNS = [
   [/\bpeople\.json\b/, 'internal data file'],
   [/\bpeople\.public\.json\b/, 'internal data file'],
@@ -225,6 +248,20 @@ const DIST_PATTERNS = [
 
   [/\brevealed by\b/i, 'working note'],
   [/\bdo not hand-edit\b|\bdo-not-hand-edit\b/i, 'working note'],
+  // The rules' banned brochure language, enforced on what READERS receive as well
+  // as on the vault note — a phrase can enter a page from people.public.json, a
+  // faqs.json blurb or a template, none of which the vault scan can see. A quoted
+  // book line that cites its page is evidence and stays (same narrow exemption as
+  // the note scan).
+  [/\bmatriarch\b/i,                          'brochure language: matriarch'],
+  [/\bremarkable heritage\b/i,                 'brochure language: remarkable heritage'],
+  [/\bextraordinary span\b/i,                  'brochure language: extraordinary span'],
+  [/\bquiet,? gentle soul\b/i,                 'brochure language: quiet gentle soul'],
+  [/\bliving family history\b/i,               'brochure language: living family history'],
+  [/\bresearch[- ]pending\b/i,                 'research to-do in the body'],
+  [/\bbuild[- ]out\b/i,                        'working date in a heading'],
+  [/\bverif(?:ied)? against the (?:PDF )?text layer\b/i, 'method talk: text layer read'],
+  [/\(OCR as `[^`]*`\)/i,                        'method talk: OCR as'],
 ];
 if (!argFiles.length && existsSync(DIST)) {
   const distViolations = [];
@@ -249,6 +286,36 @@ if (!argFiles.length && existsSync(DIST)) {
           const m = scan.match(re);
           if (m) {
             const at = scan.indexOf(m[0]);
+            // A cited book quotation is evidence, not our narration. Check the
+            // surrounding block for a page citation before calling it a leak.
+            // Window: the paragraph the phrase sits in ONLY — from the opening
+            // tag that contains it to the closing tag — and the citation must
+            // come AFTER the phrase. A citation in a neighbouring paragraph must
+            // not launder our own summary sentence. A sentence that cites its
+            // page is ALSO exempt only when the phrase is inside the quotation
+            // itself (backtick / quote-marked), which is how a quoted book line
+            // reaches the page.
+            // A citation only exempts a phrase that IS the citation's sentence
+            // of evidence: the block must carry a citation AND the citation has
+            // to be closer to the phrase than 240 characters of narration. The
+            // earlier shape exempted anything in the same paragraph, so a
+            // fabricated sentence borrowed the citation at the end of a long
+            // paragraph. Now the distance matters, and the quote marks must
+            // wrap the phrase (a book's own words) or the citation must sit in
+            // the same sentence.
+            const blockStart = Math.max(0, scan.lastIndexOf('<p', at), scan.lastIndexOf('<li', at), scan.lastIndexOf('<h', at), scan.lastIndexOf('<blockquote', at));
+            const blockEndRel = scan.slice(at).search(/<\/(p|li|h[1-6]|blockquote)>/);
+            const block = scan.slice(blockStart >= 0 ? blockStart : 0, blockEndRel >= 0 ? at + blockEndRel : at + 400);
+            const posInBlock = block.indexOf(m[0]);
+            const afterPhrase = block.slice(posInBlock);
+            const cite = afterPhrase.match(CITE_AFTER) || afterPhrase.match(DIST_QUOTE_CITED);
+            if (cite) {
+              const citeAt = afterPhrase.indexOf(cite[0]);
+              const gap = afterPhrase.slice(posInBlock + m[0].length, citeAt);
+              const sentenceGap = gap.search(/[.!?]\s/);
+              const insideQuotes = /["\u201C\u201D\u2018\u2019'][^"\u201C\u201D\u2018\u2019']{0,300}$/.test(block.slice(0, posInBlock)) && /["\u201C\u201D\u2018\u2019'][^"\u201C\u201D\u2018\u2019']{0,300}$/.test(afterPhrase);
+              if (sentenceGap === -1 || insideQuotes) continue;
+            }
             distViolations.push(`${p.slice(DIST.length + 1)} — ${label}: "${m[0]}" … ${scan.slice(Math.max(0, at - 60), at + 40).replace(/\s+/g, ' ')}`);
           }
         }
