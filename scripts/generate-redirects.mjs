@@ -758,6 +758,17 @@ for (const p of people) {
       MIDDLE_NAME_WITHHELD.push({ alias: from, holders: group.map((g) => g.slug), why: 'ambiguous' });
       continue;
     }
+    // A bare first+last shared by more than one person belongs to the
+    // disambiguation page (generate-disambiguation.mjs), never to one person.
+    // The _aliasBuckets key includes the year, so a bare shape ("adam-telfer")
+    // never matched its bucket and was emitted anyway — shadowing the chooser
+    // page (john-telfer 2026-12-16: 6 Johns, _redirects sent readers to a
+    // different man, b.1918). Decision: Mark, 2026-09-20 — ambiguous bare name
+    // gets a chooser page, the build does not guess.
+    if (ambiguousBareNames.has(from)) {
+      MIDDLE_NAME_WITHHELD.push({ alias: from, holders: [...(bareClaims.get(from) || [])], why: 'ambiguous bare name — disambiguation page owns it' });
+      continue;
+    }
     if (filteredRedirects.some((r) => r.from === from)) continue;
     filteredRedirects.push({ from, to: p.slug, display_name: p.slug, reason: 'middle-name-canonical', order: 'middle-name' });
     MIDDLE_NAME_ALIASES.push({ from, to: p.slug });
