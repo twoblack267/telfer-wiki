@@ -108,7 +108,7 @@ if (args.includes('--selftest')) {
     '<html><body>',
     '<div class="prose prose-sm max-w-none wiki-content"><div><p>',
     'William Telfer (1811–?) was <a class="wiki-link" href="/people/x/">Ann (1894–?)</a>.',
-    '</p><table><tr><td>Annabel Doris Stribling 1894–? (m. John)</td></tr></table>',
+    '</p><table><tr><td>Annabel Doris Stribling 1888–? (m. John)</td></tr></table>',
     '<div class="child-facts"><span>Child (1901–?)</span></div>',
     '<dl><dt class="kv-label">Son</dt><dd class="kv-value">Bob (1915–?)</dd></dl>',
     '</div></div>',
@@ -127,6 +127,31 @@ if (args.includes('--selftest')) {
   const leaked = ['1811–?', '1894–?', '1901–?', '1915–?'].filter(s => masked.includes(s));
   if (leaked.length) {
     console.error(`✗ selftest: vault text survived the mask: ${leaked.join(', ')}`);
+    ok = false;
+  }
+  // SECOND FIXTURE — same regions, but OUTSIDE the wiki-content article, which
+  // is where they actually render when vault text escapes the body (kv rows,
+  // child rosters, markdown table cells). Without this, every fragment sits
+  // inside the article div and the depth-aware body mask hides them all, so a
+  // broken per-region mask still passes (proven: deleting the <td> mask passes).
+  const FIXTURE_OUTER = [
+    '<html><body>',
+    '<a class="wiki-link" href="/people/y/">Ann (1894–?)</a>',
+    '<dl><dt class="kv-label">Son</dt><dd class="kv-value">Bob (1915–?)</dd></dl>',
+    '<div class="child-facts"><span>Child (1901–?)</span></div>',
+    '<table><tr><td>Annabel Doris Stribling 1888–? (m. John)</td></tr></table>',
+    '<span class="text-xs">(1874–?)</span>',
+    '</body></html>',
+  ].join('\n');
+  const maskedOuter = maskVaultText(FIXTURE_OUTER);
+  if (!maskedOuter.includes('(1874–?)')) {
+    console.error('✗ selftest: the mask swallowed generated chrome on the outer fixture');
+    ok = false;
+  }
+  const leakedOuter = [['wiki-link', '1894–?'], ['kv-value', '1915–?'], ['child-facts', '1901–?'], ['td', '1888–?']]
+    .filter(([, x]) => maskedOuter.includes(x)).map(([k, x]) => `${k}: ${x}`);
+  if (leakedOuter.length) {
+    console.error(`✗ selftest: per-region mask missed vault text outside the article — ${leakedOuter.join(', ')}`);
     ok = false;
   }
   if (!ok) process.exit(1);
