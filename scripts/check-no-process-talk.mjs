@@ -274,6 +274,8 @@ const DIST_PATTERNS = [
   [/\bbeing researched\b/i,                     'research to-do in the body'],
   [/\bcross-referenced\b/i,                     'method talk: cross-referenced'],
   [/\bSourcing:\*\*/,                           'method heading: Sourcing'],
+  [/Sourcing notes and disputes/,                 'method heading: Sourcing notes'],
+  [/Cross-reference verdict/,                     'method heading: Cross-reference'],
 ];
 // Two passes, two moments. The vault pass runs prebuild (before astro writes
 // dist). The HTML pass MUST run on the NEWLY BUILT pages, so it is a postbuild
