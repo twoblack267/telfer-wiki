@@ -129,14 +129,16 @@ if (!existsSync(root)) {
 
 // A file argument is how the self-test exercises the gate on a scratch file.
 // Without it the gate scans the vault, which is the real job.
-const argFiles = process.argv.slice(2);
+const DIST_ONLY = process.argv.includes('--dist-only');
+const argFiles = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const files = argFiles.length
   ? argFiles
   : execSync(`find "${root}" -name '*.md'`, { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
 
 const violations = [];
 
-for (const file of files) {
+const filesToScan = DIST_ONLY ? [] : files;
+for (const file of filesToScan) {
   const rel = file.startsWith(root) ? file.slice(root.length + 1) : file;
   if (EXEMPT.some(e => rel.includes(e))) continue;
   if (EXEMPT_DIRS.some(d => rel.startsWith(d + '/'))) continue;
@@ -262,8 +264,25 @@ const DIST_PATTERNS = [
   [/\bbuild[- ]out\b/i,                        'working date in a heading'],
   [/\bverif(?:ied)? against the (?:PDF )?text layer\b/i, 'method talk: text layer read'],
   [/\(OCR as `[^`]*`\)/i,                        'method talk: OCR as'],
+  // Provenance is welcome; the NAME of the digitising tool is not. A reader
+  // wants "the digitised text of From the Borders to the Bush, line 16719",
+  // not "OCR ref line 16719". Fires bare, exempted when the paragraph cites a
+  // page (the same narrow rule that protects a quoted book line). The
+  // how-this-works and downloads pages describe the archive's own method in the
+  // abstract and are exempt — that is the subject of those pages, not narration.
+  [/\bOCR\b/,                                   'method talk: OCR'],
+  [/\bbeing researched\b/i,                     'research to-do in the body'],
+  [/\bcross-referenced\b/i,                     'method talk: cross-referenced'],
+  [/\bSourcing:\*\*/,                           'method heading: Sourcing'],
 ];
-if (!argFiles.length && existsSync(DIST)) {
+// Two passes, two moments. The vault pass runs prebuild (before astro writes
+// dist). The HTML pass MUST run on the NEWLY BUILT pages, so it is a postbuild
+// gate, not a prebuild one: run prebuild while dist is yesterday's and a page
+// that WAS fixed still fails forever (the build cannot proceed to replace it).
+// `--dist-only` runs just the HTML pass; plain `npm run build` runs both in
+// order. TELFER_SKIP_DIST=1 lets the build's own postbuild pass be the only one.
+const SKIP_DIST = process.env.TELFER_SKIP_DIST === '1';
+if ((DIST_ONLY || !argFiles.length) && existsSync(DIST) && !SKIP_DIST) {
   const distViolations = [];
   const walk = (dir) => {
     for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -282,7 +301,12 @@ if (!argFiles.length && existsSync(DIST)) {
         // (2026-10-20)"; publishing that title is correct. The href is left in
         // place so a link to a working note (work/Leads.md) still fires.
         const scan = body.replace(/(<a\b[^>]*>)[\s\S]*?(<\/a>)/gi, '$1$2');
+        // The two pages whose subject IS the method: how-this-works explains
+        // how a fact is written, downloads describes the OCR'd edition. Naming
+        // the tool there is the content, not a leak; no other page gets this.
+        const methodPage = /\/(how-this-works|downloads)\/index\.html$/.test(p);
         for (const [re, label] of DIST_PATTERNS) {
+          if (methodPage && /method talk/.test(label)) continue;
           const m = scan.match(re);
           if (m) {
             const at = scan.indexOf(m[0]);
