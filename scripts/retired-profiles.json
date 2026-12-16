@@ -286,5 +286,11 @@
     "reason": "DUPLICATE PROFILE — one man, two published pages. John Roland Telfer (1882-1975) and Roland John Telfer (1882-1975) share birth 20 January 1882 at Tantanoola, death 1975, parents John Telfer (1840-1913) and Martha Clara Henstridge, and the same 22-name sibling set. From the Borders to the Bush p.265 prints him as Roland John Telfer; the surviving roland-telfer profile carries the vault note in that name. Detected during the 16 Dec 2026 audit: verify-duplicate-identity.mjs keys on first_name so a name-order variant (John vs Roland) evaded it. The person is unchanged; only the duplicate page is withdrawn.",
     "replaced_by": "roland-telfer",
     "display_name": "John Roland Telfer"
+  },
+  "john-roland-telfer": {
+    "retired": "2026-12-16",
+    "reason": "DUPLICATE PROFILE (old slug of the retired duplicate) - one man, two published pages. John Roland Telfer (1882-1975) and Roland John Telfer (1882-1975) share birth 20 January 1882 at Tantanoola, death 1975, parents John Telfer (1840-1913) and Martha Clara Henstridge, and the same 22-name sibling set. From the Borders to the Bush p.265 prints him as Roland John Telfer; the surviving roland-telfer profile carries the vault note in that name. The john-roland-telfer slug was never published, so it must still be redirected to the surviving profile rather than 404.",
+    "replaced_by": "roland-telfer",
+    "display_name": "John Roland Telfer"
   }
 }

@@ -154,9 +154,35 @@ function refreshTarget(slug) {
   return m[1].replace(/^https?:\/\/[^/]+/, '').replace(/^\/people\//, '').replace(/\/$/, '');
 }
 
+// ── 1b. DISAMBIGUATION GATE (2026-12-16) ─────────────────────────────────────
+// A bare name that can mean MORE THAN ONE person gets a chooser page, and the
+// build does not guess which one the reader wanted. Mark's ruling, 2026-09-20.
+// The redirect list is consulted at the edge BEFORE static files, so an alias
+// here silently shadows the chooser page and sends the reader to one arbitrary
+// namesake. That bug was fixed in generate-redirects.mjs (c66cc4f) for the
+// build-time emitter, but this file replays redirect-log-git.json with no such
+// check — leaving five real ambiguities (isabella-telfer, john-lawrie,
+// murray-telfer, william-baker, inez-dillon) 301ing over their chooser pages.
+// Gate on the built artefact, not on a name heuristic: if dist holds a chooser
+// page at that slug, the URL belongs to the chooser, not to the alias map.
+function isChooserPage(slug) {
+  const p = path.join(DIST, 'people', slug, 'index.html');
+  if (!fs.existsSync(p)) return false;
+  const head = fs.readFileSync(p, 'utf-8').slice(0, 4000);
+  return /— which one\?|<title>[^<]*which one\?/i.test(head);
+}
+
 const items = [];
 const dropped = [];
+const shadowedChooser = [];
 for (const [from, to] of aliasMap) {
+  if (isChooserPage(from)) {
+    // Chooser page wins. Withholding the redirect is the fix; ordering would
+    // not help because edge redirects outrank static files.
+    shadowedChooser.push(`${from} -> ${to} (chooser page owns /people/${from}/)`);
+    console.log(`   ⚠️  chooser page owns /people/${from}/ — withholding redirect to ${to}`);
+    continue;
+  }
   let dest = to;
   for (let hop = 0; hop < 5 && dest; hop++) {
     const nxt = refreshTarget(dest);
@@ -185,6 +211,10 @@ if (!items.length) die('no valid redirect pairs — refusing to publish an empty
 items.sort((a, b) => a.redirect.source_url.localeCompare(b.redirect.source_url));
 
 console.log(`alias pairs:   ${items.length}`);
+if (shadowedChooser.length) {
+  console.log(`chooser-owned: ${shadowedChooser.length} (ambiguous bare name — chooser page wins)`);
+  for (const d of shadowedChooser) console.log(`   ${d}`);
+}
 if (dropped.length) {
   console.log(`dropped:       ${dropped.length} (destination not a live page)`);
   for (const d of dropped.slice(0, 10)) console.log(`   ${d}`);

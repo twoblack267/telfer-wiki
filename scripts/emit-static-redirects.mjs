@@ -116,6 +116,19 @@ const lines = [
 let emitted = 0;
 const dropped = [];
 const seenFrom = new Set();
+const chooserOwned = [];
+
+// DISAMBIGUATION GATE (2026-12-16). Same hole as emit-cloudflare-redirects.mjs:
+// this emitter replays the alias logs with no ambiguity check, so a bare name
+// that owns a chooser page in dist still gets a 301 rule, and _redirects
+// outranks static files on the host. Mark's ruling (2026-09-20): an ambiguous
+// bare name belongs to the chooser page — the build does not guess.
+function isChooserPage(slug) {
+  const f = path.join(DIST, 'people', slug, 'index.html');
+  if (!fs.existsSync(f)) return false;
+  const head = fs.readFileSync(f, 'utf-8').slice(0, 4000);
+  return /— which one\?|<title>[^<]*which one\?/i.test(head);
+}
 
 for (const r of redirects) {
   if (!r || typeof r.from !== 'string' || typeof r.to !== 'string') continue;
@@ -124,6 +137,11 @@ for (const r of redirects) {
 
   const isPeople = r.is_people !== false;
   const fromPath = isPeople ? `/people/${from}/` : `/${from}/`;
+
+  if (isPeople && isChooserPage(from)) {
+    chooserOwned.push(`${from} (chooser page owns ${fromPath})`);
+    continue;
+  }
 
   // Follow the chain. Max 6 hops — a longer chain is a broken alias loop, not a rename.
   let hops = 0;
@@ -165,8 +183,9 @@ lines.push('');
 
 fs.writeFileSync(path.join(DIST, '_redirects'), lines.join('\n'));
 
+for (const d of chooserOwned) console.log(`  ⚠️  chooser page owns ${d} — no rule emitted`);
 for (const d of dropped) console.log(`  ⛔ DROP ${d}`);
-console.log(`\n🔀 ${emitted} real 301(s) written to dist/_redirects (${dropped.length} dropped)`);
+console.log(`\n🔀 ${emitted} real 301(s) written to dist/_redirects (${dropped.length} dropped, ${chooserOwned.length} chooser-owned)`);
 if (emitted === 0) {
   console.log('   ⚠️  zero 301s emitted — every alias is still a 200 interstitial.');
 }
