@@ -124,10 +124,37 @@ try {
 }
 
 // ── downscale so the local 12B can chew it comfortably ─────────────────────
+// Card tk-0092b8cae30d (2026-12-18): `sips -Z 1280` scales the LONGEST edge to
+// 1280. A full-page person screenshot is 1280x12593, so that crushed it to
+// 130x1280 — a 100:1 reduction in which a 120px footer image is 9px tall. The
+// vision model then "saw" a broken placeholder that does not exist (all 6 <img>
+// on the page were HTTP 200, decoded, and the footer fig image pixel-matched
+// the live asset). Judge at width 1280 instead, and if that is still too tall
+// for the model, slice the tall page into tiles so each is legible.
 const { execFileSync } = await import('node:child_process');
 const smallJpg = `${base}-small.jpg`;
+const raw = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', shotPath], { encoding: 'utf8' });
+const dims = (name) => Number((raw.match(new RegExp(`${name}:\\s*(\\d+)`)) || [])[1]) || 0;
+const shotW = dims('pixelWidth');
+const shotH = dims('pixelHeight');
+const MAX_EDGE = 4000; // keep tiles legible for the 12B
+const targetW = Math.min(shotW || 1280, 1280);
+const targetH = shotW ? Math.round((shotH / shotW) * targetW) : shotH;
 try {
-  execFileSync('sips', ['-Z', '1280', '-s', 'format', 'jpeg', shotPath, '--out', smallJpg], { stdio: 'ignore' });
+  if (targetH <= MAX_EDGE) {
+    // scale by WIDTH (--resampleWidth), never the longest edge
+    execFileSync('sips', ['--resampleWidth', String(targetW), '-s', 'format', 'jpeg', shotPath, '--out', smallJpg], { stdio: 'ignore' });
+  } else {
+    // tall page: tile it so every band stays readable
+    const tiles = Math.ceil(targetH / MAX_EDGE);
+    const bandH = Math.ceil((shotH || targetH) / tiles);
+    for (let i = 0; i < tiles; i++) {
+      const out = `${base}-tile${i}.jpg`;
+      execFileSync('sips', ['-c', String(bandH), String(shotW), '--cropOffset', String(i * bandH), '0',
+        '-s', 'format', 'jpeg', shotPath, '--out', out], { stdio: 'ignore' });
+    }
+    execFileSync('cp', [shotPath, smallJpg]);
+  }
 } catch {
   execFileSync('cp', [shotPath, smallJpg]);
 }
@@ -143,7 +170,9 @@ BROKEN_PLACEHOLDERS: <number of broken-image icons, empty grey boxes, or blank g
 DESCRIBE_PLACEHOLDERS: <one line per broken/blank area: where on the page it is, and what caption sits beside it>
 CONFIDENCE: <high|medium|low>
 
-If you can see no photographs at all, answer VISIBLE_PHOTOS: 0. Be literal and terse.`;
+If you can see no photographs at all, answer VISIBLE_PHOTOS: 0. Be literal and terse.
+
+IMPORTANT: if the picture is a very tall, narrow page you are looking at a reduced view — a thumbnail-sized square image is NOT a placeholder. Only call something broken if you can see a broken-image icon or a genuinely empty box with a caption beside it.`;
 
 console.log(`   asking ${VISION_MODEL} what it can see…`);
 const started = Date.now();
