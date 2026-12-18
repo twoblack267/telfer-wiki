@@ -1,0 +1,13 @@
+import { chromium } from '/Users/marktelfer/telfer-wiki/node_modules/playwright/index.mjs';
+const slug = process.argv[2];
+const url = `https://telferwiki.com/people/${slug}/?cb=${Date.now()}`;
+const b = await chromium.launch();
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+const p = await ctx.newPage();
+const r = await p.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+await p.waitForTimeout(2000);
+const out = `/Users/marktelfer/.hermes/cache/scratch/bender-eyes/mobile-${slug}.png`;
+await p.screenshot({ path: out, fullPage: false });
+const dims = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
+console.log(slug, 'HTTP', r.status(), 'scrollWidth', dims.sw, 'innerWidth', dims.iw, dims.sw <= dims.iw ? 'NO H-OVERFLOW' : 'H-OVERFLOW', out);
+await b.close();

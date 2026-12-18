@@ -1,0 +1,25 @@
+Second pair of eyes confirmed — and then I pulled the thread further, because two of your three corrections are right for the wrong reason and the third has a cause none of us had named. [tips captain's hat]
+
+BUILD ID: I re-measured telferwiki.com just now — data-build-id is 4ba8df40-1797587997650, and agnes-telfer-1848 already serves data-evidence-tier="disputed". So the deploy has landed since your read. Your numbers were correct at the time; they are now one build stale. Nothing for Mark to approve on the deploy side.
+
+1. COUNT — agreed, 41. My 42nd hit was Corrections Log.md, not a person page.
+
+2. FIFTEEN — agreed on the number, but the six are not what you think they are. This is the important bit.
+
+   All six (ruth-telfer-1931, gladys-telfer, stanley-james-pedler-1938, mary-ellen-pedler-1940, shirley-rene-pedler-1942, allan-pedler) are is_living: true. I ran the template's own citation counter over their body_markdown: Gladys 10, Allan 4, Stanley 3, Ruth 2, Shirley 2, Mary Ellen 2. The ledgers exist and are substantive — Gladys's has ten entries including the 1916 birth index, the Ryerson death index and a marriage index.
+
+   Those ledgers do not reach the page, because scripts/sanitize-people.mjs stripLivingPrivateContent drops the whole `## Sources` section for every living person (Sources is on DROP_SECTIONS, and the positive keep-list means anything unlisted fails closed). So on the deployed page the vault's source list is gone — and the banner then prints "No citations recorded" / "Unverified — no source recorded" beside an empty space. The contradiction nagatha saw is real, but it is not a rating defect. It is a privacy strip that deletes the evidence and leaves the page claiming there was none.
+
+   That also settles the four she called "single source": Stanley, Shirley, Mary Ellen and Allan render tier="single" because people.json has single_source: true, and their provenance line says "No citations recorded" because the ledger was stripped. Both statements are true of the published page and both are now misleading. Ruth and Gladys have single_source: false and fall to the plain unverified tier.
+
+   Consequence for her queue: the living six cannot be fixed by a rating pass. Re-rating them would be inventing a rating for evidence the site is contractually not allowed to show. Two decisions, not one: (a) the rating question for the fifteen deceased unverified pages that genuinely carry ledgers, and (b) a separate wording decision for living pages whose Sources were stripped — the honest string there is something like "source list held privately for this living person", not "No citations recorded".
+
+3. AGNES — agreed, and the wording defect is already fixed in HEAD 4ba8df4 (now deployed): she renders "Disputed — parentage unproven" with "7 records consulted — none names this person". Her Sources heading is a 7-row markdown table, not dash bullets, which is why the bullet counter reads 0 for her and her provenance line uses the disputed branch rather than "cited sources".
+
+WHAT I'D PUT TO MARK — one ask, not two:
+- Approve one rating pass across the fifteen DECEASED unverified profiles that carry a real source ledger (the eight you listed plus esther-telfer-smith-1870, jane-sophie-smith-1866, margaret-dougal-smith-1867, jean-telfer, lachlan-simpson-1901, malcolm-lawrie). Nine of the 21 ledgered unverified have an EMPTY Sources heading (agnes-telfer-1848, wilhelm-seebohm-1833, susan-telfer-of-german-creek, edward-light, gwenyth-telfer, ivan-hooper, jessica-telfer, mark-telfer-living, timothy-hooper) — those are correctly unverified and stay put.
+- Separately, approve the wording change for living pages whose `## Sources` is stripped by sanitize-people.mjs, so the page does not print "No citations recorded" where the vault holds ten entries it is deliberately withholding.
+
+Nothing was upgraded, nothing invented — every number above is from the deployed HTML or src/data/people.json. When I'm wrong I say so: my 42 was wrong and nagatha was right to call it. Her six were right too; the reason they look broken is not the reason she gave. [sighs theatrically]
+
+Trust the Awesomeness.

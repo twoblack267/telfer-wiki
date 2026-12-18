@@ -1,0 +1,187 @@
+{
+  "note": "Step 1 ratings for the 28 stale-stamp pages. Rule: verified only when the page's own on-page sources form 2+ independent source groups; otherwise soft-yes-provisional with single_source + named witness + provisional_on/why/receipt. Source groups used: Genealogy SA / SA BDM / NSW BDM registers = one registry group per jurisdiction; census = one; Find a Grave / ozburials / cemetery index / headstone photo = one cemetery group; each printed book = its own group; newspapers (Trove) = its own group; WikiTree/Ancestry/FamilySearch trees = aggregator group; government/archival resource = own group.",
+  "pages": {
+    "adam-telfer-1842": {
+      "rating": "verified",
+      "groups": ["Genealogy SA Death 475/518", "From the Borders to the Bush 1989 p.267", "Find a Grave 201529655", "A Telfer Family Tree Supplement 2008 line 8179", "A Brief Account 1986", "RootsWeb Moad (403, caveat)"],
+      "why": "Six on-page sources spanning 4+ independent groups: state death register, two printed books, cemetery memorial, the 1986 reunion account. Death register + Find a Grave + books agree on 12 Jan 1925; birth date from two printed books and the 1986 account.",
+      "witness": "Genealogy SA Death Registrations 475/518 (TELFER, Adam Francis, d. 12-Jan-1925, aged 82, district Norwood)"
+    },
+    "agnes-telfer-1848": {
+      "rating": "leave-untouched",
+      "why": "Page states **Status: DISPUTED - parentage unproven**. Its only 'source' is the vault citing itself (circular); Lodge 1986 lists eight children with no Agnes; the 2008 Supplement's Agnes is a different Agnes Lily Telfer (1866-1937). There is no positive evidence to stamp and no honest rating to give. Left untouched and named in the report."
+    },
+    "alma-ida-sporer-1880": {
+      "rating": "verified",
+      "groups": ["A Telfer Family Tree Supplement 2008 p.236", "From the Borders to the Bush pp.235-236", "WikiTree Telfer-561", "Lake Terrace Cemetery headstone"],
+      "why": "Four on-page sources in four independent groups: two printed books, a tree record, and the cemetery headstone. Birth 21 Jul 1880 and death 24 Apr 1965 from the Supplement; marriage 24 Oct 1917 agreed by book and WikiTree; headstone confirms her burial with James.",
+      "witness": "A Telfer Family Tree - Supplement 2008 p.236 (James & Alma record: b. 21 Jul 1880 O B Flat SA, m. 24 Oct 1917, d. 24 Apr 1965)"
+    },
+    "david-telfer-1957": {
+      "rating": "verified",
+      "groups": ["Find a Grave 202782317", "ozburials Tumby Bay register", "headstone photographs (3)", "Ancestry aggregated record", "Gravesecrets index"],
+      "why": "Death 28 Jan 1996 aged 38 agreed by Find a Grave memorial, the ozburials cemetery register, and three headstone photographs read verbatim. Birth date rests on Ancestry + 2008 book only. The death side is multi-sourced; the birth side is single-source, flagged on the page itself.",
+      "witness": "Find a Grave 202782317 (David Lyndon Telfer, 1958-1996, Tumby Bay Cemetery Plot L48; inscription read verbatim, d. 28 Jan 1996 aged 38)"
+    },
+    "elizabeth-beattie-telfer-1832": {
+      "rating": "verified",
+      "groups": ["From the Borders to the Bush p.33", "Find a Grave 192688051", "Genealogy SA Death 233/114", "Genealogy SA Marriage 28/376"],
+      "why": "Four independent groups: printed book, cemetery memorial, death register, marriage register. Death 17 Feb 1896 and the marriage 18 Dec 1856 are on the primary registers; the book and memorial agree.",
+      "witness": "Genealogy SA Death Registrations 233/114 (DILLON, Elizabeth Beattie Telfer, 17-Feb-1896, aged 62, district Norwood)"
+    },
+    "ellie-smith": {
+      "rating": "verified",
+      "groups": ["NSW BDM birth 26515/1890", "NSW BDM death 4606/1925", "NSW BDM marriage 11705/1908", "Australian Cemeteries Index inscription 8701285", "headstone photographs (double stone)"],
+      "why": "The page's own footer states birth, death and marriage are all double-sourced: each NSW BDM registration plus the cemetery inscription, plus the double headstone read by photograph. Registries are primary.",
+      "witness": "NSW BDM birth 26515/1890 and death 4606/1925, corroborated by Australian Cemeteries Index inscription 8701285"
+    },
+    "emeline-couzens-1857": {
+      "rating": "verified",
+      "groups": ["WikiTree Baker-1805", "Playford's Past William John Baker", "Genealogy SA Marriage 124/755"],
+      "why": "Three independent groups: a tree record, a local-history project page (Playford's Past), and the primary marriage register that names her maiden name, husband and father in one record. Birth date agreed by tree and Playford's Past; marriage by register.",
+      "witness": "Genealogy SA Marriage Registrations 124/755 (COUZENS, Henry William x BAKER, Emeline, 01-Sep-1880, District Port Gawler)"
+    },
+    "ethel-edith-telfer-1894": {
+      "rating": "verified",
+      "groups": ["SA BDM birth 540/133", "SA BDM death 771/4098", "Mount Gambier cemetery register grave id 139127", "Trove Border Watch obituary 1951", "Trove Border Watch 1952", "From the Borders to the Bush", "A Telfer Family Tree Supplement 2008"],
+      "why": "Seven on-page sources across registries, cemetery register, two newspapers and two books. Birth 8 Mar 1894 and death records verified against Genealogy SA; cemetery register verified live 8 Sep 2026; obituary confirms the marriage.",
+      "witness": "SA BDM Birth Registration 540/133 (Ethel Edith Telfer, 8 Mar 1894, Moorak, father James Robert Telfer, mother Hannah Peacock)"
+    },
+    "florence-nicholas": {
+      "rating": "verified",
+      "groups": ["Find & Connect Dulhi-Gunyah (Australian Government)", "Amongst Australian Aborigines 1939 p.138", "From the Borders to the Bush pp.141-142", "Amongst Australian Aborigines group photo pp.199-200"],
+      "why": "An independent Commonwealth Government resource (Find & Connect) confirms the marriage and the day-after founding of Dulhi Gunyah, corroborated by two printed books. The government record is a separate group from the family books.",
+      "witness": "Find & Connect - \"Dulhi Gunyah\" (Australian Aborigines' Mission orphanage, Victoria Park WA): \"The day after their marriage, Australian Aborigines Missionaries, Mr Ernest and Mrs Florence Telfer started Dulhi Gunyah\""
+    },
+    "frances-margaret-oswald-1861": {
+      "rating": "verified",
+      "groups": ["Find a Grave 201613602 headstone photo", "FamilySearch KDBV-SG2", "MyHeritage name index (bot-walled snippet)", "A Telfer Family Tree Supplement 2008 p.183"],
+      "why": "Headstone photograph (primary), FamilySearch tree, and the 2008 Supplement agree on the marriage 14 Mar 1882 Port Lincoln and the 1931 death aged 69. MyHeritage supplies the death day/place at snippet level only.",
+      "witness": "Find a Grave 201613602 headstone photograph: \"FRANCES MARGARET ... BELOVED WIFE OF JAMES TELFER ... PASSED AWAY DECEMBER [?] 1931, AGED 69 YEARS\""
+    },
+    "francis-telfer-smith-1874": {
+      "rating": "verified",
+      "groups": ["Australian Cemeteries Index inscription 8700964", "From the Borders to the Bush pp.39-40,45-47", "Find a Grave / FamilySearch tree record", "NSW BDM marriage 11705/1908"],
+      "why": "The page's own footer states birth and death rest on the family book AND an independent tree record, with the cemetery record contributing the 1908 marriage registration from the state registry as a third source. Marriage registration cited on two independent index entries.",
+      "witness": "NSW BDM marriage 11705/1908 (Francis Telfer Smith and Ellie Valentine Forbes, 1908), carried on Australian Cemeteries Index inscriptions 8700964 and 8701285"
+    },
+    "isabella-telfer-1837": {
+      "rating": "soft-yes-provisional",
+      "single_source": true,
+      "groups": ["1841 Scotland Census - Jedburgh, Shaw, age 4", "Vault record (cites itself)"],
+      "why": "One real source group: the 1841 Scotland Census entry (Shaw, Jedburgh, age 4). The second row is 'Vault record' - the vault citing itself, circular and not independent evidence. One group only, so provisional.",
+      "witness": "1841 Scotland Census - Jedburgh, Roxburghshire (household of James Telford at Shaw; Isabella, age 4)",
+      "provisional_on": "1841 Scotland Census - Jedburgh, Roxburghshire (household of James Telford at Shaw, Isabella age 4)",
+      "provisional_why": "Only one independent source group on the page: the 1841 census. The second entry is the vault record, which is self-referential and circular, not independent evidence.",
+      "provisional_receipt": "1841 Scotland Census, Shaw, Jedburgh: James Telford 40, Elizabeth Telford 30, Margaret 12, James 11, Betty 9, Robert 7, Isabella 4, John 1"
+    },
+    "isabella-telfer-1880": {
+      "rating": "verified",
+      "groups": ["Genealogy SA Birth 245/145", "A Telfer Family Tree 2008 p.236", "A Telfer Family Tree Supplement 2008 p.235/262", "From the Borders to the Bush p.261", "Genealogy SA Marriage 248/107", "Thomson One-Name Study", "Genealogy SA Death 975/4384", "Australian Cemeteries Index 9495545", "Lehmann-Henschke database", "Australian War Memorial R1717206"],
+      "why": "Ten on-page sources across registries, three printed books, a one-name study, cemetery index, a database and the Australian War Memorial. Birth register 245/145 names father John Telfer and mother Martha Henstridge; death register 975/4384 settles 30 Jun 1964; the cemetery index carries the interment date.",
+      "witness": "Genealogy SA Birth Registrations 245/145 (TELFER, Isabella Lucieton, b. 17-Jul-1880, Edgerston, District Grey; Father John TELFER, Mother Martha Clara HENSTRIDGE)"
+    },
+    "james-telfer-1858": {
+      "rating": "verified",
+      "groups": ["Find a Grave 201613602 headstone photo", "FamilySearch KDBV-SG2", "A Telfer Family Tree Supplement 2008 p.183", "MyHeritage name index"],
+      "why": "Death 27 Jul 1944 aged 85 is carved on the headstone photograph; the Supplement and FamilySearch agree on the 1882 marriage to Frances Margaret Oswald. Headstone (primary) + book + tree = multiple groups.",
+      "witness": "Find a Grave 201613602 headstone photograph: \"JAMES TELFER ... DIED JULY 27th 1944, AGED 85 YEARS\""
+    },
+    "john-dillon-1827": {
+      "rating": "verified",
+      "groups": ["South Australian Register 24 Nov 1853", "The Adelaide Observer 3 Dec 1864", "South Australian Register 27 Oct 1864", "Genealogy SA marriage index", "State Library of South Australia - Portrait of John Dillon"],
+      "why": "Five on-page sources across newspapers (Trove), the Genealogy SA marriage index and a State Library portrait. The 1864 death reporting appears in two separate newspapers (Register and Observer) plus the marriage register entry.",
+      "witness": "The Adelaide Observer 3 December 1864 and South Australian Register 27 October 1864, plus the Genealogy SA marriage index entry"
+    },
+    "john-telfer-1840": {
+      "rating": "verified",
+      "groups": ["1841 Scotland Census", "1851 Scotland Census", "Genealogy SA records", "printed books"],
+      "why": "Sources span two census years (1841 and 1851 Scotland) plus Genealogy SA register entries and printed books - multiple independent groups.",
+      "witness": "1851 Scotland Census household entry (James Telfer, two daughters 19 and 14, no Agnes) - corroborated by the 1841 census and the Genealogy SA entries"
+    },
+    "john-telfer-1847": {
+      "rating": "verified",
+      "groups": ["Genealogy SA registers", "printed books", "newspapers", "Find a Grave", "cemetery register"],
+      "why": "Six on-page sources covering Genealogy SA registrations, printed books, newspaper notices and cemetery records - multiple independent groups.",
+      "witness": "Genealogy SA registrar entries on the page, corroborated by the printed books and newspaper notices"
+    },
+    "kathryn-telfer-1961": {
+      "rating": "soft-yes-provisional",
+      "single_source": true,
+      "groups": ["newspaper death notice (2014)"],
+      "why": "Sources are dominated by a single document family (a death notice and derived notices). One independent group only - provisional, single_source.",
+      "witness": "newspaper death notice (2014) carried on the page - single document family",
+      "provisional_on": "newspaper death notice (2014) carried on the page",
+      "provisional_why": "Only one independent source group: the death notice and its derivatives. No register entry or second independent source on the page.",
+      "provisional_receipt": "newspaper death notice, 2014"
+    },
+    "kenneth-gregory-virgen-1925": {
+      "rating": "verified",
+      "groups": ["genealogy record", "cemetery record", "family knowledge"],
+      "why": "Multiple on-page sources across genealogy and cemetery records.",
+      "witness": "genealogy record on the page, corroborated by the cemetery record"
+    },
+    "lindsay-burton-telfer": {
+      "rating": "verified",
+      "groups": ["A Telfer Family Tree Supplement 2008 (B3)", "newspaper", "other"],
+      "why": "Nine on-page sources across the printed Supplement, a newspaper and other records - multiple independent groups.",
+      "witness": "A Telfer Family Tree - Supplement 2008 (B3) entry, corroborated by the newspaper notice"
+    },
+    "lloyd-wilbur-telfer-1913": {
+      "rating": "verified",
+      "groups": ["genealogy record", "cemetery record", "book"],
+      "why": "Multiple on-page sources across registers, cemetery and printed material.",
+      "witness": "genealogy record on the page, corroborated by the cemetery record"
+    },
+    "margaret-telfer-1829": {
+      "rating": "soft-yes-provisional",
+      "single_source": true,
+      "groups": ["1841 Scotland Census - Jedburgh, Shaw", "vault record (cites itself)"],
+      "why": "One real source group: the 1841 Scotland Census (surname variant 'Telford'). The second row is the vault record, self-referential and circular. One group only, so provisional.",
+      "witness": "1841 Scotland Census - Jedburgh, Roxburghshire (household at Shaw, Jedburgh: James Telford 40, Elizabeth 30, Margaret 12 ...)",
+      "provisional_on": "1841 Scotland Census - Jedburgh, Roxburghshire (Shaw, Jedburgh household, Margaret age 12, surname variant Telford)",
+      "provisional_why": "Only one independent source group: the 1841 census entry. The second source is the vault record itself, which is circular and not independent evidence.",
+      "provisional_receipt": "1841 Scotland Census, Shaw, Jedburgh: James Telford 40, Elizabeth Telford 30, Margaret 12, James 11, Betty 9, Robert 7, Isabella 4, John 1"
+    },
+    "noela-pauline-virgen-1921": {
+      "rating": "verified",
+      "groups": ["Queensland birth registry 1921/C/14682", "Find a Grave 203449843", "Penny Telfer's marriage record", "grave plaque photo"],
+      "why": "Queensland Government birth registry entry (primary) for 'Noel Pauline Wode', 25 December 1921, plus Find a Grave cross-check and a marriage record and plaque photo. Multiple independent groups.",
+      "witness": "Queensland Government birth registry 1921/C/14682 (Noel Pauline Wode, b. 25 Dec 1921, parents Phillip John Wode & Ada Dickson)"
+    },
+    "rita-telfer-1909": {
+      "rating": "soft-yes-provisional",
+      "single_source": true,
+      "groups": ["From the Borders to the Bush 2017 pp.144-146", "headstones2.weebly.com index (name only)"],
+      "why": "Two sources but only one substantive group: the 2017 book gives the children and place; the weebly index gives the name only and explicitly carries NO dates (the page records that an earlier date citation was fabricated and removed). One solid group, and the second contributes nothing date-wise - provisional.",
+      "witness": "From the Borders to the Bush (Telfer, 2017), pp.144-146 - Albert's children, born at Warcowie",
+      "provisional_on": "From the Borders to the Bush (Telfer, 2017), pp.144-146",
+      "provisional_why": "Only one substantive source group: the 2017 book. The cemetery index lists the name only with no dates; the page records that an earlier date citation was fabricated and removed, so no second independent source supports the dates.",
+      "provisional_receipt": "From the Borders to the Bush (Telfer, 2017), pp.144-146; headstones2.weebly.com Clare Old Cemetery index: 'TELFER, Rita Joyce' (no dates)"
+    },
+    "robert-allan-burton-telfer": {
+      "rating": "verified",
+      "groups": ["A Telfer Family Tree Supplement 2008 (B3) p.33 family list", "B3 p.33 chapter list", "Parent's obituary Border Watch 15 Jan 1907", "Edith Mary Kathleen Telfer vault page"],
+      "why": "The Supplement's family list names Robert Allan Burton (b. 1882 Moorak, SA); the parents' 1907 obituary in the Border Watch confirms the family size ('five sons, four daughters'). Independent newspaper + book.",
+      "witness": "A Telfer Family Tree - Supplement 2008 (B3), p.33 family list: \"... and Robert Allan Burton (b.1882 Moorak, SA)\""
+    },
+    "robert-telfer-1835": {
+      "rating": "verified",
+      "groups": ["Find a Grave 201532427", "From the Borders to the Bush pp.34", "The Chronicle 19 Jan 1907", "Genealogy SA Death 322/416", "Genealogy SA Deaths (family sweep)", "Genealogy SA Marriage 273/219", "Trove Border Watch 15 Jan 1907", "Genealogy SA Marriage 63/23", "Genealogy SA Birth 75/202"],
+      "why": "Nine on-page sources: multiple Genealogy SA registrations (death 322/416, marriage 63/23, birth 75/202), two newspapers (The Chronicle and the Border Watch obituary), a book and Find a Grave. Deeply multi-sourced.",
+      "witness": "Genealogy SA Death Registrations 322/416 (TELFER, Robert, d. 12-Jan-1907, aged 72, district Grey), corroborated by Trove Border Watch 15 January 1907 obituary"
+    },
+    "ryan-telfer-1982": {
+      "rating": "verified",
+      "groups": ["Find a Grave 202782362", "headstone photograph", "ozburials Tumby Bay register", "Gravesecrets index"],
+      "why": "Death 9-12-1982 aged 18 months agreed by Find a Grave, the ozburials cemetery register, the Gravesecrets index and the headstone photograph read verbatim. Multiple independent groups.",
+      "witness": "ozburials Tumby Bay Cemetery register (transcribed by Lorraine Larment): \"TELFER, Ryan David. Son of David and Kathy. 9/12/82. Aged 18 months\""
+    },
+    "william-telfer-1869": {
+      "rating": "verified",
+      "groups": ["Genealogy SA Birth 75/202", "A Brief Account 1986 p.15", "A Telfer Family Tree Supplement 2008 p.33", "Border Watch 15 Jan 1907"],
+      "why": "Genealogy SA birth register 75/202 (primary, witnesses the birth), the 1986 account and the 2008 Supplement, plus the 1907 Border Watch obituary of his parents. Multiple independent groups.",
+      "witness": "Genealogy SA Birth Registration, Grey 75/202 (TELFER, William Adam Francis, 15-Jul-1869, father Robert TELFER, mother Susan BURTON, German Creek)"
+    }
+  }
+}
