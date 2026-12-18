@@ -7,7 +7,7 @@ import { NOINDEX_SLUGS } from "../../data/privacy-exclusions.mjs";
 // committed as slug -> "/og/<slug>.png". Built rather than derived at render time
 // for the same reason as lastmod.json: CI must not need anything local-only.
 import OG_IMAGES from "../../data/og-images.json";
-import { clampDescription, decodeDescriptionEntities } from "../../utils/meta-description.mjs";
+import { clampDescription, decodeDescriptionEntities, META_DESCRIPTION_MAX } from "../../utils/meta-description.mjs";
 import { lookupByPersonSlug, resolvePersonKey } from "../../lib/resolve-person-key.mjs";
 
 export async function getStaticPaths() {
@@ -842,6 +842,46 @@ const cleanFactLine = (raw) => {
 // the person. The profile's own first fact line is strictly better: "Born: 1890 —
 // Rockhampton, QLD" becomes a description a searcher can use, and it is a fact we already
 // publish, taken from the page itself. Never invent, never reach past the body.
+const decodeEntities = (t) => String(t || "")
+  .replace(/&#38;/g, "&").replace(/&#34;/g, '"').replace(/&#39;/g, "'")
+  .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#8217;/g, "'");
+
+// A PREFIXED DESCRIPTION MUST NOT DIE ON AN ELLIPSIS (card tk-itcrew-20261218-02).
+// The name+dates prefix ("James (of Sorbietrees) Telfer (b. 1740). ") eats 37 of the
+// 158 characters, and clampDescription() then cuts the LEAD at 120 and appends "…",
+// so the snippet ends mid-sentence even though the lead's own first sentence fits
+// entirely within the budget on its own. Fit the lead into the REMAINING room first:
+// a complete first sentence beats a longer truncated one every time.
+const fitPrefixedDescription = (prefix, lead) => {
+  const room = Math.max(40, META_DESCRIPTION_MAX - prefix.length);
+  const text = String(lead || "").trim();
+  if (!text) return clampDescription(prefix.trim());
+  // Try a real sentence end that fits inside the room (same guard as clampDescription:
+  // a stop after an initial/abbreviation is not a sentence boundary).
+  const sentenceEnd = (str) => {
+    // Search for a stop followed by space OR the end of the string: the lead usually
+    // arrives as ONE sentence, so the only boundary is its final full stop.
+    let idx = str.search(/\.(\s|$)/);
+    while (idx > 0) {
+      const before = str.slice(0, idx);
+      const lastWord = (before.match(/([A-Za-z]+)$/) || [, ""])[1];
+      if (lastWord.length >= 2 && !(before.lastIndexOf("(") > before.lastIndexOf(")"))) return idx;
+      const next = str.slice(idx + 2).search(/\.(\s|$)/);
+      if (next < 0) break;
+      idx = idx + 2 + next;
+    }
+    return -1;
+  };
+  const end = sentenceEnd(text);
+  if (end > 0 && end + 1 <= room) return `${prefix}${text.slice(0, end + 1)}`.trim();
+  // The prefixed form cannot carry a whole sentence inside the budget. If the lead ALREADY
+  // opens by naming this person (the vault often writes the name in a different order, so
+  // stripLeadingSelfName missed it), drop the prefix and let the complete sentence stand
+  // on its own — a full sentence beats a name-and-ellipsis every time.
+  const opensWithName = /\bTelfer\b/i.test(text.slice(0, 60)) && /^\s*[A-Z][a-z]+\b/.test(text);
+  if (opensWithName && end > 0 && end + 1 <= META_DESCRIPTION_MAX) return text.slice(0, end + 1).trim();
+  return clampDescription(`${prefix}${text}`);
+};
 const factDescription = clampDescription(
   (() => {
     const firstFact = String(person.body_markdown || "")
@@ -895,7 +935,13 @@ const factDescription = clampDescription(
     // "South Australia.." as the Google snippet on robert-campbell and nita-mutton (card
     // tw-2026-12-11-002, round 2). Add a stop only when the text does not already end in one.
     const terminated = /[.!?…]$/.test(cleaned) ? cleaned : `${cleaned}.`;
-    return `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${terminated}`;
+    // Same clipping defect as the lead tier (card tk-itcrew-20261218-02): the prefixed
+    // whole-string clamp cuts the fact mid-word and ends on "…". Fit the fact into the
+    // REMAINING room so a complete sentence survives instead of a truncated one.
+    return fitPrefixedDescription(
+      decodeEntities(`${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. `),
+      terminated
+    );
   })()
 );
 
@@ -1459,9 +1505,6 @@ const stripNamePrefix = (t) => {
 // string, so a sentence carrying &#38;/&#34; came out well past the budget in the
 // rendered <meta> (card itc-20261023-7). Decode first, count what a crawler sees,
 // then clamp; the layout escapes on write.
-const decodeEntities = (t) => String(t || "")
-  .replace(/&#38;/g, "&").replace(/&#34;/g, '"').replace(/&#39;/g, "'")
-  .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#8217;/g, "'");
 // Marks are stripped before clamping: a search snippet cannot render an icon,
 // and a raw emoji there reads as noise on someone else's results page.
 
@@ -1526,9 +1569,10 @@ const stripLeadingSelfName = (text, name) => {
   return out.trim().length >= 15 ? out.trim() : t;
 };
 const rawSeoDescription = leadSentence && !preferFact && !leadIsAStub && !leadIsBareNameWithDates && decodeEntities(leadSentence).length >= 40
-  ? clampDescription(decodeEntities(
-      `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${stripVaultMarks(stripLeadingSelfName(leadSentence, person.display_name))}`
-    ))
+  ? fitPrefixedDescription(
+      decodeEntities(`${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. `),
+      decodeEntities(stripVaultMarks(stripLeadingSelfName(leadSentence, person.display_name)))
+    )
   : // A bare "Name — Telfer family history. 6th generation Telfer." says nothing a searcher
     // cannot already see in the title. If the profile states a date or a place, prefer that
     // fact over our own boilerplate; fall back to the template only when the body has none.
@@ -1539,8 +1583,9 @@ const rawSeoDescription = leadSentence && !preferFact && !leadIsAStub && !leadIs
       // never tells a searcher one thing about them. This tier only fires when nothing above
       // it produced anything page-specific, so it can only add substance, never replace prose.
       openingSentenceDescription
-    ? clampDescription(
-        `${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. ${openingSentenceDescription}`
+    ? fitPrefixedDescription(
+        decodeEntities(`${person.display_name}${yearText && !nameHasYears ? ` (${yearText})` : ""}. `),
+        openingSentenceDescription
       )
     : templateDescription;
 // FINAL decode before the layout escapes for HTML. Without this, a nickname quote reaches
