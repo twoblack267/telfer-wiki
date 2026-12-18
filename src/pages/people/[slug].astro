@@ -484,11 +484,34 @@ const provenance = (() => {
   if (headIdx !== -1 && !declaresNone) {
     let sawBullets = false;
     let loose = 0; // non-bullet source lines before the first bullet
+    // ── TABLE-AWARE counting (2026-12-18) ──────────────────────────────────
+    // Four profiles write their Sources list as a markdown table. A table's
+    // header row, its |---| separator, and the prose before/after it are not
+    // records — only a DATA row is. Before this, every one of those lines went
+    // through the loose path and was counted as a source: agnes-telfer-1848
+    // showed "7 records consulted" for a 4-row table (header + separator +
+    // trailing status prose inflated it by 3). The wiki rule is that counts
+    // count what the label claims, so count table data rows once each and
+    // nothing else in a table. Measured: exactly four entries in the corpus
+    // hold a table (agnes 7→4, isabella 5→2, margaret 5→2, emily 9→6); no
+    // fifth page moves, because no other Sources section contains a table.
+    // Presentation only — no rating, fact or relationship is touched.
+    const isTableSep = (s: string) => /^\|?[\s:|-]*-[\s:|-]*\|?$/.test(s) && s.includes("-");
+    let inTable = false; // set when the separator row has been seen
+    let tableDataRows = 0;
     for (let i = headIdx + 1; i < lines.length; i++) {
       const line = lines[i];
       if (/^#{1,4}\s/.test(line.trim())) break; // next section — stop
       const trimmed = line.trim();
-      if (!trimmed) continue;
+      if (!trimmed) { inTable = false; continue; }
+      if (trimmed.startsWith("|")) {
+        if (isTableSep(trimmed)) { inTable = true; continue; } // separator -> data starts
+        if (!inTable) continue; // header row of the table — column labels, not a record
+        tableDataRows++; // one data row = one record
+        citations++;
+        continue;
+      }
+      inTable = false;
       if (/^[-*+]\s/.test(trimmed)) {
         sawBullets = true;
         // A bullet pointing at another page of THIS site is a cross-reference,
@@ -500,12 +523,14 @@ const provenance = (() => {
         continue;
       }
       if (sawBullets) continue; // continuation of the bullet above — not a new source
+      // Prose that follows a table (status lines, notes) is not a source entry.
+      if (tableDataRows > 0) continue;
       // A plain line before any bullet is its own entry (some sections are
       // written as bare paragraphs rather than bullet lists).
       const t = trimmed.replace(/^[>–—•]+/, "").trim();
       if (t.length > 3) loose++;
     }
-    if (!sawBullets) citations += loose;
+    if (!sawBullets && tableDataRows === 0) citations += loose;
   }
 
   // (No body-wide pattern pass: sources are counted only from the `## Sources`
