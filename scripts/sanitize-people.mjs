@@ -58,7 +58,13 @@ function scrubPII(text, opts = {}) {
   );
 
   // Medicare numbers (4+5+1 digit, starting 2-6)
-  result = result.replace(/[2-6]\d{3}\s?\d{5}\s?\d\b/g, '');
+  //   Separator is [^\S\r\n]? — SAME-LINE whitespace only, never a newline.
+  //   `\s?` let the separator swallow "\n" and welded a FindAGrave memorial ID
+  //   to the "3." list marker on the next line ("202782259\n3"), deleting both
+  //   from kathryn-telfer-1961 (memorial id gone, Sources entry 3 amputated).
+  //   Measured at f059f5c: exactly ONE hit for the old pattern across all 731
+  //   people, that cross-newline false positive; zero hits in the public data.
+  result = result.replace(/[2-6]\d{3}[^\S\r\n]?\d{5}[^\S\r\n]?\d\b/g, '');
 
   // PO Box addresses
   result = result.replace(
@@ -1191,7 +1197,7 @@ return publicPeople;
 
 // ── Export the strip function so it can be unit-tested WITHOUT running the
 //    side-effectful build (the write only happens on direct node execution). ──
-export { stripLivingPrivateContent };
+export { stripLivingPrivateContent, scrubPII };
 
 // ── Run directly (`node scripts/sanitize-people.mjs`) → build + write outputs.
 //    Importing the module DOES NOT run the build (script/test-safe).

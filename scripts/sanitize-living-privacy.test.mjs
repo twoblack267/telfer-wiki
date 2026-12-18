@@ -23,7 +23,7 @@
  * RUN:  node scripts/sanitize-living-privacy.test.mjs
  */
 
-import { stripLivingPrivateContent } from './sanitize-people.mjs';
+import { stripLivingPrivateContent, scrubPII } from './sanitize-people.mjs';
 
 let failures = 0;
 const check = (label, got, want) => {
@@ -146,6 +146,56 @@ console.log('\n── edge cases ──');
     failures++;
     console.log('  FAIL  threw an exception:', e.message);
   }
+}
+
+// ── 5. MEDICARE SCRUB: scrub real numbers, never weld across a newline ────
+//    The 4+5+1 rule used `\s?` between groups, so its separator could swallow
+//    "\n". On kathryn-telfer-1961 the FindAGrave memorial ID 202782259 was
+//    welded to the "3." list marker on the line below and BOTH were deleted:
+//    the memorial id vanished from the page and the Sources list lost entry 3,
+//    leaving 1, 2, 4 (count 3 for a 4-entry list). The separator is now
+//    [^\S\r\n]? — same-line whitespace only. These cases pin both halves.
+console.log('\n── medicare scrub (same-line scrubbed, newline never crossed) ──');
+{
+  // The formats a real Australian Medicare number is written in MUST still go.
+  const medicareCases = [
+    ['spaced 4-5-1', '2027 82259 3'],
+    ['unspaced 10-digit', '2027822593'],
+    ['tab-separated', '2027\t82259\t3'],
+    ['NBSP-separated', '2027\u00a082259\u00a03'],
+  ];
+  for (const [label, num] of medicareCases) {
+    const out = scrubPII(`Medicare: ${num} (patient)`);
+    check(`${label}: number scrubbed`, out.includes(num), false);
+    check(`${label}: residue is only prose`, /\(patient\)/.test(out), true);
+  }
+
+  // The Kathryn case: memorial ID ending in a digit run, then a numbered list
+  // on the next line. The OLD rule deleted "202782259\n3"; this must survive.
+  const memorial = [
+    '- **FindAGrave:** [Memorial ID 202782259](https://www.findagrave.com/memorial/202782259/kathryn) — managed by Faithe Jones',
+    '',
+    '## Sources',
+    '',
+    '1. *Port Lincoln Times* obituary, 26 August 1965, p.39 (via Trove)',
+    '2. FindAGrave: [Kathryn](https://example.org), memorial 202782259',
+    '3. WikiTree: [Telfer-1102](https://example.org)',
+    '4. Cause of death confirmed by Timothy, May 2026',
+  ].join('\n');
+  const out = scrubPII(memorial);
+  check('memorial ID 202782259 preserved', out.includes('202782259'), true);
+  check('memorial ID still on its own line', out.includes('Memorial ID 202782259'), true);
+  check('Sources entry 3 marker preserved', /^3\.\s+WikiTree/m.test(out), true);
+  check('Sources entry 2 still names the memorial', /^2\..*memorial 202782259/m.test(out), true);
+  check('Sources entries 1-4 all present',
+        ['1.', '2.', '3.', '4.'].every(n => new RegExp(`^${n}\\s`, 'm').test(out)), true);
+  check('4 numbered entries parseable', (out.match(/^\d+\.\s/gm) || []).length, 4);
+
+  // A number split across a newline is NOT a same-line Medicare number and
+  // must never be joined by the scrubber.
+  const split = 'ref 2027\n82259 3 here';
+  const out2 = scrubPII(split);
+  check('cross-newline digit run left alone', out2.includes('ref 2027'), true);
 }
 
 console.log(
