@@ -268,9 +268,13 @@ function stripWikilinks(text) {
 function stripNotesAndLinks(text) {
   if (!text) return text;
   // Remove ## Notes section (everything from "## Notes" to next ## heading or end)
-  text = text.replace(/## Notes[\s\S]*?(?=## |$)/g, '');
+  // 2026-12-18: anchor at line start — an inline mention ("does not render `## Notes`")
+  // is prose, not a section; the unanchored match ate from inside the backticks,
+  // orphaned the opening backtick and swallowed the following `## Sources` heading
+  // into visible text (william-john-baker-1831).
+  text = text.replace(/^## Notes[\s\S]*?(?=^## |(?![\s\S]))/gm, '');
   // Remove ## Links section (everything from "## Links" to next ## heading or end)
-  text = text.replace(/## Links[\s\S]*?(?=## |$)/g, '');
+  text = text.replace(/^## Links[\s\S]*?(?=^## |(?![\s\S]))/gm, '');
   // Remove the sealed Malcolm George Telfer discrepancy blockquote (vault-only
   // investigation; Mark ruled him out and it must not surface on the public wiki).
   // Only fires on a "Note" blockquote that names Malcolm + Discrepancy, so no other

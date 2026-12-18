@@ -84,9 +84,13 @@ export function formatBody(body, people) {
     .replace(/https?:\/\/(www\.)?youtube\.com\/[^\s)\]]+/gi, "[YouTube — redacted]")
     .replace(/https?:\/\/(www\.)?pinterest\.(com|com\.au)\/[^\s)\]]+/gi, "[Pinterest — redacted]")
     // Strip Notes, Photos, and Links sections — safety net (primary strip is in convert-markdown.mjs)
-    .replace(/## Notes[\s\S]*?(?=## |$)/g, '')
-    .replace(/## Photos[\s\S]*?(?=## |$)/g, '')
-    .replace(/## Links[\s\S]*?(?=## |$)/g, '')
+    // 2026-12-18: anchor at line start. An inline mention ("does not render `## Notes`")
+    // is prose, not a section: the old unanchored match ate from inside the backticks,
+    // left an orphan backtick and, with the cross-line code-span pass, swallowed the
+    // following `## Sources` heading into visible text (william-john-baker-1831).
+    .replace(/^## Notes[\s\S]*?(?=^## |(?![\s\S]))/gm, '')
+    .replace(/^## Photos[\s\S]*?(?=^## |(?![\s\S]))/gm, '')
+    .replace(/^## Links[\s\S]*?(?=^## |(?![\s\S]))/gm, '')
     // Convert [[Link|Alias]] to <a href="${BASE}people/slug">Alias</a>
     .replace(/\[\[([^\]]+)\|([^\]]+)\]\]/g, (match, link, alias) => {
       const slug = lookupSlug(link.trim(), people);
@@ -109,7 +113,12 @@ export function formatBody(body, people) {
     // Inline code `text` — archive references (NRS-13660-17-3089) are written in
     // backticks in the vault; without this the backticks reached the page as
     // literal ` characters on 127 person pages.
-    .replace(/`([^`\n]+?)`/g, "<code>$1</code>")
+    // 2026-12-18: the span may wrap a vault hard-wrap (source citations run over
+    // two lines, e.g. William Adam Francis Telfer's SA birth registration), so
+    // allow \n inside the span — but NEVER across a blank line or a heading, or
+    // the span swallows the `## Sources` heading that follows and the note's text
+    // leaks as literal "`## Sources" on the page (william-john-baker-1831).
+    .replace(/`((?:(?!\n\s*\n|^#{1,6} )[^`])+?)`/gm, (m, body) => `<code>${body.replace(/\s+/g, " ").trim()}</code>`)
     // Italic *text*
     .replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>")
     // Convert headings
@@ -308,11 +317,22 @@ export function formatBody(body, people) {
     // the <ul> pass at line ~249 only sees bullet <li>s, so numbered <li>s were
     // emitted with no list parent at all (111 pages, 436 orphan <li> site-wide).
     .replace(/((?:<li(?=[^>]*list-decimal)[^>]*>.*?<\/li>\n?)+)/g, "<ol class='space-y-1 my-0' style='list-style:decimal'>$1</ol>")
-    // Images: ![alt](path) — now handles blockquote-stripped markdown
-    .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (match, alt, src) => {
+    // Images: ![alt](path) — now handles blockquote-stripped markdown.
+    // FIXED 2026-12-18: `[^\]]*` stopped at the first "]" in the ALT text, so an alt
+    // containing a bracketed word (e.g. "aged [worn] years", esther-jane-telfer-1834)
+    // never matched the image pass and left raw `![...](...)` markdown on the page.
+    // Alt may now contain balanced brackets; match lazily up to the "](" that opens
+    // the path. Same markdown rule as links (balanced parens already handled below).
+    .replace(/!\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(([^)]+)\)/g, (match, alt, src) => {
       if (src.match(/\.(jpg|jpeg|png|gif|webp)$/i)) {
         const imgSrc = src.startsWith("/") ? `${BASE}${src.replace(/^\//, "")}` : `${BASE}${src}`;
-        return `<figure class="my-0"><img src="${imgSrc}" alt="${alt}" class="rounded-lg max-w-full" loading="lazy" /><figcaption class="text-xs text-[var(--color-muted)] mt-1">${alt}</figcaption></figure>`;
+        // The alt is vault markdown (it can hold [[wikilinks]], **bold** and plain
+        // double quotes). Emitting it raw broke the attribute on 36 pages: the quote
+        // ended alt="..." early and the rest of the sentence became bogus attributes
+        // (esther-jane-telfer-1834, amy-telfer-1884, charles-farrow-1836, … — 2026-12-18).
+        // Escape for the attribute, and print a clean caption from the same text.
+        const altPlain = stripWikiLinks(alt).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        return `<figure class="my-0"><img src="${imgSrc}" alt="${altPlain}" class="rounded-lg max-w-full" loading="lazy" /><figcaption class="text-xs text-[var(--color-muted)] mt-1">${altPlain}</figcaption></figure>`;
       }
       return `<a href="${BASE}${src.replace(/^\//, "")}" class="wiki-link" target="_blank">${alt || src}</a>`;
     })
@@ -560,7 +580,7 @@ export function inlineLinks(text, people) {
     // markdown; convert it here. Bold BEFORE italic so "**x**" is not eaten as
     // two nested italics. Asterisks inside an existing <a> are left alone.
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/`([^`\n]+?)`/g, "<code>$1</code>")
+    .replace(/`([^`\n]+?)`/g, (m, body) => `<code>${body.replace(/\s+/g, " ").trim()}</code>`)
     .replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>");
 }
 
@@ -573,7 +593,18 @@ export function stripWikiLinks(text) {
   return String(text ?? "").replace(/\[\[([^\]|]+(?:\|[^\]|]+)?)\]\]/g, (m, inner) => {
     const [, alias] = inner.split("|");
     return alias || inner;
-  }).replace(/[\[\]]/g, "");
+  }).replace(/[\[\]]/g, "")
+    // Markdown emphasis and code markers are vault syntax, not prose. Family sheets
+    // and search rows print these strings straight to the page (no formatBody pass),
+    // so roles like `known as **"Jack"**` and `- **Accident:** …` reached the reader
+    // with raw asterisks (families telfer/bosanquet/… — 2026-12-18).
+    // Bold before italic so "**x**" is not eaten as two nested italics.
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/`([^`\n]+?)`/g, "$1")
+    .replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1$2")
+    .replace(/^\s*[-*]\s+/gm, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
 }
 
 /**
