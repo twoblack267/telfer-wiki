@@ -438,7 +438,16 @@ const provenance = (() => {
   const headIdx = lines.findIndex((l) =>
     /^#{1,4}\s*(?:sources?|references?|citations?)(?:\s+(?:and|&)\s+notes)?\s*$/i.test(l.trim()),
   );
-  if (headIdx !== -1) {
+  // A Sources section whose FIRST non-empty line opens "None." / "No source"
+  // declares that no source exists at all. That paragraph is a statement of
+  // absence, not a citation: count it as zero, and suppress the source-kinds
+  // label (its words — "no certificate, register entry or burial record" —
+  // would otherwise be read as citing exactly those kinds). Narrow on purpose:
+  // only the opening words of the block trigger it, so a real citation list
+  // that merely mentions a missing record further down is untouched.
+  const firstSrcLine = lines.slice(headIdx + 1).find((l) => l.trim().length > 0) ?? "";
+  const declaresNone = headIdx !== -1 && /^(?:none|no\s+source)\b/i.test(firstSrcLine.trim());
+  if (headIdx !== -1 && !declaresNone) {
     let sawBullets = false;
     let loose = 0; // non-bullet source lines before the first bullet
     for (let i = headIdx + 1; i < lines.length; i++) {
@@ -485,7 +494,9 @@ const provenance = (() => {
   for (const [re, label] of SOURCE_KINDS) {
     if (re.test(sourcesBlock) && !kinds.includes(label)) kinds.push(label);
   }
-  return { citations, kinds: kinds.slice(0, 3), changed: formatGitDate(lastmod?.people?.[person.slug]) };
+  // A kinds label with no count beside it reads as "No citations recorded ·
+  // cemetery record" — the page contradicting itself. Suppress when zero.
+  return { citations, kinds: citations > 0 ? kinds.slice(0, 3) : [], changed: formatGitDate(lastmod?.people?.[person.slug]) };
 })();
 
 const livingNote = person.is_living
