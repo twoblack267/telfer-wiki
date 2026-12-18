@@ -106,6 +106,10 @@ export function formatBody(body, people) {
     // (itc-20261024-1, the last 3 of 400 pages). Tolerant match, and the captured
     // text keeps its line break so paragraph flow is unchanged.
     .replace(/\*\*([\s\S]+?)\*\*/g, "<strong>$1</strong>")
+    // Inline code `text` — archive references (NRS-13660-17-3089) are written in
+    // backticks in the vault; without this the backticks reached the page as
+    // literal ` characters on 127 person pages.
+    .replace(/`([^`\n]+?)`/g, "<code>$1</code>")
     // Italic *text*
     .replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>")
     // Convert headings
@@ -556,6 +560,7 @@ export function inlineLinks(text, people) {
     // markdown; convert it here. Bold BEFORE italic so "**x**" is not eaten as
     // two nested italics. Asterisks inside an existing <a> are left alone.
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`\n]+?)`/g, "<code>$1</code>")
     .replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>");
 }
 
