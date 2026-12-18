@@ -291,6 +291,22 @@ const evidenceLevel = (person.evidence_level || "").trim();
 const singleSource = person.single_source === true;
 const provisionalWhy = (person.provisional_why || "").trim();
 const isSingleSource = singleSource || evidenceLevel === "single_source";
+// Disputed-lead wording (presentation only; the rating itself is untouched).
+// The vault tags a profile `disputed` when the person is retained as an open
+// lead and the records searched do NOT name them. Such a page carries a source
+// ledger of what was consulted — calling that "no source recorded" is a lie in
+// the other direction. `hasSourceLedger` keeps this to pages that really do
+// list sources, so a disputed page with an empty Sources block is left alone.
+const personBody = typeof person.body_markdown === "string" ? person.body_markdown : "";
+const isDisputed = (person.tags || []).some((t) => String(t).toLowerCase() === "disputed");
+const isParentageUnproven = /parentage\s+unproven|parentage\s+is\s+unproven|\bparentage\b[^\n]{0,40}\bunproven\b/i.test(
+  personBody
+);
+const hasSourceLedger =
+  /^#{1,4}\s*(?:sources?|references?|citations?)(?:\s+(?:and|&)\s+notes)?\s*$/im.test(personBody) &&
+  !/^#{1,4}\s*(?:sources?|references?|citations?)[^\n]*\n+\s*(?:none|no\s+source)\b/im.test(
+    personBody
+  );
 const evidenceNote = (() => {
   if (isSingleSource && provisionalWhy) {
     return { tier: "single", title: "Single source — unverified", body: provisionalWhy };
@@ -302,6 +318,24 @@ const evidenceNote = (() => {
       body:
         "This profile rests on one source only. It has not been corroborated by an " +
         "independent record. Treat the facts here as a lead to be checked, not as settled.",
+    };
+  }
+  // A profile the vault marks "disputed" is a lead that has been actively
+  // checked and found wanting: the records that would show the person have
+  // been searched and do not name them. The plain "unverified — no source
+  // recorded" wording is WRONG for these pages when a Sources section exists:
+  // they carry a source ledger that names the records checked, not the person.
+  // Truthful presentation: say what the ledger actually is. This is a wording
+  // change only — the rating stays exactly as the vault set it. Must come
+  // BEFORE the plain `unverified` branch below, which would otherwise swallow it.
+  if (evidenceLevel === "unverified" && isDisputed && hasSourceLedger) {
+    return {
+      tier: "disputed",
+      title: isParentageUnproven ? "Disputed — parentage unproven" : "Disputed — identity unproven",
+      body:
+        "The records that would name this person have been checked and do not " +
+        "match. The sources listed below are the records consulted, not sources " +
+        "that name them. This stays an open lead until a record does name them.",
     };
   }
   if (evidenceLevel === "unverified") {
@@ -1861,7 +1895,9 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
             ? "border-amber-400/60 bg-amber-50 dark:border-amber-500/40 dark:bg-amber-950/30"
             : evidenceNote.tier === "verified"
               ? "border-emerald-400/60 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-950/30"
-              : "border-sky-400/60 bg-sky-50 dark:border-sky-500/40 dark:bg-sky-950/30",
+              : evidenceNote.tier === "disputed"
+                ? "border-amber-400/60 bg-amber-50 dark:border-amber-500/40 dark:bg-amber-950/30"
+                : "border-sky-400/60 bg-sky-50 dark:border-sky-500/40 dark:bg-sky-950/30",
         ]}
         data-evidence-tier={evidenceNote.tier}
       >
@@ -1883,7 +1919,9 @@ const combinedSchema = faqSchema ? [personSchema, faqSchema] : personSchema;
         human read the page. See references: audit-2026-11-03. */}
     <p class="text-[11px] text-[var(--color-muted)] mb-1.5 leading-snug" data-provenance>
       {provenance.citations > 0
-        ? <>{provenance.citations} cited source{provenance.citations === 1 ? "" : "s"}</>
+        ? (evidenceNote?.tier === "disputed"
+            ? <>{provenance.citations} record{provenance.citations === 1 ? "" : "s"} consulted — none names this person</>
+            : <>{provenance.citations} cited source{provenance.citations === 1 ? "" : "s"}</>)
         : declaredOral
           ? <>No documentary source claimed</>
           : <>No citations recorded</>}
