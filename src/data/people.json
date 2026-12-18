@@ -50510,11 +50510,12 @@
     "images": [],
     "person_photo": null,
     "generation": 6,
-    "evidence_level": "soft-yes-provisional",
+    "evidence_level": "unverified",
     "single_source": false,
-    "provisional_why": "no source is held for this person in their own name; the detail is inherited from her father's chapter",
     "is_deceased": true,
-    "maiden_name": null
+    "maiden_name": null,
+    "single_source_ref": "family knowledge only — no certificate, register entry or burial record located",
+    "provisional_why": null
   },
   {
     "id": "Jonathan Telfer (1977)",
